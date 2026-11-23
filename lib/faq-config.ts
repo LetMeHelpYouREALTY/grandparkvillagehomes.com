@@ -156,9 +156,9 @@ export const FAQ_DOMAIN_OVERRIDES: Record<string, FAQ[]> = {
         "Builders active in Grand Park include KB Home, Taylor Morrison, Toll Brothers, Tri Pointe Homes, Richmond American Homes, Pulte Homes, and Lennar, each in named collections across the village (summerlin.com, Oct 13, 2026).",
     },
     {
-      question: "What park is planned for Grand Park Village?",
+      question: "What is Grand Park in Grand Park Village?",
       answer:
-        "Summerlin plans a central park of more than 90 acres for Grand Park Village, with sports courts, playgrounds, a splash pad, and fitness stations (summerlin.com, Oct 13, 2026).",
+        "Grand Park is Summerlin's largest park, spanning more than 90 acres and being developed in phases. Its first phase is complete, with baseball fields, pickleball and basketball courts, a splash pad, a playground, and fitness stations (summerlin.com, Oct 13, 2026).",
     },
     {
       question: "How should I start comparing Grand Park floor plans?",
