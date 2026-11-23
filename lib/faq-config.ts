@@ -139,6 +139,39 @@ export const FAQ_DOMAIN_OVERRIDES: Record<string, FAQ[]> = {
       answer: "Dr. Jan has handled short sales, equity disputes, and contested valuations. She works with both attorneys to present accurate market data and help navigate options including short sale negotiation if needed." },
   ],
 
+  "grandparkvillagehomes.com": [
+    {
+      question: "What is Grand Park Village in Summerlin?",
+      answer:
+        "Grand Park Village is a new-home village in West Summerlin, Las Vegas ZIP 89138, west of the 215 Beltway and north of Far Hills Avenue. Summerlin lists 11 neighborhoods and more than 70 floor plans across the village (summerlin.com, Oct 13, 2026).",
+    },
+    {
+      question: "What do new homes cost in Grand Park Village?",
+      answer:
+        "As of October 2026, builder base prices in Grand Park range from the $400,000s to nearly $2 million, with floor plans from about 1,430 to 4,731 square feet (summerlin.com, Oct 13, 2026; village market data checked 2026-10-17). Lot premiums and design options add to published base prices.",
+    },
+    {
+      question: "Which builders sell new homes in Grand Park Village?",
+      answer:
+        "Builders active in Grand Park include KB Home, Taylor Morrison, Toll Brothers, Tri Pointe Homes, Richmond American Homes, Pulte Homes, and Lennar, each in named collections across the village (summerlin.com, Oct 13, 2026).",
+    },
+    {
+      question: "What park is planned for Grand Park Village?",
+      answer:
+        "Summerlin plans a central park of more than 90 acres for Grand Park Village, with sports courts, playgrounds, a splash pad, and fitness stations (summerlin.com, Oct 13, 2026).",
+    },
+    {
+      question: "How should I start comparing Grand Park floor plans?",
+      answer:
+        "Review the Grand Park market report and neighborhood pages on this site, then call Dr. Jan Duffy at (702) 500-1942. She helps you match budget and home type to the right builder collections before you tour model homes.",
+    },
+    {
+      question: "What helps on a first Grand Park builder tour?",
+      answer:
+        "Bring a pre-approval or proof of funds, your must-have layout list, and target move-in timing. Dr. Jan can attend tours with you and document incentives, lot premiums, and option packages at each sales office — call (702) 500-1942 to schedule.",
+    },
+  ],
+
   "speedycashhomeoffers.com": [
     { question: "How fast can I get a cash offer?",
       answer: "Dr. Jan's cash buyer network can provide a preliminary offer within 24 hours of receiving basic property information. Formal written offers typically arrive within 48–72 hours. No showings, no repairs, no open houses required." },

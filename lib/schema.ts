@@ -63,6 +63,25 @@ export interface SeniorCommunityData {
 
 const BASE_URL = siteConfig.url;
 
+/** Shared Grand Park Village Place node for RealEstateAgent areaServed (home + layout). */
+export const GRAND_PARK_AREA_SERVED = [
+  {
+    "@type": "Place",
+    "@id": `${BASE_URL}/neighborhoods/grand-park#place`,
+    name: "Grand Park Village",
+    containedInPlace: {
+      "@type": "Place",
+      name: "Summerlin",
+      containedInPlace: {
+        "@type": "City",
+        name: "Las Vegas",
+        addressRegion: "NV",
+        addressCountry: "US",
+      },
+    },
+  },
+] as const;
+
 // Social media profiles — keep in sync with businessInfo.socialProfiles in lib/gbp-schema.ts
 export const socialProfiles = {
   facebook: "https://www.facebook.com/drjanduffy",
@@ -114,23 +133,7 @@ export function generateRealEstateAgentSchema() {
     employee: {
       "@id": `${BASE_URL}/about#agent`,
     },
-    areaServed: [
-      {
-        "@type": "Place",
-        "@id": `${BASE_URL}/neighborhoods/grand-park#place`,
-        name: "Grand Park Village",
-        containedInPlace: {
-          "@type": "Place",
-          name: "Summerlin",
-          containedInPlace: {
-            "@type": "City",
-            name: "Las Vegas",
-            addressRegion: "NV",
-            addressCountry: "US",
-          },
-        },
-      },
-    ],
+    areaServed: GRAND_PARK_AREA_SERVED,
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",

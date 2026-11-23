@@ -23,6 +23,7 @@ import { realscoutRange } from "@/lib/realscout-ranges";
 import { vegasMarket as v } from "@/lib/vegas-market";
 import { usd } from "@/lib/format";
 import { agentInfo } from "@/lib/site-config";
+import { GRAND_PARK_AREA_SERVED } from "@/lib/schema";
 
 // Maps pageType → human-readable FAQ section title/subtitle
 const FAQ_SECTION_COPY: Record<string, { title: string; subtitle: string }> = {
@@ -79,6 +80,7 @@ export default async function Home() {
       addressRegion: "NV",
       postalCode: "89134",
     },
+    areaServed: GRAND_PARK_AREA_SERVED,
   };
 
   // ── Schema: FAQPage ──────────────────────────────────────────────────────
@@ -363,6 +365,15 @@ export default async function Home() {
               >
                 Send a Message
               </Link>
+              <a
+                href="https://calendly.com/drjanduffy/buyer-consultation-30-min?hide_gdpr_banner=1&utm_source=grandparkvillagehomes.com&utm_medium=website&utm_content=home"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block bg-blue-800 hover:bg-blue-900 text-white px-8 py-4 rounded-md font-bold text-lg transition-colors border border-blue-400/40"
+              >
+                Schedule a Buyer Consultation
+                <span className="sr-only"> (opens Calendly in a new tab)</span>
+              </a>
             </div>
             <p className="mt-6 text-blue-200 text-sm">
               Dr. Jan Duffy, REALTOR® | Licensed since 2008 · 35 years in Las Vegas
