@@ -124,6 +124,9 @@ export default async function Home() {
             alt="Illustration of new homes beside a large park below desert mountains"
             fill
             priority
+            fetchPriority="high"
+            decoding="sync"
+            quality={70}
             className="object-cover"
             sizes="100vw"
           />
@@ -356,7 +359,7 @@ export default async function Home() {
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               {config.ctaHeadline}
             </h2>
-            <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+            <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
               {config.ctaSubheadline}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -383,7 +386,7 @@ export default async function Home() {
                 <span className="sr-only"> (opens Calendly in a new tab)</span>
               </a>
             </div>
-            <p className="mt-6 text-blue-200 text-sm">
+            <p className="mt-6 text-white/85 text-sm">
               Dr. Jan Duffy, REALTOR® | Licensed since 2008
             </p>
           </div>

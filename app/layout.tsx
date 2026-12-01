@@ -59,7 +59,12 @@ export default function RootLayout({
   return (
     <html lang="en" className={GeistSans.className}>
       <head>
-        {/* WidgetTracker */}
+        {/* RealScout widgets — load once globally (script + API hosts both required). */}
+        <Script
+          src="https://em.realscout.com/widgets/v1/widget.js"
+          strategy="lazyOnload"
+        />
+        {/* WidgetTracker — afterInteractive so it does not compete with LCP. */}
         <Script id="widget-tracker" strategy="afterInteractive">{`
           (function(w,i,d,g,e,t){w["WidgetTrackerObject"]=g;(w[g]=w[g]||function()
           {(w[g].q=w[g].q||[]).push(arguments);}),(w[g].ds=1*new Date());(e="script"),

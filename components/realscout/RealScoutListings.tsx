@@ -37,8 +37,18 @@ export default function RealScoutListings({
               Homes for sale from {formatPrice(priceMin)} to {formatPrice(priceMax)}
             </p>
           </div>
-          <Button asChild variant="outline" className="mt-4 md:mt-0">
-            <a href="http://drjanduffy.realscout.com/" target="_blank" rel="noopener noreferrer">View All Properties</a>
+          <Button
+            asChild
+            variant="outline"
+            className="mt-4 md:mt-0 border-blue-700 text-blue-800 hover:bg-blue-50 hover:text-blue-900"
+          >
+            <a
+              href="https://drjanduffy.realscout.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View All Properties
+            </a>
           </Button>
         </div>
 

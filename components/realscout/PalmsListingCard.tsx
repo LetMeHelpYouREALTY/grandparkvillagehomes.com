@@ -40,21 +40,7 @@ export default function PalmsListingCard() {
         }}
       />
 
-      {/* Listing photo */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src="https://cdn.propertypanorama.com/las/2782527/0.jpg"
-        alt="4381 W Flamingo Rd #822 · Palms Place Las Vegas"
-        onError={(e) => { (e.target as HTMLImageElement).style.display = 'none' }}
-        style={{
-          width: "100%",
-          height: "220px",
-          objectFit: "cover" as const,
-          borderRadius: "8px",
-          marginBottom: "16px",
-          display: "block",
-        }}
-      />
+      {/* External CDN photo removed — propertypanorama SSL/404 caused console + PSI failures. */}
 
       {/* Featured badge */}
       <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "12px", flexWrap: "wrap" as const }}>
