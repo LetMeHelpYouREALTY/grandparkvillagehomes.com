@@ -261,7 +261,7 @@ export default function GreenValleyPage() {
           <section className="mb-16 max-w-4xl mx-auto">
             <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Green Valley offers something newer communities can't replicate—35 years of mature
+                "Green Valley offers something newer communities can't replicate—decades of mature
                 trees, larger lots, and parks and shopping close to home. When clients tell me they
                 want tree-lined streets and a central Henderson location, I show them Green Valley.
                 It's the original, and still one of the best."
