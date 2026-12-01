@@ -178,7 +178,7 @@ export default function SummerlinPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Elementary Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Sig Rogich Middle School (9/10)</li>
+                      <li>• Sig Rogich Middle School</li>
                       <li>• William R. Lummis Elementary</li>
                       <li>• Marion Earl Elementary</li>
                       <li>• Helen Smith Elementary</li>
@@ -188,7 +188,7 @@ export default function SummerlinPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Palo Verde High School (8/10)</li>
+                      <li>• Palo Verde High School</li>
                       <li>• West Career & Technical Academy</li>
                       <li>• Del E. Webb Middle School</li>
                       <li>• Sig Rogich Middle School</li>

@@ -183,7 +183,7 @@ export default function InspiradaPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Coronado High School (8/10)</li>
+                      <li>• Coronado High School</li>
                       <li>• Foothill High School</li>
                       <li>• Del Webb Middle School</li>
                       <li>• Mannion Middle School</li>

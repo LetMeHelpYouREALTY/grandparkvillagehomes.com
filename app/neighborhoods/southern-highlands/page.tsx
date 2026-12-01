@@ -173,7 +173,7 @@ export default function SouthernHighlandsPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Elementary Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Elise Wolff Elementary (9/10)</li>
+                      <li>• Elise Wolff Elementary</li>
                       <li>• Janet Lundahl Elementary</li>
                       <li>• Robert Forbuss Elementary</li>
                       <li>• Floyd Elementary</li>
@@ -182,7 +182,7 @@ export default function SouthernHighlandsPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Coronado High School (8/10)</li>
+                      <li>• Coronado High School</li>
                       <li>• Liberty High School</li>
                       <li>• Del Webb Middle School</li>
                       <li>• Mannion Middle School</li>
