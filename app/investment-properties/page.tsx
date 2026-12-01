@@ -387,7 +387,7 @@ export default function InvestmentPropertiesPage() {
               Ready to Invest in Las Vegas?
             </h2>
             <p className="text-xl text-slate-300 mb-8">
-              Get expert guidance on Las Vegas investment properties from Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas.
+              Get expert guidance on Las Vegas investment properties from Dr. Jan Duffy, licensed since 2008.
             </p>
             <a
               href="tel:+17025001942"

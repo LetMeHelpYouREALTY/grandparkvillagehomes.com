@@ -38,11 +38,11 @@ const faqCategories = [
       },
       {
         q: "Do I need a pre-approval before looking at homes?",
-        a: "Yes, a pre-approval letter is essential. It shows sellers you're serious and gives you a clear budget. Dr. Jan can connect you with trusted local lenders who offer competitive rates.",
+        a: "Yes, a pre-approval letter is essential. It shows sellers you're serious and gives you a clear budget. Dr. Jan Duffy can connect you with trusted local lenders who offer competitive rates.",
       },
       {
         q: "How much do I need for a down payment?",
-        a: "Down payment requirements vary: FHA loans require 3.5%, conventional loans typically 3-20%, and VA/USDA loans may require 0% down. Dr. Jan can connect you with lenders who specialize in various loan programs.",
+        a: "Down payment requirements vary: FHA loans require 3.5%, conventional loans typically 3-20%, and VA/USDA loans may require 0% down. Dr. Jan Duffy can connect you with lenders who specialize in various loan programs.",
       },
       {
         q: "Is now a good time to buy in Las Vegas?",
@@ -59,7 +59,7 @@ const faqCategories = [
     faqs: [
       {
         q: "What is my home worth in today's market?",
-        a: "Home values depend on location, condition, size, and recent comparable sales. Dr. Jan provides free, comprehensive home valuations using current MLS data and her experience licensed since 2008 · 35 years in Las Vegas.",
+        a: "Home values depend on location, condition, size, and recent comparable sales. Dr. Jan provides free, comprehensive home valuations using current MLS data and her experience licensed since 2008.",
       },
       {
         q: "How long will it take to sell my home?",
@@ -75,7 +75,7 @@ const faqCategories = [
       },
       {
         q: "Should I wait for prices to go higher?",
-        a: "Prices are flat: the September 2026 single-family median was $470,000, the same as a year earlier (Las Vegas REALTORS). Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan can provide a personalized market analysis.",
+        a: "Prices are flat: the September 2026 single-family median was $470,000, the same as a year earlier (Las Vegas REALTORS). Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan Duffy can provide a personalized market analysis.",
       },
     ],
   },
@@ -84,11 +84,11 @@ const faqCategories = [
     faqs: [
       {
         q: "Is Las Vegas good for real estate investing?",
-        a: "Yes. Las Vegas offers strong rental yields, appreciation potential, no state income tax, and a growing population. However, not all areas perform equally—Dr. Jan can identify neighborhoods with the best investment potential.",
+        a: "Yes. Las Vegas offers strong rental yields, appreciation potential, no state income tax, and a growing population. However, not all areas perform equally—Dr. Jan Duffy can identify neighborhoods with the best investment potential.",
       },
       {
         q: "What kind of returns can I expect?",
-        a: "Returns vary by property type and location. Typical Las Vegas rental properties generate 5-8% cash-on-cash returns. Dr. Jan can analyze specific opportunities and provide realistic projections.",
+        a: "Returns vary by property type and location. Typical Las Vegas rental properties generate 5-8% cash-on-cash returns. Dr. Jan Duffy can analyze specific opportunities and provide realistic projections.",
       },
       {
         q: "Does Dr. Jan help with rental properties?",
@@ -105,7 +105,7 @@ const faqCategories = [
       },
       {
         q: "How do I choose the right neighborhood?",
-        a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills offer parks, trails, and community amenities. Dr. Jan can match you with the right neighborhood based on your priorities—commute, budget, home size, and amenities.",
+        a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills offer parks, trails, and community amenities. Dr. Jan Duffy can match you with the right neighborhood based on your priorities—commute, budget, home size, and amenities.",
       },
       {
         q: "How is the cost of living in Las Vegas?",
@@ -118,7 +118,7 @@ const faqCategories = [
     faqs: [
       {
         q: "What is Dr. Jan Duffy's experience?",
-        a: "Dr. Jan has been licensed since 2008 · 35 years in Las Vegas, backed by $127M+ in Dr. Duffy Group career sales and 500+ satisfied clients. She specializes in residential, luxury, investment, and relocation services throughout Southern Nevada.",
+        a: "Dr. Jan has been licensed since 2008, backed by $127M+ in Dr. Duffy Group career sales and 500+ satisfied clients. She specializes in residential, luxury, investment, and relocation services throughout Southern Nevada.",
       },
       {
         q: "How do I contact Dr. Jan Duffy?",

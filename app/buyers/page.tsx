@@ -117,7 +117,7 @@ export default function BuyersPage() {
             </h1>
             <p className="text-xl text-slate-600 mb-8">
               When you work with <strong>Dr. Jan Duffy</strong> as your buyer's agent, you get
-              A career licensed since 2008 · 35 years in Las Vegas on your side—and it costs you nothing.
+              A career licensed since 2008 on your side—and it costs you nothing.
               The seller pays the commission, but the representation is yours.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
@@ -146,7 +146,7 @@ export default function BuyersPage() {
                     "Contract and disclosure review",
                     "Inspection coordination and repair negotiation",
                     "Lender and service provider referrals",
-                    "Licensed since 2008 · 35 years in Las Vegas",
+                    "Licensed since 2008",
                   ].map((item) => (
                     <li key={item} className="flex items-center">
                       <CheckCircle className="h-5 w-5 text-green-400 mr-2 flex-shrink-0" />
@@ -163,7 +163,7 @@ export default function BuyersPage() {
                   transaction—from the first showing to the closing table and beyond.
                 </p>
                 <div className="text-sm text-slate-500">
-                  Licensed since 2008 · 35 years in Las Vegas | $127M+ in Dr. Duffy Group career sales
+                  Licensed since 2008 | $127M+ in Dr. Duffy Group career sales
                 </div>
               </div>
             </div>
@@ -306,7 +306,7 @@ export default function BuyersPage() {
               Why Buy with Dr. Jan Duffy
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Not all real estate agents are created equal. Dr. Jan brings a career licensed since 2008 · 35 years in Las Vegas to every purchase.
+              Not all real estate agents are created equal. Dr. Jan brings a career licensed since 2008 to every purchase.
             </p>
             <div className="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
               <div className="text-center">
@@ -315,7 +315,7 @@ export default function BuyersPage() {
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">Local Expertise</h3>
                 <p className="text-slate-600 text-sm">
-                  Dr. Jan has been licensed since 2008, with 35 years in Las Vegas, and $127M+ in transactions
+                  Dr. Jan has been licensed since 2008, with licensed since 2008, and $127M+ in transactions
                 </p>
               </div>
               <div className="text-center">
@@ -337,7 +337,7 @@ export default function BuyersPage() {
                 "My job isn't just to show you houses—it's to make sure you don't overpay, that you
                 understand what you're buying, and that you're protected through every step of the
                 transaction. That's what real representation means. I treat 
-                every client like family and won't stop until we find the right home for your needs."
+                every client with direct attention and won't stop until we find the right home for your needs."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 <span className="inline-flex items-center gap-3 not-italic">
@@ -370,7 +370,7 @@ export default function BuyersPage() {
               {[
                 {
                   q: "How much do I need for a down payment in Las Vegas?",
-                  a: "Down payments vary by loan type: FHA requires 3.5%, conventional loans typically 3-20%, VA loans 0% for eligible veterans, and USDA loans 0% for rural areas. Nevada also offers down payment assistance programs for first-time buyers. Dr. Jan can connect you with lenders who specialize in low down payment programs.",
+                  a: "Down payments vary by loan type: FHA requires 3.5%, conventional loans typically 3-20%, VA loans 0% for eligible veterans, and USDA loans 0% for rural areas. Nevada also offers down payment assistance programs for first-time buyers. Dr. Jan Duffy can connect you with lenders who specialize in low down payment programs.",
                 },
                 {
                   q: "Should I get pre-approved before looking at homes?",
@@ -390,7 +390,7 @@ export default function BuyersPage() {
                 },
                 {
                   q: "How do I choose the right Las Vegas neighborhood?",
-                  a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills offer parks, trails, and community amenities. Dr. Jan can match you with the right neighborhood based on your priorities—commute, budget, home size, and amenities.",
+                  a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills offer parks, trails, and community amenities. Dr. Jan Duffy can match you with the right neighborhood based on your priorities—commute, budget, home size, and amenities.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
@@ -406,7 +406,7 @@ export default function BuyersPage() {
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Find Your Las Vegas Home?</h2>
             <p className="text-xl text-slate-300 mb-8">
               Questions about buying in Las Vegas? Call or text Dr. Jan Duffy for a free buyer
-              consultation. Get expert guidance backed by a career licensed since 2008 · 35 years in Las Vegas—the 
+              consultation. Get expert guidance backed by a career licensed since 2008—the 
               seller pays the commission, so representation is free for you.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

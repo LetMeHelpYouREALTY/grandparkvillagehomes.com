@@ -37,44 +37,6 @@ const neighborhoodSchema = {
   },
 };
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "What is the current median home price in Henderson?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: areaFaq("henderson"),
-      },
-    },
-    {
-      "@type": "Question",
-      name: "How does Henderson compare to Las Vegas?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Henderson is Nevada's second-largest city, with over 60 parks, multiple recreation centers, and quick access to the 215 Beltway and I-515/US-95. The Strip is about 15 minutes away and the airport about 12 minutes.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What are the best neighborhoods in Henderson?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Henderson's top neighborhoods include Green Valley (mature landscaping), Inspirada (resort-style amenities), MacDonald Highlands (luxury), Anthem, and Lake Las Vegas (waterfront living). Each offers distinct lifestyle options.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Why choose Dr. Jan Duffy for Henderson real estate?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Dr. Jan Duffy brings 35 years in Las Vegas real estate and $127M+ in closed transactions. She knows Henderson's communities, school zoning, and HOAs, and she works with both buyers and sellers.",
-      },
-    },
-  ],
-};
 
 export default function HendersonPage() {
   return (
@@ -83,11 +45,7 @@ export default function HendersonPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(neighborhoodSchema) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <Navbar />
+<Navbar />
       <main className="pt-24 pb-16">
         <div className="container mx-auto px-4">
           {/* Breadcrumb */}
@@ -128,7 +86,7 @@ export default function HendersonPage() {
               <p>
                 <strong>Henderson</strong> has quietly become one of the most desirable cities in the American
                 Southwest. As Nevada's second-largest city with over 320,000 residents, Henderson offers the
-                perfect balance of suburban tranquility and urban convenience. <strong>Dr. Jan Duffy</strong> brings a career licensed since 2008 · 35 years in Las Vegas to every Henderson transaction.
+                perfect balance of suburban tranquility and urban convenience. <strong>Dr. Jan Duffy</strong> brings a career licensed since 2008 to every Henderson transaction.
               </p>
               <p>
                 What sets Henderson apart? Start with space to get outside. The city operates over 60 parks and
@@ -290,7 +248,7 @@ export default function HendersonPage() {
             <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
                 "Henderson offers something for every budget—from condos in the $350,000s to guard-gated estates
-                over $2 million. Licensed since 2008 · 35 years in Las Vegas, I help clients cut through the options and find
+                over $2 million. Licensed since 2008, I help clients cut through the options and find
                 the community that fits their lifestyle. There's a reason Henderson keeps winning 'Best Places
                 to Live' awards."
               </blockquote>
@@ -340,7 +298,7 @@ export default function HendersonPage() {
                   Why choose Dr. Jan Duffy for Henderson real estate?
                 </h3>
                 <p className="text-slate-600">
-                  Dr. Jan Duffy brings a career licensed since 2008 · 35 years in Las Vegas and $127M+ in closed transactions.
+                  Dr. Jan Duffy brings a career licensed since 2008 and $127M+ in closed transactions.
                   She knows Henderson's communities, school zoning, and HOAs, and she works with both buyers
                   and sellers.
                 </p>

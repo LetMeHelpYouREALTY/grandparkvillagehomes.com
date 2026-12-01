@@ -370,7 +370,7 @@ export default function RelocationPage() {
               Why Relocate With Dr. Jan
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Licensed since 2008 · 35 years in Las Vegas and $127M+ in closed transactions. Your agent back
+              Licensed since 2008 and $127M+ in closed transactions. Your agent back
               home can connect directly with Dr. Jan to ensure a smooth transition—no gaps, no
               miscommunication.
             </p>
@@ -379,7 +379,7 @@ export default function RelocationPage() {
                 <Home className="h-12 w-12 text-blue-600 mx-auto mb-4" />
                 <h3 className="font-bold text-lg mb-2">Local Expertise</h3>
                 <p className="text-slate-600 text-sm">
-                  Licensed since 2008 · 35 years in Las Vegas, with a focus on Summerlin West and 55+ communities
+                  Licensed since 2008, with a focus on Summerlin West and 55+ communities
                 </p>
               </div>
               <div className="text-center p-6 bg-slate-50 rounded-xl">
@@ -393,7 +393,7 @@ export default function RelocationPage() {
                 <Users className="h-12 w-12 text-blue-600 mx-auto mb-4" />
                 <h3 className="font-bold text-lg mb-2">Trusted Referrals</h3>
                 <p className="text-slate-600 text-sm">
-                  Dr. Jan can recommend a trusted agent in your current area
+                  Dr. Jan Duffy can recommend a trusted agent in your current area
                 </p>
               </div>
             </div>
@@ -424,7 +424,7 @@ export default function RelocationPage() {
                 },
                 {
                   q: "Do you help coordinate the sale of my current home too?",
-                  a: "Yes! Dr. Jan can connect you with a trusted agent in your current city. This coordination ensures both transactions stay on track with synchronized timelines for a seamless transition.",
+                  a: "Yes! Dr. Jan Duffy can connect you with a trusted agent in your current city. This coordination ensures both transactions stay on track with synchronized timelines for a seamless transition.",
                 },
                 {
                   q: "What's the job market like in Las Vegas?",

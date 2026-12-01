@@ -34,52 +34,6 @@ export const metadata: Metadata = {
   ...selfCanonicalMetadata,
 };
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "How much can I save moving from California to Nevada?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Nevada has zero state income tax, saving Californians 9.3%-13.3% depending on income bracket. Combined with 40-60% lower home prices, a family earning $200K buying a $600K home could save $150K+ over 5 years compared to staying in California.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What neighborhoods do California relocators prefer in Las Vegas?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "California buyers typically gravitate toward Summerlin (similar to Irvine/coastal communities), Henderson (similar to San Diego suburbs, with new construction and a growing tech corridor), and The Ridges (comparable to Newport Coast luxury). These areas offer the quality and amenities California buyers expect.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "How long does it take to establish Nevada residency?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Nevada residency can be established immediately upon moving. To benefit from no state income tax, you should update your driver's license, register your vehicles, and register to vote in Nevada. Most people complete this within 30 days of their move.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What does my California home equity buy in Las Vegas?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "A typical $1.2M California home translates to $500K-$700K in Las Vegas with similar or better features. Many California sellers can buy a larger Las Vegas home AND pocket significant equity for retirement or investment.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Are there direct flights from Las Vegas to California?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes, Las Vegas has extensive flight options to California. Southwest, United, and other carriers offer dozens of daily flights to LAX, SFO, SAN, and other California airports. Flight times are typically 1-1.5 hours.",
-      },
-    },
-  ],
-};
 
 const realEstateAgentSchema = {
   "@context": "https://schema.org",
@@ -101,11 +55,7 @@ const realEstateAgentSchema = {
 export default function CaliforniaRelocatorPage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
+<script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(realEstateAgentSchema) }}
       />
@@ -439,7 +389,7 @@ export default function CaliforniaRelocatorPage() {
                 </h3>
                 <p className="text-slate-600">
                   Nevada public schools overall rank lower than California's, and ratings vary
-                  school by school. Dr. Jan can tell you which public schools are assigned to any
+                  school by school. Dr. Jan Duffy can tell you which public schools are assigned to any
                   home you're considering, so you can review them yourself. Private options are
                   also available.
                 </p>
@@ -454,7 +404,7 @@ export default function CaliforniaRelocatorPage() {
                 "I've helped hundreds of California buyers make the move to Las Vegas. The most
                 common reaction? 'Why didn't we do this sooner?' Between the tax savings, the space,
                 and the lifestyle, most clients can't believe what their California equity buys here.
-                Licensed since 2008 · 35 years in Las Vegas, I guide you through every step of the
+                Licensed since 2008, I guide you through every step of the
                 move—you don't have to figure this out alone."
               </blockquote>
               <cite className="text-slate-900 font-semibold">

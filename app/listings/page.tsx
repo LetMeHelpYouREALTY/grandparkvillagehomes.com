@@ -225,7 +225,7 @@ export default function ListingsPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Each Las Vegas neighborhood offers a unique lifestyle, from the resort-style living 
               of Summerlin to the master-planned communities of Henderson. Understanding these 
-              differences is crucial to finding a home that fits your needs. Licensed since 2008 · 35 years in Las Vegas, Dr. Jan Duffy provides 
+              differences is crucial to finding a home that fits your needs. Licensed since 2008, Dr. Jan Duffy provides 
               expert guidance on which neighborhoods match your priorities—whether that's schools, 
               commute times, amenities, or investment potential.
             </p>
@@ -265,7 +265,7 @@ export default function ListingsPage() {
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
               In today's competitive Las Vegas market, having expert representation can mean the 
               difference between winning your dream home and losing out. Dr. Jan Duffy brings 
-              deep local market knowledge from a career licensed since 2008 · 35 years in Las Vegas.
+              deep local market knowledge from a career licensed since 2008.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               <div className="text-center">
@@ -336,7 +336,7 @@ export default function ListingsPage() {
                   <h3 className="font-bold text-slate-900 mb-1">Get Pre-Approved for Financing</h3>
                   <p className="text-slate-600 text-sm">
                     A pre-approval letter shows sellers you're serious and gives you a clear budget. 
-                    Dr. Jan can connect you with trusted local lenders offering competitive rates. 
+                    Dr. Jan Duffy can connect you with trusted local lenders offering competitive rates. 
                     This typically takes 1-3 days with proper documentation.
                   </p>
                 </div>
@@ -429,7 +429,7 @@ export default function ListingsPage() {
                 <p className="text-slate-600">
                   Down payment requirements vary by loan type: FHA loans require 3.5%, conventional 
                   loans typically 3-20%, VA loans 0% for eligible veterans. Nevada also offers down 
-                  payment assistance programs for first-time buyers. Dr. Jan can connect you with 
+                  payment assistance programs for first-time buyers. Dr. Jan Duffy can connect you with 
                   lenders who specialize in various loan programs.
                 </p>
               </div>

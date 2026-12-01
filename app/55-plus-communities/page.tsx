@@ -54,60 +54,6 @@ export const metadata: Metadata = {
   ...selfCanonicalMetadata,
 };
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "What are the age requirements for 55+ communities in Las Vegas?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Per the Housing for Older Persons Act (HOPA), at least 80% of occupied units must have one resident 55 or older. The remaining 20% can be younger, but some communities require all residents to be 55+. Spouses can be younger in most communities.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Can I buy in a 55+ community if I'm under 55?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Generally no, but there are exceptions. You may purchase if you'll be 55 by close of escrow, or as an investor who will rent to 55+ tenants. Some communities allow residents 45-54 in limited circumstances. Dr. Jan can explain each community's specific rules.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What do HOA fees cover in 55+ communities?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "HOA fees in Las Vegas 55+ communities typically cover access to clubhouses, pools, fitness centers, golf courses, organized activities, landscaping, and exterior maintenance. Fees range from $150-$500/month depending on amenities. Some communities have separate golf memberships.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Are 55+ communities a good investment?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Over the long run, Las Vegas 55+ homes have held value well, but no one can promise future gains. Sun City Summerlin homes sold at a $510,000 median over the 12 months to August 2026 (MLS closed sales). The lifestyle amenities also make properties easier to sell.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Can grandchildren visit or stay in 55+ communities?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes, most communities allow guests of any age to visit and stay temporarily (typically 30-90 days per year). However, children cannot be permanent residents. Each community has specific guest policies that Dr. Jan Duffy can explain.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Why do California residents move to Las Vegas 55+ communities?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "California retirees choose Las Vegas for no state income tax, lower property prices (often 50-60% less than California), lower cost of living, warm weather, world-class healthcare, and the ability to get more home and amenities for their money. Many can sell their California home and buy in Las Vegas with cash to spare.",
-      },
-    },
-  ],
-};
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
@@ -330,11 +276,7 @@ const lifestyleBenefits = [
 export default function FiftyFiveCommunitiesPage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
+<script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
@@ -439,7 +381,7 @@ export default function FiftyFiveCommunitiesPage() {
                         45 min
                       </div>
                       <div className="text-sm text-slate-600">
-                        Flight to See Family
+                        Easy flight connections
                       </div>
                     </div>
                   </div>
@@ -683,7 +625,7 @@ export default function FiftyFiveCommunitiesPage() {
                 typical purchase. You need to understand HOA rules, age
                 verification processes, and how the community fits your
                 lifestyle. As a 55+
-                specialist licensed since 2008 · 35 years in Las Vegas, I guide clients through
+                specialist licensed since 2008, I guide clients through
                 every step—from touring amenities to reviewing HOA documents. Many
                 clients are relocating from California, and they rely on my local
                 knowledge to make confident decisions."
@@ -724,7 +666,7 @@ export default function FiftyFiveCommunitiesPage() {
                   Generally no, but there are exceptions. You may purchase if
                   you'll be 55 by close of escrow, or as an investor who will rent
                   to 55+ tenants. Some communities allow residents 45-54 in
-                  limited circumstances. Dr. Jan can explain each community's
+                  limited circumstances. Dr. Jan Duffy can explain each community's
                   specific rules.
                 </p>
               </div>
@@ -812,7 +754,7 @@ export default function FiftyFiveCommunitiesPage() {
                 <div>
                   <h3 className="font-bold text-slate-900 mb-1">Licensed Since 2008</h3>
                   <p className="text-slate-600 text-sm">
-                    Licensed since 2008 · 35 years in Las Vegas and $127M+ in closed
+                    Licensed since 2008 and $127M+ in closed
                     transactions. That track record matters when you're making
                     one of life's biggest decisions.
                   </p>

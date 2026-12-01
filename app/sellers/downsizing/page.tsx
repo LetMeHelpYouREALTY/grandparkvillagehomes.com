@@ -85,8 +85,8 @@ export default function DownsizingPage() {
                   Your Current Home
                 </h3>
                 <p className="text-slate-300 mb-4">
-                  Large family home you've owned for 15+ years. 4-5 bedrooms, big yard,
-                  endless maintenance. Kids are gone, and it's more space than you need.
+                  Larger home you've owned for 15+ years. 4-5 bedrooms, big yard,
+                  endless maintenance. The household size has changed, and it's more space than you need.
                 </p>
                 <div className="text-2xl font-bold text-blue-400">Value: $650K-$900K</div>
               </div>
@@ -323,7 +323,7 @@ export default function DownsizingPage() {
                   <li className="flex items-start">
                     <Users className="h-5 w-5 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
                     <div>
-                      <strong>Guest Space:</strong> Kids and grandkids still visit. Consider a home with a guest room or nearby vacation rentals for overflow.
+                      <strong>Guest Space:</strong> Relatives still visit. Consider a home with a guest room or nearby vacation rentals for overflow.
                     </div>
                   </li>
                   <li className="flex items-start">
@@ -405,7 +405,7 @@ export default function DownsizingPage() {
               {[
                 {
                   q: "How much can I expect to pocket when downsizing?",
-                  a: "Most downsizers moving from large family homes ($650K-$900K) to 55+ communities or condos ($400K-$550K) walk away with $150,000-$350,000+ in net equity after all costs. Dr. Jan provides a detailed projection based on your specific situation.",
+                  a: "Most downsizers moving from larger homes ($650K-$900K) to 55+ communities or condos ($400K-$550K) walk away with $150,000-$350,000+ in net equity after all costs. Dr. Jan provides a detailed projection based on your specific situation.",
                 },
                 {
                   q: "What if my home needs repairs before selling?",
@@ -413,7 +413,7 @@ export default function DownsizingPage() {
                 },
                 {
                   q: "How do I choose between 55+ communities?",
-                  a: "Key factors include HOA fees and what they cover, community size and culture, amenities that match your interests, location relative to family/healthcare, and financial stability of the HOA. Dr. Jan tours communities with you and provides unbiased comparisons.",
+                  a: "Key factors include HOA fees and what they cover, community size and culture, amenities that match your interests, location relative to relatives and healthcare, and financial stability of the HOA. Dr. Jan tours communities with you and provides unbiased comparisons.",
                 },
                 {
                   q: "Can I buy before selling my current home?",
@@ -440,7 +440,7 @@ export default function DownsizingPage() {
                 and now deserve to enjoy life without maintaining a 4,000 square
                 foot house. I help them extract the equity they've earned, find a home that fits
                 their current lifestyle, and often pocket significant cash for travel or just
-                peace of mind. Licensed since 2008 · 35 years in Las Vegas, I have the experience and compassion this transition requires."
+                peace of mind. Licensed since 2008, I have the experience and compassion this transition requires."
               </blockquote>
               <cite className="text-slate-300 font-semibold">
                 <span className="inline-flex items-center gap-3 not-italic">

@@ -25,7 +25,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     { question: "Can I use a buyer's agent for new construction?",
       answer: "Yes — and you should. Builder representation is free to buyers (the builder pays the commission), but an independent agent like Dr. Jan negotiates upgrades, closing costs, and contract terms that on-site sales reps won't offer on their own." },
     { question: "What schools serve this community?",
-      answer: "School assignments are based on your specific address. Dr. Jan can provide the exact school district information for any home you're considering in this community." },
+      answer: "School assignments are based on your specific address. Dr. Jan Duffy can provide the exact school district information for any home you're considering in this community." },
   ],
 
   luxury: [
@@ -47,7 +47,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     { question: "What are the age requirements for 55+ communities in Las Vegas?",
       answer: "Federal law (HUD's Housing for Older Persons Act) requires that 80% of occupied units have at least one resident who is 55+. Most Las Vegas communities enforce this strictly. Dr. Jan knows the exact rules for Sun City Summerlin, Del Webb, Trilogy, and Heritage at Stonebridge." },
     { question: "What amenities do Las Vegas 55+ communities offer?",
-      answer: "Top communities offer golf courses, resort pools, fitness centers, tennis and pickleball courts, social clubs, arts studios, and on-site restaurants. Sun City Summerlin has 3 golf courses and 5 recreation centers. Heritage at Stonebridge has a 27,000 sq ft clubhouse. Dr. Jan can match your lifestyle priorities to the right community." },
+      answer: "Top communities offer golf courses, resort pools, fitness centers, tennis and pickleball courts, social clubs, arts studios, and on-site restaurants. Sun City Summerlin has 3 golf courses and 5 recreation centers. Heritage at Stonebridge has a 27,000 sq ft clubhouse. Dr. Jan Duffy can match your lifestyle priorities to the right community." },
     { question: "Are 55+ homes more affordable than standard neighborhoods?",
       answer: "Generally yes — 55+ homes in Las Vegas range from $280K to $900K+ depending on community and size. Sun City tends to be the most affordable, while Heritage at Stonebridge and Trilogy command a premium for newer construction and amenities." },
     { question: "Can family members under 55 visit or live with me?",
@@ -168,7 +168,7 @@ export const FAQ_DOMAIN_OVERRIDES: Record<string, FAQ[]> = {
     {
       question: "What helps on a first Grand Park builder tour?",
       answer:
-        "Bring a pre-approval or proof of funds, your must-have layout list, and target move-in timing. Dr. Jan can attend tours with you and document incentives, lot premiums, and option packages at each sales office — call (702) 500-1942 to schedule.",
+        "Bring a pre-approval or proof of funds, your must-have layout list, and target move-in timing. Dr. Jan Duffy can attend tours with you and document incentives, lot premiums, and option packages at each sales office — call (702) 500-1942 to schedule.",
     },
   ],
 

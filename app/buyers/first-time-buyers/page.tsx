@@ -21,7 +21,7 @@ import PageIllustration from "@/components/PageIllustration";
 export const metadata: Metadata = {
   title: "First-Time Home Buyers Las Vegas",
   description:
-    "First-time buyer in Las Vegas? Down payment assistance, builder incentives, and expert guidance from Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas. Call (702) 500-1942.",
+    "First-time buyer in Las Vegas? Down payment assistance, builder incentives, and expert guidance from Dr. Jan Duffy, licensed since 2008. Call (702) 500-1942.",
   keywords: [
     "first time home buyer Las Vegas",
     "first time buyer Nevada",
@@ -33,53 +33,11 @@ export const metadata: Metadata = {
   ...selfCanonicalMetadata,
 };
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "How much down payment do I need for my first home in Las Vegas?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Down payment requirements vary by loan type: FHA loans require 3.5% down, conventional loans can be as low as 3%, VA loans require 0% down for eligible veterans, and Nevada down payment assistance programs can provide up to $15,000 for qualified buyers.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What is the FHA loan limit in Las Vegas for 2026?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "The 2026 FHA loan limit for Las Vegas (Clark County) is $498,257 for a single-family home. This allows first-time buyers to purchase homes up to approximately $515,000 with 3.5% down.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What neighborhoods are best for first-time buyers in Las Vegas?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Top neighborhoods for first-time buyers include North Las Vegas ($405,000 median sold, August 2026), Mountains Edge ($472,500, August 2026), and Centennial Hills ($535,000, 100 days to October 2026). These areas offer new construction options and parks below Summerlin and Henderson prices.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Are there builder incentives for first-time buyers?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes! Las Vegas builders currently offer significant incentives: closing cost credits up to 6%, rate buydowns as low as 4.99%, and upgrade packages worth $15K-$50K. These incentives can make new construction more affordable than resale homes.",
-      },
-    },
-  ],
-};
 
 export default function FirstTimeBuyersPage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <Navbar />
+<Navbar />
       <main className="pt-24 pb-16">
         <div className="container mx-auto px-4">
           {/* Breadcrumb */}
@@ -451,7 +409,7 @@ export default function FirstTimeBuyersPage() {
                 </h3>
                 <p className="text-slate-600">
                   FHA loans accept scores as low as 580 (3.5% down) or 500 (10% down). Conventional loans
-                  typically require 620+. Better scores mean better rates. Dr. Jan can connect you with
+                  typically require 620+. Better scores mean better rates. Dr. Jan Duffy can connect you with
                   lenders who work with all credit situations.
                 </p>
               </div>
@@ -485,7 +443,7 @@ export default function FirstTimeBuyersPage() {
               <blockquote className="text-lg text-slate-700 italic mb-4">
                 "Buying your first home is exciting AND overwhelming. My job is to make it less
                 overwhelming. I walk first-time buyers through every step, explain everything in
-                plain English, and make sure you're confident in your decision. Licensed since 2008 · 35 years in Las Vegas, I know the lenders, builders, and neighborhoods that can help you."
+                plain English, and make sure you're confident in your decision. Licensed since 2008, I know the lenders, builders, and neighborhoods that can help you."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 <span className="inline-flex items-center gap-3 not-italic">

@@ -14,7 +14,6 @@ import type { Metadata } from "next";
 import SchemaScript from "@/components/SchemaScript";
 import {
   generateSeniorCommunitySchema,
-  generateFAQSchema,
   combineSchemas,
 } from "@/lib/schema";
 
@@ -50,29 +49,6 @@ const communityAmenities = [
   { name: "Social Clubs", description: "80+ clubs and activity groups" },
 ];
 
-// FAQ data for schema
-const sunCityAnthemFaqs = [
-  {
-    question: "What is the age requirement for Sun City Anthem?",
-    answer:
-      "Sun City Anthem is a 55+ active adult community. At least one resident in each home must be 55 or older, and no residents under 19 are permitted.",
-  },
-  {
-    question: "What are the HOA fees at Sun City Anthem?",
-    answer:
-      "Monthly HOA fees at Sun City Anthem range from $180-$230 depending on the neighborhood and home type. Fees cover access to all community amenities, common area maintenance, and some utilities.",
-  },
-  {
-    question: "What is the price range for homes in Sun City Anthem?",
-    answer:
-      "Homes in Sun City Anthem range from approximately $350,000 to $1.2 million. The Liberty section offers more affordable options, while Heritage and Eagle's Landing feature premium homes with the best views.",
-  },
-  {
-    question: "Does Sun City Anthem have golf courses?",
-    answer:
-      "Yes, Sun City Anthem residents have access to two championship golf courses: Anthem Country Club (members-only) and the adjacent Revere Golf Club (public). Residents enjoy discounted rates and priority tee times.",
-  },
-];
 
 // Combined page schemas
 const pageSchemas = combineSchemas(
@@ -88,8 +64,7 @@ const pageSchemas = combineSchemas(
     latitude: 35.9631,
     longitude: -115.0892,
     ageRestriction: "55+",
-  }),
-  generateFAQSchema(sunCityAnthemFaqs)
+  })
 );
 
 export default function SunCityAnthemPage() {
@@ -297,7 +272,7 @@ export default function SunCityAnthemPage() {
                 "Sun City Anthem pairs Henderson's mountain scenery and two championship golf
                 courses with the Del Webb lifestyle. The views from the upper sections
                 are spectacular, and the Anthem Center rivals any resort clubhouse I've seen.
-                Licensed since 2008 · 35 years in Las Vegas, I help buyers find
+                Licensed since 2008, I help buyers find
                 the right balance of views, price, and proximity to amenities."
               </blockquote>
               <cite className="text-slate-900 font-semibold">

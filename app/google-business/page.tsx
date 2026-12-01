@@ -30,7 +30,7 @@ import { realscoutRange } from "@/lib/realscout-ranges";
 export const metadata: Metadata = {
   title: "Dr. Jan Duffy, REALTOR® Las Vegas",
   description:
-    "Dr. Jan Duffy is a trusted Las Vegas REALTOR® licensed since 2008 · 35 years in Las Vegas. Specializing in Summerlin, Henderson, 55+ communities, California relocation, and luxury homes. Call (702) 500-1942.",
+    "Dr. Jan Duffy is a trusted Las Vegas REALTOR® licensed since 2008. Specializing in Summerlin, Henderson, 55+ communities, California relocation, and luxury homes. Call (702) 500-1942.",
   keywords: [
     "Dr. Jan Duffy realtor",
     "Las Vegas real estate agent",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Dr. Jan Duffy - Grand Park Village Homes",
-    description: "Trusted Las Vegas REALTOR® licensed since 2008 · 35 years in Las Vegas. Summerlin, Henderson, luxury homes, 55+ communities.",
+    description: "Trusted Las Vegas REALTOR® licensed since 2008. Summerlin, Henderson, luxury homes, 55+ communities.",
     url: "https://www.grandparkvillagehomes.com/google-business",
     type: "profile",
   },

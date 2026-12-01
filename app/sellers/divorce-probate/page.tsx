@@ -430,7 +430,7 @@ export default function DivorceProbatePage() {
                 },
                 {
                   q: "Do I need to make repairs before selling an estate property?",
-                  a: "Not necessarily. Many estate sales are 'as-is' to avoid further estate expenses. Dr. Jan can advise on whether minimal improvements would significantly increase the sale price. She also has connections to estate cleanout services and can coordinate property preparation.",
+                  a: "Not necessarily. Many estate sales are 'as-is' to avoid further estate expenses. Dr. Jan Duffy can advise on whether minimal improvements would significantly increase the sale price. She also has connections to estate cleanout services and can coordinate property preparation.",
                 },
                 {
                   q: "What if the divorcing parties disagree on the listing price?",
@@ -442,7 +442,7 @@ export default function DivorceProbatePage() {
                 },
                 {
                   q: "What happens to the mortgage during a divorce sale?",
-                  a: "The mortgage is paid off at closing from the sale proceeds. If the home is underwater (worth less than owed), options include short sale negotiation with the lender or other arrangements. Dr. Jan can advise on the best approach for your situation.",
+                  a: "The mortgage is paid off at closing from the sale proceeds. If the home is underwater (worth less than owed), options include short sale negotiation with the lender or other arrangements. Dr. Jan Duffy can advise on the best approach for your situation.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-white border border-slate-200 rounded-lg p-6">
@@ -464,7 +464,7 @@ export default function DivorceProbatePage() {
                 <Shield className="h-10 w-10 text-blue-600 mx-auto mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Licensed Since 2008</h3>
                 <p className="text-slate-600 text-sm">
-                  Dr. Jan has been licensed since 2008, with 35 years in Las Vegas, and 500+ successful transactions. She
+                  Dr. Jan has been licensed since 2008, with licensed since 2008, and 500+ successful transactions. She
                   prices with care and explains each step, so everyone involved knows where
                   things stand.
                 </p>

@@ -173,7 +173,7 @@ export default async function Home() {
                 Why Work With Dr. Jan Duffy?
               </h2>
               <p className="text-lg text-slate-600">
-                A career licensed since 2008 · 35 years in Las Vegas and one agent from first call
+                A career licensed since 2008 and one agent from first call
                 to closing.
               </p>
             </div>
@@ -192,7 +192,7 @@ export default async function Home() {
                 {
                   icon: TrendingUp,
                   title: "$127M+ Sold",
-                  desc: "Licensed since 2008 · 35 years in Las Vegas",
+                  desc: "Licensed since 2008",
                 },
                 {
                   icon: HomeIcon,
@@ -376,7 +376,7 @@ export default async function Home() {
               </a>
             </div>
             <p className="mt-6 text-blue-200 text-sm">
-              Dr. Jan Duffy, REALTOR® | Licensed since 2008 · 35 years in Las Vegas
+              Dr. Jan Duffy, REALTOR® | Licensed since 2008
             </p>
           </div>
         </section>

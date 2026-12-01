@@ -27,7 +27,7 @@ import PageIllustration from "@/components/PageIllustration";
 export const metadata: Metadata = {
   title: "About Dr. Jan Duffy | Grand Park & Summerlin West Real Estate",
   description:
-    "Dr. Jan Duffy is a REALTOR® licensed since 2008 · 35 years in Las Vegas and $127M+ in closed transactions. Meet your trusted agent for Grand Park and Summerlin West. Call (702) 500-1942.",
+    "Dr. Jan Duffy is a REALTOR® licensed since 2008 and $127M+ in closed transactions. Meet your trusted agent for Grand Park and Summerlin West. Call (702) 500-1942.",
   authors: [{ name: "Dr. Jan Duffy", url: "https://www.grandparkvillagehomes.com/about" }],
   keywords: [
     "Dr. Jan Duffy",
@@ -48,7 +48,7 @@ const personSchema = {
   jobTitle: "REALTOR®",
   image: "https://www.grandparkvillagehomes.com/images/agent/dr-jan-duffy-grand-park-circle.png",
   description:
-    "Licensed real estate agent with Berkshire Hathaway HomeServices Nevada Properties, with 35 years serving Las Vegas, Henderson, and Summerlin.",
+    "Licensed real estate agent with Berkshire Hathaway HomeServices Nevada Properties, serving Las Vegas, Henderson, and Summerlin.",
   telephone: "+17025001942",
   email: "homes@heyberkshire.com",
   url: "https://www.grandparkvillagehomes.com/about",
@@ -141,7 +141,7 @@ export default function AboutPage() {
               Meet Dr. Jan Duffy
             </h1>
             <p className="text-xl text-slate-700 font-medium mb-4">
-              Dr. Jan Duffy is a REALTOR® licensed since 2008 · 35 years in Las Vegas.
+              Dr. Jan Duffy is a REALTOR® licensed since 2008.
             </p>
             <p className="text-xl text-slate-600">
               Summerlin West and 55+ specialist. Whether you're buying, selling, investing, or
@@ -161,7 +161,7 @@ export default function AboutPage() {
 
                 <div className="prose prose-lg text-slate-700 mb-8 space-y-4">
                   <p>
-                    I've been licensed since 2008 · 35 years in Las Vegas. I bring that local knowledge
+                    I've been licensed since 2008. I bring that local knowledge
                     to every client I serve, from first showing to closing day.
                   </p>
                   <p>
@@ -177,7 +177,7 @@ export default function AboutPage() {
                     has the experience to deliver results.
                   </p>
                   <p>
-                    I believe in treating every client like family. Whether you're a first-time 
+                    I believe in clear communication and steady follow-through. Whether you're a first-time 
                     buyer navigating the process for the first time, a luxury home seeker requiring 
                     discretion, or an investor building a rental portfolio, I provide the same 
                     level of dedication, expertise, and personalized attention. Real estate is 
@@ -233,7 +233,7 @@ export default function AboutPage() {
                 <blockquote className="border-l-4 border-blue-600 pl-6 italic text-slate-700">
                   "My job isn't just to show you houses—it's to make sure you don't overpay, that
                   you understand what you're buying, and that you're protected through every step of
-                  the transaction. I treat every client like family and won't stop until we achieve 
+                  the transaction. I stay with every client through closing and won't stop until we achieve 
                   your real estate goals."
                   <cite className="block mt-2 text-slate-900 font-semibold not-italic">
                     <span className="inline-flex items-center gap-3 not-italic">
@@ -339,7 +339,7 @@ export default function AboutPage() {
                 </div>
                 <h3 className="font-bold text-xl mb-2">Licensed Since 2008</h3>
                 <p className="text-slate-300 text-sm">
-                  Licensed since 2008 · 35 years in Las Vegas and $127M+ in closed transactions.
+                  Licensed since 2008 and $127M+ in closed transactions.
                 </p>
               </div>
               <div className="text-center">

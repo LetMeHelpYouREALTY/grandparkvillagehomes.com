@@ -4,7 +4,7 @@ const features = [
   {
     icon: Shield,
     title: "Trusted Expertise",
-    description: "Licensed since 2008 · 35 years in Las Vegas, serving Las Vegas and Henderson with proven results.",
+    description: "Licensed since 2008, serving Las Vegas and Henderson with proven results.",
   },
   {
     icon: TrendingUp,

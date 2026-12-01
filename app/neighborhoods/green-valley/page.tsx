@@ -59,7 +59,7 @@ const faqSchema = {
       name: "Is Green Valley a good investment?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Green Valley has shown consistent appreciation due to its central Henderson location, built-out infrastructure, and steady buyer demand. Dr. Jan can provide a detailed market analysis.",
+        text: "Green Valley has shown consistent appreciation due to its central Henderson location, built-out infrastructure, and steady buyer demand. Dr. Jan Duffy can provide a detailed market analysis.",
       },
     },
   ],
@@ -125,7 +125,7 @@ export default function GreenValleyPage() {
                 that are already built out.
               </p>
               <p>
-                <strong>Dr. Jan Duffy</strong> brings a career licensed since 2008 · 35 years in Las Vegas to
+                <strong>Dr. Jan Duffy</strong> brings a career licensed since 2008 to
                 Green Valley. She knows which streets offer the best mountain views, how lot sizes and
                 floor plans vary, and which HOAs maintain their communities to the highest standards.
                 That local knowledge gives Green Valley buyers and sellers a real advantage.
@@ -309,7 +309,7 @@ export default function GreenValleyPage() {
                   Is Green Valley a good investment?
                 </h3>
                 <p className="text-slate-600">
-                  Green Valley has shown consistent appreciation due to its central Henderson location, built-out infrastructure, and steady buyer demand. Dr. Jan can provide a detailed market analysis.
+                  Green Valley has shown consistent appreciation due to its central Henderson location, built-out infrastructure, and steady buyer demand. Dr. Jan Duffy can provide a detailed market analysis.
                 </p>
               </div>
             </div>

@@ -96,7 +96,7 @@ export default function TheRidgesPage() {
               The Ridges Homes for Sale
             </h1>
             <p className="text-xl text-slate-600">
-              Las Vegas's most prestigious address. Experience The Ridges luxury with{" "}
+              A well-known address in Summerlin. Experience The Ridges luxury with{" "}
               <strong>Dr. Jan Duffy</strong>.
             </p>
           </div>
@@ -115,7 +115,7 @@ export default function TheRidgesPage() {
                 within Summerlin along the foothills of Red Rock Canyon, this guard-gated
                 community offers estate-quality homes with panoramic views of the Las Vegas Strip, the
                 surrounding mountains, and the pristine desert landscape. When discerning buyers
-                search for Las Vegas luxury, <strong>Dr. Jan Duffy</strong> brings a career licensed since 2008 · 35 years in Las Vegas and
+                search for Las Vegas luxury, <strong>Dr. Jan Duffy</strong> brings a career licensed since 2008 and
                 experience to match The Ridges' standard of excellence.
               </p>
               <p>
@@ -280,7 +280,7 @@ export default function TheRidgesPage() {
                 privacy, and attention to detail. She provides the white-glove service that
                 Ridges buyers and sellers expect, from confidential off-market transactions to coordination
                 with architects, designers, and property managers. When the stakes are measured in millions,
-                A career licensed since 2008 · 35 years in Las Vegas matters.
+                A career licensed since 2008 matters.
               </p>
             </div>
           </section>
@@ -349,7 +349,7 @@ export default function TheRidgesPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Contact Dr. Jan Duffy for a confidential consultation about buying or selling
-              in Las Vegas's most prestigious community.
+              in The Ridges community in Summerlin.
             </p>
             <a
               href="tel:+17025001942"
