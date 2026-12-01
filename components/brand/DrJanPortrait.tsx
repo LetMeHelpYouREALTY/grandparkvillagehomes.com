@@ -69,7 +69,8 @@ export async function DrJanPortrait({
           alt={copy.alt}
           width={128}
           height={128}
-          priority
+          // Do not priority-preload — competes with the page hero LCP image.
+          loading="lazy"
           className="mx-auto h-24 w-24 rounded-full border border-white/40 md:h-28 md:w-28"
         />
         <figcaption className="mt-3 text-sm font-medium tracking-wide text-white">
