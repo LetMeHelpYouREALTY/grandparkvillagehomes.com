@@ -167,25 +167,24 @@ export default function SouthernHighlandsPage() {
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
                   Southern Highlands is served by Clark County School District. Schools serving the
-                  area include:
+                  area include the following. Check each address&apos;s CCSD school zone before you buy.
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Elementary Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Elise Wolff Elementary</li>
-                      <li>• Janet Lundahl Elementary</li>
-                      <li>• Robert Forbuss Elementary</li>
-                      <li>• Floyd Elementary</li>
+                      <li>• Charles & Phyllis Frias Elementary</li>
+                      <li>• Evelyn Stuckey Elementary</li>
+                      <li>• Aldeane Comito Ries Elementary</li>
                     </ul>
                   </div>
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Coronado High School</li>
+                      <li>• Desert Oasis High School</li>
                       <li>• Liberty High School</li>
-                      <li>• Del Webb Middle School</li>
-                      <li>• Mannion Middle School</li>
+                      <li>• Coronado High School</li>
+                      <li>• Lois & Jerry Tarkanian Middle School</li>
                     </ul>
                   </div>
                   <div>

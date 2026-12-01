@@ -51,7 +51,7 @@ const faqSchema = {
       name: "Which schools serve Inspirada?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Inspirada is served by Clark County School District schools, including Inspirada Elementary, Del Webb Middle School, and Coronado High School, with newer facilities built for the growing community. Private options include Henderson International and Pinecrest Academy. Verify school assignments for any specific address with CCSD.",
+        text: "Inspirada is served by Clark County School District. Public schools near the community include Shirley & Bill Wallin Elementary, Del Webb Middle School, and Coronado High School. Private options include Henderson International and Pinecrest Academy. Verify school assignments for any specific address with CCSD.",
       },
     },
     {
@@ -167,26 +167,24 @@ export default function InspiradaPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Inspirada School Districts</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Inspirada is served by Clark County School District schools, with newer facilities
-                  built to serve the growing community:
+                  Inspirada is served by Clark County School District. Schools near the community
+                  include the following. Check each address&apos;s CCSD school zone before you buy.
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Elementary Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Inspirada Elementary (New)</li>
-                      <li>• Lomie Heard Elementary</li>
+                      <li>• Robert & Sandy Ellis Elementary</li>
+                      <li>• Shirley & Bill Wallin Elementary</li>
                       <li>• Glen Taylor Elementary</li>
-                      <li>• Wright Elementary</li>
                     </ul>
                   </div>
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
                       <li>• Coronado High School</li>
-                      <li>• Foothill High School</li>
+                      <li>• Liberty High School</li>
                       <li>• Del Webb Middle School</li>
-                      <li>• Mannion Middle School</li>
                     </ul>
                   </div>
                   <div>
@@ -324,7 +322,7 @@ export default function InspiradaPage() {
                   Which schools serve Inspirada?
                 </h3>
                 <p className="text-slate-600">
-                  Inspirada is served by Clark County School District schools, including Inspirada Elementary, Del Webb Middle School, and Coronado High School, with newer facilities built for the growing community. Private options include Henderson International and Pinecrest Academy. Verify school assignments for any specific address with CCSD.
+                  Inspirada is served by Clark County School District. Public schools near the community include Shirley & Bill Wallin Elementary, Del Webb Middle School, and Coronado High School. Private options include Henderson International and Pinecrest Academy. Verify school assignments for any specific address with CCSD.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

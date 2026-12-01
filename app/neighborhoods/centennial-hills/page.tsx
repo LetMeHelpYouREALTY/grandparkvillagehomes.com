@@ -164,17 +164,17 @@ export default function CentennialHillsPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Centennial Hills School Districts</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Schools serving the Centennial Hills area include:
+                  Schools serving the Centennial Hills area include the following. Check each
+                  address&apos;s CCSD school zone before you buy.
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Elementary Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Ober Elementary</li>
-                      <li>• Cashman Elementary</li>
+                      <li>• Betsy Rhodes Elementary</li>
+                      <li>• Joseph M. Neal Elementary</li>
+                      <li>• Sandra L. Thompson Elementary</li>
                       <li>• Scherkenbach Elementary</li>
-                      <li>• Hummel Elementary</li>
-                      <li>• McMillan Elementary</li>
                     </ul>
                   </div>
                   <div>
@@ -183,7 +183,7 @@ export default function CentennialHillsPage() {
                       <li>• Centennial High School</li>
                       <li>• Shadow Ridge High School</li>
                       <li>• Arbor View High School</li>
-                      <li>• Becker Middle School</li>
+                      <li>• Ralph Cadwallader Middle School</li>
                       <li>• Escobedo Middle School</li>
                     </ul>
                   </div>
