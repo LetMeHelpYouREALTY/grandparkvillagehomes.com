@@ -6,6 +6,7 @@ import FAQSection from "@/components/sections/FAQSection";
 import Footer from "@/components/layouts/Footer";
 import Link from "next/link";
 import Image from "next/image";
+import type { Metadata } from "next";
 import {
   Phone,
   Home as HomeIcon,
@@ -22,8 +23,14 @@ import { getFaqsForDomain } from "@/lib/faq-config";
 import { realscoutRange } from "@/lib/realscout-ranges";
 import { vegasMarket as v } from "@/lib/vegas-market";
 import { usd } from "@/lib/format";
-import { agentInfo } from "@/lib/site-config";
+import { agentInfo, siteConfig } from "@/lib/site-config";
 import { GRAND_PARK_AREA_SERVED } from "@/lib/schema";
+
+/** Page-level export for SEO CI; root layout still supplies canonical/robots. */
+export const metadata: Metadata = {
+  title: "Grand Park Village | Homes by Dr. Jan Duffy",
+  description: siteConfig.description,
+};
 
 // Maps pageType → human-readable FAQ section title/subtitle
 const FAQ_SECTION_COPY: Record<string, { title: string; subtitle: string }> = {
