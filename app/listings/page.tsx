@@ -12,7 +12,10 @@ import {
 } from "lucide-react";
 import type { Metadata } from "next";
 import { vegasMarket } from "@/lib/vegas-market";
-import MarketStatsBlock, { valleyStats, valleySource } from "@/components/MarketStatsBlock";
+import MarketStatsBlock, {
+  valleyStats,
+  valleySource,
+} from "@/components/MarketStatsBlock";
 import { areaMarket, areaMoney } from "@/lib/area-market";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
@@ -39,7 +42,8 @@ const listingsSchema = {
   "@context": "https://schema.org",
   "@type": "RealEstateListing",
   name: "Las Vegas MLS Property Listings",
-  description: "Live MLS property listings for Las Vegas, Henderson, and Summerlin homes for sale",
+  description:
+    "Live MLS property listings for Las Vegas, Henderson, and Summerlin homes for sale",
   provider: {
     "@type": "RealEstateAgent",
     name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
@@ -53,20 +57,52 @@ const listingsSchema = {
 };
 
 const popularSearches = [
-  { name: "Summerlin Homes", href: "/neighborhoods/summerlin", count: "1,200+" },
-  { name: "Henderson Properties", href: "/neighborhoods/henderson", count: "980+" },
+  {
+    name: "Summerlin Homes",
+    href: "/neighborhoods/summerlin",
+    count: "1,200+",
+  },
+  {
+    name: "Henderson Properties",
+    href: "/neighborhoods/henderson",
+    count: "980+",
+  },
   { name: "Green Valley", href: "/neighborhoods/green-valley", count: "450+" },
-  { name: "The Ridges Luxury", href: "/neighborhoods/the-ridges", count: "85+" },
+  {
+    name: "The Ridges Luxury",
+    href: "/neighborhoods/the-ridges",
+    count: "85+",
+  },
   { name: "55+ Communities", href: "/55-plus-communities", count: "320+" },
   { name: "New Construction", href: "/new-construction", count: "600+" },
 ];
 
 const priceRanges = [
-  { range: "Under $400K", description: "Starter homes, condos, townhomes", count: "1,500+" },
-  { range: "$400K - $600K", description: "Single-family homes, resale and new builds", count: "2,100+" },
-  { range: "$600K - $1M", description: "Premium locations, larger homes", count: "1,200+" },
-  { range: "$1M - $2M", description: "Luxury homes, guard-gated communities", count: "450+" },
-  { range: "$2M+", description: "Ultra-luxury estates, custom builds", count: "180+" },
+  {
+    range: "Under $400K",
+    description: "Starter homes, condos, townhomes",
+    count: "1,500+",
+  },
+  {
+    range: "$400K - $600K",
+    description: "Single-family homes, resale and new builds",
+    count: "2,100+",
+  },
+  {
+    range: "$600K - $1M",
+    description: "Premium locations, larger homes",
+    count: "1,200+",
+  },
+  {
+    range: "$1M - $2M",
+    description: "Luxury homes, guard-gated communities",
+    count: "450+",
+  },
+  {
+    range: "$2M+",
+    description: "Ultra-luxury estates, custom builds",
+    count: "180+",
+  },
 ];
 
 const neighborhoods = [
@@ -78,7 +114,8 @@ const neighborhoods = [
   },
   {
     name: "Henderson",
-    description: "Nevada's second-largest city with master-planned communities and parks",
+    description:
+      "Nevada's second-largest city with master-planned communities and parks",
     medianPrice: areaMoney(areaMarket["henderson"].median),
     daysOnMarket: areaMarket["henderson"].dom,
   },
@@ -90,7 +127,8 @@ const neighborhoods = [
   },
   {
     name: "Southern Highlands",
-    description: "Guard-gated luxury community with championship golf and mountain views",
+    description:
+      "Guard-gated luxury community with championship golf and mountain views",
     medianPrice: areaMoney(areaMarket["southern-highlands"].median),
     daysOnMarket: areaMarket["southern-highlands"].dom,
   },
@@ -102,7 +140,8 @@ const neighborhoods = [
   },
   {
     name: "Skye Canyon",
-    description: "Newer master-planned community with modern amenities and mountain access",
+    description:
+      "Newer master-planned community with modern amenities and mountain access",
     medianPrice: areaMoney(areaMarket["skye-canyon"].median),
     daysOnMarket: areaMarket["skye-canyon"].dom,
   },
@@ -118,7 +157,10 @@ export default function ListingsPage() {
       <Navbar />
       <main className="pt-24 pb-16">
         <div className="container mx-auto px-4">
-          <PageIllustration scene="desert" label="Illustration of desert mountains above neighborhood rooftops" />
+          <PageIllustration
+            scene="desert"
+            label="Illustration of desert mountains above neighborhood rooftops"
+          />
           {/* Hero Section */}
           <div className="max-w-4xl mx-auto text-center mb-12">
             <div className="inline-block bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
@@ -128,14 +170,24 @@ export default function ListingsPage() {
               Las Vegas Homes for Sale
             </h1>
             <p className="text-xl text-slate-600 mb-8">
-              Search thousands of Las Vegas, Henderson, and Summerlin properties with live MLS 
-              listings updated every 15 minutes. Find your dream home with expert guidance from 
+              Search thousands of Las Vegas, Henderson, and Summerlin properties
+              with live MLS listings updated every 15 minutes. Find your dream
+              home with expert guidance from
               <strong>Dr. Jan Duffy</strong>.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
-              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Live MLS Data</span>
-              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Updated Every 15 Min</span>
-              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> 5,000+ Active Listings</span>
+              <span className="flex items-center">
+                <CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Live MLS
+                Data
+              </span>
+              <span className="flex items-center">
+                <CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Updated
+                Every 15 Min
+              </span>
+              <span className="flex items-center">
+                <CheckCircle className="h-4 w-4 text-green-500 mr-1" /> 5,000+
+                Active Listings
+              </span>
             </div>
           </div>
           <RealScoutListings compact {...realscoutRange("/listings")} />
@@ -162,11 +214,12 @@ export default function ListingsPage() {
               Popular Property Searches in Las Vegas
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Las Vegas offers diverse neighborhoods for every lifestyle and budget. Whether you're 
-              seeking luxury estates in guard-gated communities, single-family homes near parks, 
-              or affordable new construction, our comprehensive search tools help you find exactly 
-              what you're looking for. Browse the most popular searches below or use the advanced 
-              filters to customize your home search experience.
+              Las Vegas offers diverse neighborhoods for every lifestyle and
+              budget. Whether you're seeking luxury estates in guard-gated
+              communities, single-family homes near parks, or affordable new
+              construction, our comprehensive search tools help you find exactly
+              what you're looking for. Browse the most popular searches below or
+              use the advanced filters to customize your home search experience.
             </p>
             <div className="grid md:grid-cols-3 gap-4">
               {popularSearches.map((search) => (
@@ -179,7 +232,9 @@ export default function ListingsPage() {
                     <h3 className="font-bold text-slate-900 group-hover:text-blue-600">
                       {search.name}
                     </h3>
-                    <span className="text-sm text-slate-500">{search.count} listings</span>
+                    <span className="text-sm text-slate-500">
+                      {search.count} listings
+                    </span>
                   </div>
                   <ArrowRight className="h-5 w-5 text-slate-400 group-hover:text-blue-600" />
                 </Link>
@@ -193,10 +248,11 @@ export default function ListingsPage() {
               Las Vegas Home Price Guide
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              The Las Vegas real estate market offers exceptional value compared to California and 
-              other western states. With no state income tax and housing prices 40-60% lower than 
-              coastal cities, your dollar stretches further in Southern Nevada. Here's what you can 
-              expect at different price points in today's market.
+              The Las Vegas real estate market offers exceptional value compared
+              to California and other western states. With no state income tax
+              and housing prices 40-60% lower than coastal cities, your dollar
+              stretches further in Southern Nevada. Here's what you can expect
+              at different price points in today's market.
             </p>
             <div className="space-y-4">
               {priceRanges.map((price, _index) => (
@@ -207,11 +263,17 @@ export default function ListingsPage() {
                   <div className="flex items-center mb-2 md:mb-0">
                     <DollarSign className="h-5 w-5 text-green-600 mr-3" />
                     <div>
-                      <h3 className="font-bold text-slate-900">{price.range}</h3>
-                      <p className="text-sm text-slate-600">{price.description}</p>
+                      <h3 className="font-bold text-slate-900">
+                        {price.range}
+                      </h3>
+                      <p className="text-sm text-slate-600">
+                        {price.description}
+                      </p>
                     </div>
                   </div>
-                  <span className="text-blue-600 font-semibold">{price.count} homes</span>
+                  <span className="text-blue-600 font-semibold">
+                    {price.count} homes
+                  </span>
                 </div>
               ))}
             </div>
@@ -223,11 +285,13 @@ export default function ListingsPage() {
               Las Vegas Neighborhoods & Communities
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Each Las Vegas neighborhood offers a unique lifestyle, from the resort-style living 
-              of Summerlin to the master-planned communities of Henderson. Understanding these 
-              differences is crucial to finding a home that fits your needs. Licensed since 2008, Dr. Jan Duffy provides 
-              expert guidance on which neighborhoods match your priorities—whether that's schools, 
-              commute times, amenities, or investment potential.
+              Each Las Vegas neighborhood offers a unique lifestyle, from the
+              resort-style living of Summerlin to the master-planned communities
+              of Henderson. Understanding these differences is crucial to
+              finding a home that fits your needs. Licensed since 2008, Dr. Jan
+              Duffy provides expert guidance on which neighborhoods match your
+              priorities—whether that's schools, commute times, amenities, or
+              investment potential.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {neighborhoods.map((neighborhood) => (
@@ -235,12 +299,26 @@ export default function ListingsPage() {
                   key={neighborhood.name}
                   className="bg-white border border-slate-200 rounded-lg p-6 hover:shadow-lg transition-shadow"
                 >
-                  <h3 className="font-bold text-lg text-slate-900 mb-2">{neighborhood.name}</h3>
-                  <p className="text-slate-600 text-sm mb-4">{neighborhood.description}</p>
+                  <h3 className="font-bold text-lg text-slate-900 mb-2">
+                    {neighborhood.name}
+                  </h3>
+                  <p className="text-slate-600 text-sm mb-4">
+                    {neighborhood.description}
+                  </p>
                   <div className="flex justify-between text-sm">
-                    <span className="text-slate-500">Median: <strong className="text-slate-900">{neighborhood.medianPrice}</strong></span>
+                    <span className="text-slate-500">
+                      Median:{" "}
+                      <strong className="text-slate-900">
+                        {neighborhood.medianPrice}
+                      </strong>
+                    </span>
                     {neighborhood.daysOnMarket && (
-                      <span className="text-slate-500">DOM: <strong className="text-slate-900">{neighborhood.daysOnMarket} days</strong></span>
+                      <span className="text-slate-500">
+                        DOM:{" "}
+                        <strong className="text-slate-900">
+                          {neighborhood.daysOnMarket} days
+                        </strong>
+                      </span>
                     )}
                   </div>
                 </div>
@@ -251,21 +329,25 @@ export default function ListingsPage() {
                 href="/neighborhoods"
                 className="inline-flex items-center text-blue-600 hover:text-blue-700 font-semibold"
               >
-                Explore All Neighborhoods <ArrowRight className="h-4 w-4 ml-2" />
+                Explore All Neighborhoods{" "}
+                <ArrowRight className="h-4 w-4 ml-2" />
               </Link>
             </div>
           </section>
 
           {/* Why Use an Agent Section */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
-            <div className="flex justify-center mb-4"><AgentPhoto size={96} /></div>
+            <div className="flex justify-center mb-4">
+              <AgentPhoto size={96} />
+            </div>
             <h2 className="text-3xl font-bold mb-6 text-center">
               Why Work With Dr. Jan
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              In today's competitive Las Vegas market, having expert representation can mean the 
-              difference between winning your dream home and losing out. Dr. Jan Duffy brings 
-              deep local market knowledge from a career licensed since 2008.
+              In today's competitive Las Vegas market, having expert
+              representation can mean the difference between winning your dream
+              home and losing out. Dr. Jan Duffy brings deep local market
+              knowledge from a career licensed since 2008.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               <div className="text-center">
@@ -283,7 +365,8 @@ export default function ListingsPage() {
                 </div>
                 <h3 className="font-bold mb-2">Expert Negotiation</h3>
                 <p className="text-slate-400 text-sm">
-                  $127M+ in closed transactions means proven negotiation skills on your behalf
+                  $127M+ in closed transactions means proven negotiation skills
+                  on your behalf
                 </p>
               </div>
               <div className="text-center">
@@ -292,7 +375,8 @@ export default function ListingsPage() {
                 </div>
                 <h3 className="font-bold mb-2">Local Expertise</h3>
                 <p className="text-slate-400 text-sm">
-                  Insider knowledge of neighborhoods, schools, and upcoming developments
+                  Insider knowledge of neighborhoods, schools, and upcoming
+                  developments
                 </p>
               </div>
               <div className="text-center">
@@ -301,7 +385,8 @@ export default function ListingsPage() {
                 </div>
                 <h3 className="font-bold mb-2">Buyer Representation</h3>
                 <p className="text-slate-400 text-sm">
-                  An agent who works for you on search, offers, and contract review
+                  An agent who works for you on search, offers, and contract
+                  review
                 </p>
               </div>
             </div>
@@ -323,9 +408,10 @@ export default function ListingsPage() {
               The Home Buying Process in Las Vegas
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Buying a home is one of the most significant financial decisions you'll make. 
-              Understanding the process helps reduce stress and ensures you're prepared at each 
-              step. Here's what to expect when purchasing a home in Las Vegas with Dr. Jan Duffy.
+              Buying a home is one of the most significant financial decisions
+              you'll make. Understanding the process helps reduce stress and
+              ensures you're prepared at each step. Here's what to expect when
+              purchasing a home in Las Vegas with Dr. Jan Duffy.
             </p>
             <div className="space-y-6">
               <div className="flex items-start">
@@ -333,11 +419,14 @@ export default function ListingsPage() {
                   1
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900 mb-1">Get Pre-Approved for Financing</h3>
+                  <h3 className="font-bold text-slate-900 mb-1">
+                    Get Pre-Approved for Financing
+                  </h3>
                   <p className="text-slate-600 text-sm">
-                    A pre-approval letter shows sellers you're serious and gives you a clear budget. 
-                    Dr. Jan Duffy can connect you with trusted local lenders offering competitive rates. 
-                    This typically takes 1-3 days with proper documentation.
+                    A pre-approval letter shows sellers you're serious and gives
+                    you a clear budget. Dr. Jan Duffy can connect you with
+                    trusted local lenders offering competitive rates. This
+                    typically takes 1-3 days with proper documentation.
                   </p>
                 </div>
               </div>
@@ -346,11 +435,14 @@ export default function ListingsPage() {
                   2
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900 mb-1">Define Your Priorities & Search</h3>
+                  <h3 className="font-bold text-slate-900 mb-1">
+                    Define Your Priorities & Search
+                  </h3>
                   <p className="text-slate-600 text-sm">
-                    Location, size, features, and budget all factor into your search. Dr. Jan helps 
-                    you identify which Las Vegas neighborhoods match your lifestyle while setting 
-                    up automated MLS alerts so you never miss a new listing.
+                    Location, size, features, and budget all factor into your
+                    search. Dr. Jan helps you identify which Las Vegas
+                    neighborhoods match your lifestyle while setting up
+                    automated MLS alerts so you never miss a new listing.
                   </p>
                 </div>
               </div>
@@ -359,11 +451,14 @@ export default function ListingsPage() {
                   3
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900 mb-1">Tour Properties & Make an Offer</h3>
+                  <h3 className="font-bold text-slate-900 mb-1">
+                    Tour Properties & Make an Offer
+                  </h3>
                   <p className="text-slate-600 text-sm">
-                    Visit homes that meet your criteria, either in person or virtually. When you 
-                    find "the one," Dr. Jan helps you craft a competitive offer with the right 
-                    price, contingencies, and terms to win in today's market.
+                    Visit homes that meet your criteria, either in person or
+                    virtually. When you find "the one," Dr. Jan helps you craft
+                    a competitive offer with the right price, contingencies, and
+                    terms to win in today's market.
                   </p>
                 </div>
               </div>
@@ -372,11 +467,14 @@ export default function ListingsPage() {
                   4
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900 mb-1">Due Diligence & Inspections</h3>
+                  <h3 className="font-bold text-slate-900 mb-1">
+                    Due Diligence & Inspections
+                  </h3>
                   <p className="text-slate-600 text-sm">
-                    Once under contract, you'll have time for home inspections, appraisals, and 
-                    final financing approval. Dr. Jan coordinates with all parties and helps you 
-                    negotiate repairs or credits if issues arise.
+                    Once under contract, you'll have time for home inspections,
+                    appraisals, and final financing approval. Dr. Jan
+                    coordinates with all parties and helps you negotiate repairs
+                    or credits if issues arise.
                   </p>
                 </div>
               </div>
@@ -385,11 +483,14 @@ export default function ListingsPage() {
                   5
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900 mb-1">Close & Get Your Keys</h3>
+                  <h3 className="font-bold text-slate-900 mb-1">
+                    Close & Get Your Keys
+                  </h3>
                   <p className="text-slate-600 text-sm">
-                    The closing process typically takes 30-45 days from offer acceptance. You'll 
-                    sign final documents, transfer funds, and receive the keys to your new Las Vegas 
-                    home. Dr. Jan remains available for any questions even after closing.
+                    The closing process typically takes 30-45 days from offer
+                    acceptance. You'll sign final documents, transfer funds, and
+                    receive the keys to your new Las Vegas home. Dr. Jan remains
+                    available for any questions even after closing.
                   </p>
                 </div>
               </div>
@@ -407,8 +508,12 @@ export default function ListingsPage() {
                   How competitive is the Las Vegas housing market in 2026?
                 </h3>
                 <p className="text-slate-600">
-                  Las Vegas is closer to balanced than it was a year ago: about 5 months of supply in September 2026, up from about 4. Well-priced homes still move—53.4% sold within 30 days—but overpriced ones sit, which gives buyers room to negotiate. Having a 
-                  pre-approval and experienced agent gives you a significant advantage.
+                  Las Vegas is closer to balanced than it was a year ago: about
+                  5 months of supply in September 2026, up from about 4.
+                  Well-priced homes still move—53.4% sold within 30 days—but
+                  overpriced ones sit, which gives buyers room to negotiate.
+                  Having a pre-approval and experienced agent gives you a
+                  significant advantage.
                 </p>
               </div>
               <div className="bg-slate-50 rounded-lg p-6">
@@ -416,9 +521,10 @@ export default function ListingsPage() {
                   What's the best time of year to buy a home in Las Vegas?
                 </h3>
                 <p className="text-slate-600">
-                  Las Vegas has a year-round real estate market, but inventory typically peaks in 
-                  spring (March-May) while competition is lowest in winter (November-January). The 
-                  best time depends on your priorities: more selection in spring, potentially better 
+                  Las Vegas has a year-round real estate market, but inventory
+                  typically peaks in spring (March-May) while competition is
+                  lowest in winter (November-January). The best time depends on
+                  your priorities: more selection in spring, potentially better
                   deals in winter.
                 </p>
               </div>
@@ -427,10 +533,11 @@ export default function ListingsPage() {
                   How much do I need for a down payment in Las Vegas?
                 </h3>
                 <p className="text-slate-600">
-                  Down payment requirements vary by loan type: FHA loans require 3.5%, conventional 
-                  loans typically 3-20%, VA loans 0% for eligible veterans. Nevada also offers down 
-                  payment assistance programs for first-time buyers. Dr. Jan Duffy can connect you with 
-                  lenders who specialize in various loan programs.
+                  Down payment requirements vary by loan type: FHA loans require
+                  3.5%, conventional loans typically 3-20%, VA loans 0% for
+                  eligible veterans. Nevada also offers down payment assistance
+                  programs for first-time buyers. Dr. Jan Duffy can connect you
+                  with lenders who specialize in various loan programs.
                 </p>
               </div>
               <div className="bg-slate-50 rounded-lg p-6">
@@ -438,10 +545,12 @@ export default function ListingsPage() {
                   Are Las Vegas HOA fees expensive?
                 </h3>
                 <p className="text-slate-600">
-                  HOA fees in Las Vegas range from $25/month for basic community maintenance to 
-                  $400+/month for guard-gated luxury communities with extensive amenities. Most 
-                  standard neighborhoods fall between $50-$150/month. Dr. Jan always reviews HOA 
-                  documents to ensure you understand what's included and any special assessments.
+                  HOA fees in Las Vegas range from $25/month for basic community
+                  maintenance to $400+/month for guard-gated luxury communities
+                  with extensive amenities. Most standard neighborhoods fall
+                  between $50-$150/month. Dr. Jan always reviews HOA documents
+                  to ensure you understand what's included and any special
+                  assessments.
                 </p>
               </div>
             </div>
@@ -453,8 +562,9 @@ export default function ListingsPage() {
               Ready to Find Your Las Vegas Home?
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Contact Dr. Jan Duffy for personalized guidance, off-market listings, and buyer
-              representation. Call (702) 500-1942 to schedule a consultation.
+              Contact Dr. Jan Duffy for personalized guidance, off-market
+              listings, and buyer representation. Call (702) 500-1942 to
+              schedule a consultation.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
@@ -478,7 +588,9 @@ export default function ListingsPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated October 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">
+          Market figures updated October 2026
+        </div>
       </main>
       <Footer />
     </>

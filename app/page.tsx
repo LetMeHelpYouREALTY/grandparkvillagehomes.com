@@ -36,7 +36,8 @@ export const metadata: Metadata = {
 const FAQ_SECTION_COPY: Record<string, { title: string; subtitle: string }> = {
   community: {
     title: "Community Real Estate FAQ",
-    subtitle: "Village-wide builders, floor plans, and how to start buying in Grand Park",
+    subtitle:
+      "Village-wide builders, floor plans, and how to start buying in Grand Park",
   },
   luxury: {
     title: "Luxury Las Vegas Real Estate FAQ",
@@ -180,8 +181,8 @@ export default async function Home() {
                 Why Work With Dr. Jan Duffy?
               </h2>
               <p className="text-lg text-slate-600">
-                A career licensed since 2008 and one agent from first call
-                to closing.
+                A career licensed since 2008 and one agent from first call to
+                closing.
               </p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">

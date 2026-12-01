@@ -57,23 +57,40 @@ export const neighborhoods = [
   {
     name: "Grand Park",
     slug: "grand-park",
-    description: "One of Summerlin's newest villages, in West Summerlin, new construction from the $400,000s to nearly $2 million",
+    description:
+      "One of Summerlin's newest villages, in West Summerlin, new construction from the $400,000s to nearly $2 million",
     medianPrice: "$827K ZIP 89138 median list",
-    highlights: ["90+ acre park", "Glenrock", "New construction", "West of the 215"],
+    highlights: [
+      "90+ acre park",
+      "Glenrock",
+      "New construction",
+      "West of the 215",
+    ],
   },
   {
     name: "Summerlin",
     slug: "summerlin",
     description: "Master-planned community with 150+ parks and a trail system",
     medianPrice: areaMoney(areaMarket["summerlin"].median),
-    highlights: ["Red Rock views", "150+ parks", "Trail system", "Golf courses"],
+    highlights: [
+      "Red Rock views",
+      "150+ parks",
+      "Trail system",
+      "Golf courses",
+    ],
   },
   {
     name: "Henderson",
     slug: "henderson",
-    description: "Nevada's second-largest city with master-planned communities and lake access",
+    description:
+      "Nevada's second-largest city with master-planned communities and lake access",
     medianPrice: areaMoney(areaMarket["henderson"].median),
-    highlights: ["Lake Las Vegas", "Green Valley", "Parks", "Shopping districts"],
+    highlights: [
+      "Lake Las Vegas",
+      "Green Valley",
+      "Parks",
+      "Shopping districts",
+    ],
   },
   {
     name: "Green Valley",
@@ -87,28 +104,48 @@ export const neighborhoods = [
     slug: "the-ridges",
     description: "Ultra-luxury guard-gated community in Summerlin",
     medianPrice: areaMoney(areaMarket["the-ridges"].median),
-    highlights: ["Guard-gated", "Custom estates", "Amara Golf Club (private)", "Strip views"],
+    highlights: [
+      "Guard-gated",
+      "Custom estates",
+      "Amara Golf Club (private)",
+      "Strip views",
+    ],
   },
   {
     name: "Southern Highlands",
     slug: "southern-highlands",
     description: "Master-planned luxury community with championship golf",
     medianPrice: areaMoney(areaMarket["southern-highlands"].median),
-    highlights: ["Golf community", "Guard-gated", "Mountain views", "Luxury amenities"],
+    highlights: [
+      "Golf community",
+      "Guard-gated",
+      "Mountain views",
+      "Luxury amenities",
+    ],
   },
   {
     name: "North Las Vegas",
     slug: "north-las-vegas",
     description: "Rapidly growing area with affordable new construction",
     medianPrice: areaMoney(areaMarket["north-las-vegas"].median),
-    highlights: ["New construction", "Affordable", "Growing area", "Community parks"],
+    highlights: [
+      "New construction",
+      "Affordable",
+      "Growing area",
+      "Community parks",
+    ],
   },
   {
     name: "Skye Canyon",
     slug: "skye-canyon",
     description: "Newer master-planned community in northwest Las Vegas",
     medianPrice: areaMoney(areaMarket["skye-canyon"].median),
-    highlights: ["New homes", "Mountain views", "Modern amenities", "Skye Center"],
+    highlights: [
+      "New homes",
+      "Mountain views",
+      "Modern amenities",
+      "Skye Center",
+    ],
   },
   {
     name: "Centennial Hills",
@@ -122,14 +159,24 @@ export const neighborhoods = [
     slug: "inspirada",
     description: "Henderson master-planned community with resort-style living",
     medianPrice: areaMoney(areaMarket["inspirada"].median),
-    highlights: ["Resort pools", "Walking trails", "New construction", "Village parks"],
+    highlights: [
+      "Resort pools",
+      "Walking trails",
+      "New construction",
+      "Village parks",
+    ],
   },
   {
     name: "Mountains Edge",
     slug: "mountains-edge",
     description: "Southwest Las Vegas master-planned community",
     medianPrice: areaMoney(areaMarket["mountains-edge"].median),
-    highlights: ["Mountain views", "Parks", "Growing area", "Affordable luxury"],
+    highlights: [
+      "Mountain views",
+      "Parks",
+      "Growing area",
+      "Affordable luxury",
+    ],
   },
 ];
 
@@ -138,13 +185,15 @@ export const services = [
   {
     name: "Home Buying",
     slug: "buyers",
-    description: "Expert guidance through every step of the home buying process",
+    description:
+      "Expert guidance through every step of the home buying process",
     icon: "Home",
   },
   {
     name: "Home Selling",
     slug: "sellers",
-    description: "Maximize your home's value with professional marketing and negotiation",
+    description:
+      "Maximize your home's value with professional marketing and negotiation",
     icon: "TrendingUp",
   },
   {
@@ -184,4 +233,3 @@ export const services = [
     icon: "BarChart",
   },
 ];
-

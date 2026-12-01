@@ -141,7 +141,7 @@ const allFaqs = faqCategories.flatMap((category) =>
   category.faqs.map((faq) => ({
     question: faq.q,
     answer: faq.a,
-  }))
+  })),
 );
 
 // Combined page schemas including all FAQs
@@ -153,7 +153,7 @@ const pageSchemas = combineSchemas(
     url: "/faq",
     dateModified: "2026-01-25",
   }),
-  generateFAQSchema(allFaqs)
+  generateFAQSchema(allFaqs),
 );
 
 export default function FAQPage() {
@@ -164,7 +164,11 @@ export default function FAQPage() {
       <Navbar />
       <main className="pt-24 pb-16">
         <div className="container mx-auto px-4">
-          <PageIllustration scene="office" palette="golden" label="Illustration of Las Vegas skyline and neighborhoods" />
+          <PageIllustration
+            scene="office"
+            palette="golden"
+            label="Illustration of Las Vegas skyline and neighborhoods"
+          />
           {/* Hero */}
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-block bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
@@ -201,10 +205,12 @@ export default function FAQPage() {
 
           {/* CTA */}
           <section className="mt-16 text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Still Have Questions?</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              Still Have Questions?
+            </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Dr. Jan Duffy is happy to answer any questions about Las Vegas real estate or working
-              together.
+              Dr. Jan Duffy is happy to answer any questions about Las Vegas
+              real estate or working together.
             </p>
             <a
               href="tel:+17025001942"
@@ -220,7 +226,9 @@ export default function FAQPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated October 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">
+          Market figures updated October 2026
+        </div>
       </main>
       <Footer />
     </>

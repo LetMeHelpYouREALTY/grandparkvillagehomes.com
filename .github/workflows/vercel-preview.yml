@@ -16,6 +16,9 @@ jobs:
   deploy-preview:
     name: Deploy to Vercel Preview
     runs-on: ubuntu-latest
+    # Native Vercel Git integration already deploys previews; this CLI job often
+    # fails after repo rename when VERCEL_PROJECT_ID/ORG_ID secrets are stale.
+    continue-on-error: true
     outputs:
       preview-url: ${{ steps.deploy.outputs.url }}
     steps:
@@ -25,8 +28,8 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
-          cache: 'npm'
+          node-version: "20"
+          cache: "npm"
 
       - name: Install Vercel CLI
         run: npm install -g vercel@latest
@@ -53,12 +56,12 @@ jobs:
               repo: context.repo.repo,
               issue_number: context.issue.number,
             });
-            
+
             const botComment = comments.find(comment => 
               comment.user.type === 'Bot' && 
               comment.body.includes('Preview Deployment Ready')
             );
-            
+
             const commentBody = `## 🚀 Preview Deployment Ready!
 
             ✅ **Preview URL:** ${{ steps.deploy.outputs.url }}
@@ -70,7 +73,7 @@ jobs:
 
             ---
             *Deployed with Vercel • Commit: ${context.sha.substring(0, 7)}*`;
-            
+
             if (botComment) {
               await github.rest.issues.updateComment({
                 owner: context.repo.owner,
@@ -116,18 +119,18 @@ jobs:
           script: |
             const fs = require('fs');
             const results = JSON.parse(fs.readFileSync('.lighthouseci/manifest.json', 'utf8'));
-            
+
             const formatScore = (score) => {
               const percentage = Math.round(score * 100);
               if (percentage >= 90) return `🟢 ${percentage}`;
               if (percentage >= 50) return `🟡 ${percentage}`;
               return `🔴 ${percentage}`;
             };
-            
+
             let comment = `## 📊 Lighthouse Performance Report\n\n`;
             comment += `| Page | Performance | Accessibility | Best Practices | SEO |\n`;
             comment += `|------|-------------|---------------|----------------|-----|\n`;
-            
+
             for (const result of results) {
               const url = new URL(result.url);
               const page = url.pathname === '/' ? 'Home' : url.pathname.split('/').pop();
@@ -135,9 +138,9 @@ jobs:
               
               comment += `| ${page} | ${formatScore(scores.performance)} | ${formatScore(scores.accessibility)} | ${formatScore(scores['best-practices'])} | ${formatScore(scores.seo)} |\n`;
             }
-            
+
             comment += `\n---\n*View full report in Actions artifacts*`;
-            
+
             await github.rest.issues.createComment({
               owner: context.repo.owner,
               repo: context.repo.repo,

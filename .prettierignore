@@ -1,0 +1,23 @@
+# Generated / lockfiles
+.next
+.vercel
+out
+coverage
+node_modules
+package-lock.json
+pnpm-lock.yaml
+*.min.js
+*.min.css
+
+# Agent skill copies (markdown not part of site runtime)
+.agent
+.agents
+.claude
+.cursor/skills
+.cursor/rules
+.devin
+
+# Build tooling dumps
+.lighthouseci
+public/sw.js
+public/workbox-*.js

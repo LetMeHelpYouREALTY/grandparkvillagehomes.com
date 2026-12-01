@@ -70,15 +70,23 @@ export default function SkyeCanyonPage() {
           {/* Breadcrumb */}
           <div className="max-w-6xl mx-auto mb-6">
             <nav className="text-sm text-slate-500">
-              <Link href="/" className="hover:text-blue-600">Home</Link>
+              <Link href="/" className="hover:text-blue-600">
+                Home
+              </Link>
               {" / "}
-              <Link href="/neighborhoods" className="hover:text-blue-600">Neighborhoods</Link>
+              <Link href="/neighborhoods" className="hover:text-blue-600">
+                Neighborhoods
+              </Link>
               {" / "}
               <span className="text-slate-900">Skye Canyon</span>
             </nav>
           </div>
 
-          <PageIllustration scene="desert" palette="golden" label="Illustration of mountains above neighborhood rooftops" />
+          <PageIllustration
+            scene="desert"
+            palette="golden"
+            label="Illustration of mountains above neighborhood rooftops"
+          />
           {/* Hero */}
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-block bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
@@ -88,13 +96,19 @@ export default function SkyeCanyonPage() {
               Skye Canyon Homes for Sale
             </h1>
             <p className="text-xl text-slate-600">
-              Northwest Las Vegas's fastest-growing community. Discover Skye Canyon with{" "}
-              <strong>Dr. Jan Duffy</strong>.
+              Northwest Las Vegas's fastest-growing community. Discover Skye
+              Canyon with <strong>Dr. Jan Duffy</strong>.
             </p>
           </div>
-          <RealScoutListings compact {...realscoutRange("/neighborhoods/skye-canyon")} />
+          <RealScoutListings
+            compact
+            {...realscoutRange("/neighborhoods/skye-canyon")}
+          />
 
-          <AreaStatsBlock area="skye-canyon" title="Skye Canyon Real Estate Market" />
+          <AreaStatsBlock
+            area="skye-canyon"
+            title="Skye Canyon Real Estate Market"
+          />
 
           {/* Main Content */}
           <section className="mb-16 max-w-5xl mx-auto">
@@ -103,68 +117,88 @@ export default function SkyeCanyonPage() {
                 Skye Canyon: Northwest Las Vegas's Most Exciting New Community
               </h2>
               <p>
-                <strong>Skye Canyon</strong> represents the future of Las Vegas master-planned living.
-                This 1,700-acre community in northwest Las Vegas has quickly become one of the valley's
-                most sought-after addresses, consistently ranking among the nation's top-selling
-                master-planned communities. <strong>Dr. Jan Duffy</strong> helps buyers
-                discover what makes Skye Canyon special.
+                <strong>Skye Canyon</strong> represents the future of Las Vegas
+                master-planned living. This 1,700-acre community in northwest
+                Las Vegas has quickly become one of the valley's most
+                sought-after addresses, consistently ranking among the nation's
+                top-selling master-planned communities.{" "}
+                <strong>Dr. Jan Duffy</strong> helps buyers discover what makes
+                Skye Canyon special.
               </p>
               <p>
-                What sets Skye Canyon apart is Skye Center—a stunning 15-acre amenity complex that
-                rivals resort facilities. The facility features multiple pools including a zero-entry
-                pool and lap pool, a state-of-the-art fitness center, tennis and pickleball
-                courts, and flexible event spaces that host community gatherings throughout the year.
-                From summer movie nights to holiday celebrations, Skye Center creates the kind of
-                community connections that transform neighborhoods into true communities.
+                What sets Skye Canyon apart is Skye Center—a stunning 15-acre
+                amenity complex that rivals resort facilities. The facility
+                features multiple pools including a zero-entry pool and lap
+                pool, a state-of-the-art fitness center, tennis and pickleball
+                courts, and flexible event spaces that host community gatherings
+                throughout the year. From summer movie nights to holiday
+                celebrations, Skye Center creates the kind of community
+                connections that transform neighborhoods into true communities.
               </p>
               <p>
-                <strong>Dr. Jan Duffy</strong> represents buyers on Skye Canyon new construction.
-                When you walk into a builder's sales center, those agents work for the builder—not
-                you. Dr. Jan represents your interests, negotiates upgrades, reviews contracts, and
+                <strong>Dr. Jan Duffy</strong> represents buyers on Skye Canyon
+                new construction. When you walk into a builder's sales center,
+                those agents work for the builder—not you. Dr. Jan represents
+                your interests, negotiates upgrades, reviews contracts, and
                 helps you compare options before you sign.
               </p>
 
               {/* Community Highlights */}
-              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Community Highlights</h3>
+              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">
+                Community Highlights
+              </h3>
               <div className="grid md:grid-cols-2 gap-8 not-prose">
                 <div className="bg-slate-50 p-6 rounded-xl">
                   <div className="flex items-center mb-4">
                     <Users className="h-8 w-8 text-blue-600 mr-3" />
-                    <h4 className="font-bold text-slate-900 text-lg">Skye Center Amenities</h4>
+                    <h4 className="font-bold text-slate-900 text-lg">
+                      Skye Center Amenities
+                    </h4>
                   </div>
                   <p className="text-slate-600">
-                    Skye Center is the community's social hub, featuring resort-style pools, a modern
-                    fitness center, sports courts, and community gathering spaces. The facility hosts
-                    year-round events from outdoor movie nights to fitness classes, creating a vibrant
-                    community atmosphere. Nothing else in northwest Las Vegas compares.
+                    Skye Center is the community's social hub, featuring
+                    resort-style pools, a modern fitness center, sports courts,
+                    and community gathering spaces. The facility hosts
+                    year-round events from outdoor movie nights to fitness
+                    classes, creating a vibrant community atmosphere. Nothing
+                    else in northwest Las Vegas compares.
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
                   <div className="flex items-center mb-4">
                     <Mountain className="h-8 w-8 text-blue-600 mr-3" />
-                    <h4 className="font-bold text-slate-900 text-lg">Mountain Views & Open Space</h4>
+                    <h4 className="font-bold text-slate-900 text-lg">
+                      Mountain Views & Open Space
+                    </h4>
                   </div>
                   <p className="text-slate-600">
-                    Skye Canyon's position at the base of the mountains provides stunning views and
-                    easy access to outdoor recreation. Adjacent Floyd Lamb Park offers 680 acres of
-                    lakes, wildlife, and natural beauty. The community's trail system connects to
-                    regional paths, perfect for walking, running, and cycling.
+                    Skye Canyon's position at the base of the mountains provides
+                    stunning views and easy access to outdoor recreation.
+                    Adjacent Floyd Lamb Park offers 680 acres of lakes,
+                    wildlife, and natural beauty. The community's trail system
+                    connects to regional paths, perfect for walking, running,
+                    and cycling.
                   </p>
                 </div>
               </div>
 
               {/* Schools */}
-              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Skye Canyon Schools</h3>
+              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">
+                Skye Canyon Schools
+              </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Skye Canyon is served by Clark County School District. CCSD is building Joyce
-                  Woodhouse Elementary at 8401 N. Shaumber Road, near Skye Canyon Park Drive, and
-                  plans to open it in August 2027. Check each address&apos;s CCSD school zone before
-                  you buy.
+                  Skye Canyon is served by Clark County School District. CCSD is
+                  building Joyce Woodhouse Elementary at 8401 N. Shaumber Road,
+                  near Skye Canyon Park Drive, and plans to open it in August
+                  2027. Check each address&apos;s CCSD school zone before you
+                  buy.
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
-                    <h5 className="font-bold text-slate-900 mb-2">Elementary</h5>
+                    <h5 className="font-bold text-slate-900 mb-2">
+                      Elementary
+                    </h5>
                     <ul className="text-slate-600 text-sm space-y-1">
                       <li>• James Bilbray Elementary</li>
                       <li>• Kenneth Divich Elementary</li>
@@ -173,7 +207,9 @@ export default function SkyeCanyonPage() {
                     </ul>
                   </div>
                   <div>
-                    <h5 className="font-bold text-slate-900 mb-2">Middle & High</h5>
+                    <h5 className="font-bold text-slate-900 mb-2">
+                      Middle & High
+                    </h5>
                     <ul className="text-slate-600 text-sm space-y-1">
                       <li>• Centennial High School</li>
                       <li>• Arbor View High School</li>
@@ -183,7 +219,9 @@ export default function SkyeCanyonPage() {
                     </ul>
                   </div>
                   <div>
-                    <h5 className="font-bold text-slate-900 mb-2">Charter/Private</h5>
+                    <h5 className="font-bold text-slate-900 mb-2">
+                      Charter/Private
+                    </h5>
                     <ul className="text-slate-600 text-sm space-y-1">
                       <li>• Pinecrest Academy</li>
                       <li>• Somerset Academy</li>
@@ -195,53 +233,116 @@ export default function SkyeCanyonPage() {
               </div>
 
               {/* Commute Times */}
-              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Commute Times from Skye Canyon</h3>
+              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">
+                Commute Times from Skye Canyon
+              </h3>
               <div className="not-prose overflow-x-auto">
                 <table className="w-full bg-white border border-slate-200 rounded-lg">
                   <thead className="bg-slate-50">
                     <tr>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Destination</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Distance</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Drive Time</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Rush Hour</th>
+                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">
+                        Destination
+                      </th>
+                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">
+                        Distance
+                      </th>
+                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">
+                        Drive Time
+                      </th>
+                      <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">
+                        Rush Hour
+                      </th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-200">
-                    <tr><td className="px-4 py-3">Downtown Summerlin</td><td className="px-4 py-3">8 miles</td><td className="px-4 py-3">15 min</td><td className="px-4 py-3">20-30 min</td></tr>
-                    <tr className="bg-slate-50"><td className="px-4 py-3">Las Vegas Strip</td><td className="px-4 py-3">18 miles</td><td className="px-4 py-3">25 min</td><td className="px-4 py-3">35-50 min</td></tr>
-                    <tr><td className="px-4 py-3">Harry Reid Airport (LAS)</td><td className="px-4 py-3">22 miles</td><td className="px-4 py-3">28 min</td><td className="px-4 py-3">40-55 min</td></tr>
-                    <tr className="bg-slate-50"><td className="px-4 py-3">Centennial Hills</td><td className="px-4 py-3">5 miles</td><td className="px-4 py-3">10 min</td><td className="px-4 py-3">12-18 min</td></tr>
-                    <tr><td className="px-4 py-3">Floyd Lamb Park</td><td className="px-4 py-3">Adjacent</td><td className="px-4 py-3">5 min</td><td className="px-4 py-3">5 min</td></tr>
+                    <tr>
+                      <td className="px-4 py-3">Downtown Summerlin</td>
+                      <td className="px-4 py-3">8 miles</td>
+                      <td className="px-4 py-3">15 min</td>
+                      <td className="px-4 py-3">20-30 min</td>
+                    </tr>
+                    <tr className="bg-slate-50">
+                      <td className="px-4 py-3">Las Vegas Strip</td>
+                      <td className="px-4 py-3">18 miles</td>
+                      <td className="px-4 py-3">25 min</td>
+                      <td className="px-4 py-3">35-50 min</td>
+                    </tr>
+                    <tr>
+                      <td className="px-4 py-3">Harry Reid Airport (LAS)</td>
+                      <td className="px-4 py-3">22 miles</td>
+                      <td className="px-4 py-3">28 min</td>
+                      <td className="px-4 py-3">40-55 min</td>
+                    </tr>
+                    <tr className="bg-slate-50">
+                      <td className="px-4 py-3">Centennial Hills</td>
+                      <td className="px-4 py-3">5 miles</td>
+                      <td className="px-4 py-3">10 min</td>
+                      <td className="px-4 py-3">12-18 min</td>
+                    </tr>
+                    <tr>
+                      <td className="px-4 py-3">Floyd Lamb Park</td>
+                      <td className="px-4 py-3">Adjacent</td>
+                      <td className="px-4 py-3">5 min</td>
+                      <td className="px-4 py-3">5 min</td>
+                    </tr>
                   </tbody>
                 </table>
               </div>
 
               {/* Builders */}
-              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Active Builders in Skye Canyon</h3>
+              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">
+                Active Builders in Skye Canyon
+              </h3>
               <div className="not-prose grid md:grid-cols-2 gap-6">
                 <div className="bg-slate-50 rounded-xl p-6">
-                  <h5 className="font-bold text-slate-900 mb-3">Premium Builders</h5>
+                  <h5 className="font-bold text-slate-900 mb-3">
+                    Premium Builders
+                  </h5>
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li><strong>Toll Brothers:</strong> Luxury homes from $600K-$800K. Known for quality and customization.</li>
-                    <li><strong>Woodside Homes:</strong> Mid-range to premium, $500K-$700K. Strong value.</li>
-                    <li><strong>Shea Homes:</strong> Energy-efficient designs, $550K-$750K.</li>
+                    <li>
+                      <strong>Toll Brothers:</strong> Luxury homes from
+                      $600K-$800K. Known for quality and customization.
+                    </li>
+                    <li>
+                      <strong>Woodside Homes:</strong> Mid-range to premium,
+                      $500K-$700K. Strong value.
+                    </li>
+                    <li>
+                      <strong>Shea Homes:</strong> Energy-efficient designs,
+                      $550K-$750K.
+                    </li>
                   </ul>
                 </div>
                 <div className="bg-slate-50 rounded-xl p-6">
-                  <h5 className="font-bold text-slate-900 mb-3">Value Builders</h5>
+                  <h5 className="font-bold text-slate-900 mb-3">
+                    Value Builders
+                  </h5>
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li><strong>Lennar:</strong> Entry to mid-range, $450K-$600K. "Everything's Included" packages.</li>
-                    <li><strong>KB Home:</strong> Energy Star certified, $420K-$550K. Customization options.</li>
-                    <li><strong>Century Communities:</strong> Affordable entry points, $400K-$520K.</li>
+                    <li>
+                      <strong>Lennar:</strong> Entry to mid-range, $450K-$600K.
+                      "Everything's Included" packages.
+                    </li>
+                    <li>
+                      <strong>KB Home:</strong> Energy Star certified,
+                      $420K-$550K. Customization options.
+                    </li>
+                    <li>
+                      <strong>Century Communities:</strong> Affordable entry
+                      points, $400K-$520K.
+                    </li>
                   </ul>
                 </div>
               </div>
 
               {/* Amenities */}
-              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Skye Canyon Amenities</h3>
+              <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">
+                Skye Canyon Amenities
+              </h3>
               <div className="not-prose grid md:grid-cols-2 gap-6">
                 <div className="bg-blue-50 border border-blue-200 rounded-xl p-6">
-                  <h5 className="font-bold text-slate-900 mb-3">Skye Center Features</h5>
+                  <h5 className="font-bold text-slate-900 mb-3">
+                    Skye Center Features
+                  </h5>
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>• Resort-style pool with cabanas</li>
                     <li>• Zero-entry pool and splash pad</li>
@@ -252,7 +353,9 @@ export default function SkyeCanyonPage() {
                   </ul>
                 </div>
                 <div className="bg-green-50 border border-green-200 rounded-xl p-6">
-                  <h5 className="font-bold text-slate-900 mb-3">Outdoor Recreation</h5>
+                  <h5 className="font-bold text-slate-900 mb-3">
+                    Outdoor Recreation
+                  </h5>
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>• Floyd Lamb Park (680 acres adjacent)</li>
                     <li>• 10+ miles of community trails</li>
@@ -266,11 +369,13 @@ export default function SkyeCanyonPage() {
 
               <p className="mt-8">{areaSummary("skye-canyon")}</p>
               <p>
-                Choosing <strong>Dr. Jan Duffy</strong> for your Skye Canyon purchase
-                means working with someone who knows which builders offer the best quality, which lots
-                have the best views, and which upgrades deliver the best value. Dr. Jan Duffy has
-                helped dozens of buyers find their Skye Canyon homes, and that experience translates
-                into better outcomes for buyers navigating this competitive market.
+                Choosing <strong>Dr. Jan Duffy</strong> for your Skye Canyon
+                purchase means working with someone who knows which builders
+                offer the best quality, which lots have the best views, and
+                which upgrades deliver the best value. Dr. Jan Duffy has helped
+                dozens of buyers find their Skye Canyon homes, and that
+                experience translates into better outcomes for buyers navigating
+                this competitive market.
               </p>
             </div>
           </section>
@@ -279,11 +384,12 @@ export default function SkyeCanyonPage() {
           <section className="mb-16 max-w-4xl mx-auto">
             <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Skye Canyon is one of the most in-demand communities in the northwest right now. The
-                amenities are incredible, the homes are modern and energy-efficient, and the trails and
-                parks are right outside the door. Licensed since 2008, I make sure my clients get
-                the best value—whether that's negotiating builder upgrades or finding a resale with
-                features already included."
+                "Skye Canyon is one of the most in-demand communities in the
+                northwest right now. The amenities are incredible, the homes are
+                modern and energy-efficient, and the trails and parks are right
+                outside the door. Licensed since 2008, I make sure my clients
+                get the best value—whether that's negotiating builder upgrades
+                or finding a resale with features already included."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 <span className="inline-flex items-center gap-3 not-italic">
@@ -311,9 +417,10 @@ export default function SkyeCanyonPage() {
                   What amenities does Skye Canyon offer?
                 </h3>
                 <p className="text-slate-600">
-                  Skye Canyon features Skye Center, a 15-acre amenity complex with resort-style pools,
-                  fitness center, sports courts, and event spaces. The community also offers miles of
-                  trails, parks, and is adjacent to Floyd Lamb Park.
+                  Skye Canyon features Skye Center, a 15-acre amenity complex
+                  with resort-style pools, fitness center, sports courts, and
+                  event spaces. The community also offers miles of trails,
+                  parks, and is adjacent to Floyd Lamb Park.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -321,9 +428,10 @@ export default function SkyeCanyonPage() {
                   What community amenities does Skye Canyon offer?
                 </h3>
                 <p className="text-slate-600">
-                  Skye Canyon features Skye Center with pools, fitness facilities, sports courts, and
-                  event spaces, plus miles of trails and parks. Howard Hughes–planned villages include
-                  newer schools and recreation programming throughout the year.
+                  Skye Canyon features Skye Center with pools, fitness
+                  facilities, sports courts, and event spaces, plus miles of
+                  trails and parks. Howard Hughes–planned villages include newer
+                  schools and recreation programming throughout the year.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -331,7 +439,10 @@ export default function SkyeCanyonPage() {
                   Why use a buyer's agent for Skye Canyon new construction?
                 </h3>
                 <p className="text-slate-600">
-                  Dr. Jan Duffy represents buyers on new construction—negotiating upgrades, reviewing contracts, and protecting your interests while builder sales agents work for the builder.
+                  Dr. Jan Duffy represents buyers on new
+                  construction—negotiating upgrades, reviewing contracts, and
+                  protecting your interests while builder sales agents work for
+                  the builder.
                 </p>
               </div>
             </div>
@@ -343,8 +454,8 @@ export default function SkyeCanyonPage() {
               Discover Skye Canyon Living
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Contact Dr. Jan Duffy, your Skye Canyon specialist,
-              for expert guidance on new construction and resale homes.
+              Contact Dr. Jan Duffy, your Skye Canyon specialist, for expert
+              guidance on new construction and resale homes.
             </p>
             <a
               href="tel:+17025001942"
@@ -358,7 +469,9 @@ export default function SkyeCanyonPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated October 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">
+          Market figures updated October 2026
+        </div>
       </main>
       <Footer />
     </>
