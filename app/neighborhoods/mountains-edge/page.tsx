@@ -163,8 +163,9 @@ export default function MountainsEdgePage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Mountains Edge School Districts</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Mountains Edge is served by Clark County School District with several newer schools
-                  built for the growing community:
+                  Mountains Edge is served by Clark County School District. Schools in and near the
+                  community include the following. Check each address&apos;s CCSD school zone before
+                  you buy.
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -172,17 +173,18 @@ export default function MountainsEdgePage() {
                     <ul className="text-slate-600 text-sm space-y-1">
                       <li>• Stuckey Elementary</li>
                       <li>• Wright Elementary</li>
-                      <li>• Cynthia Cunningham Elementary</li>
-                      <li>• Ernest Becker Elementary</li>
+                      <li>• Robert L. Forbuss Elementary</li>
+                      <li>• Carolyn S. Reedom Elementary</li>
                     </ul>
                   </div>
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
+                      <li>• Desert Oasis High School</li>
                       <li>• Sierra Vista High School</li>
                       <li>• Liberty High School</li>
-                      <li>• Mannion Middle School</li>
-                      <li>• Del Webb Middle School</li>
+                      <li>• Barry & June Gunderson Middle School</li>
+                      <li>• Lois & Jerry Tarkanian Middle School</li>
                     </ul>
                   </div>
                   <div>

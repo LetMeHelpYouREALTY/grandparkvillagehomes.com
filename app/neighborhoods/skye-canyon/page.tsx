@@ -159,26 +159,29 @@ export default function SkyeCanyonPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Skye Canyon Schools</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Skye Canyon features newer schools built for the community, plus nearby
-                  northwest schools. Check CCSD for current zoning and boundaries:
+                  Skye Canyon is served by Clark County School District. CCSD is building Joyce
+                  Woodhouse Elementary at 8401 N. Shaumber Road, near Skye Canyon Park Drive, and
+                  plans to open it in August 2027. Check each address&apos;s CCSD school zone before
+                  you buy.
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Elementary</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Skye Canyon Elementary (New)</li>
-                      <li>• Floyd Elementary</li>
-                      <li>• Mabel Hoggard Elementary</li>
-                      <li>• Escobedo Middle School</li>
+                      <li>• James Bilbray Elementary</li>
+                      <li>• Kenneth Divich Elementary</li>
+                      <li>• William & Mary Scherkenbach Elementary</li>
+                      <li>• Joyce Woodhouse Elementary (opens August 2027)</li>
                     </ul>
                   </div>
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Shadow Ridge High School</li>
+                      <li>• Centennial High School</li>
                       <li>• Arbor View High School</li>
-                      <li>• Bilbray Middle School</li>
-                      <li>• Garrett Middle School</li>
+                      <li>• Shadow Ridge High School</li>
+                      <li>• Escobedo Middle School</li>
+                      <li>• Ralph Cadwallader Middle School</li>
                     </ul>
                   </div>
                   <div>

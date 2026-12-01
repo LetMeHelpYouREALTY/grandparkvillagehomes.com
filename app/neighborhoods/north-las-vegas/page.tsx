@@ -194,10 +194,10 @@ export default function NorthLasVegasPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Elementary Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Aliante Elementary</li>
-                      <li>• Oran K. Gragson Elementary</li>
-                      <li>• Mabel Hoggard Elementary</li>
-                      <li>• Tate Elementary</li>
+                      <li>• Theron & Naomi Goynes Elementary</li>
+                      <li>• Vincent L. Triggs Elementary</li>
+                      <li>• C.P. Squires Elementary</li>
+                      <li>• Quannah McCall Elementary</li>
                     </ul>
                   </div>
                   <div>
@@ -205,8 +205,8 @@ export default function NorthLasVegasPage() {
                     <ul className="text-slate-600 text-sm space-y-1">
                       <li>• Canyon Springs High School</li>
                       <li>• Legacy High School</li>
-                      <li>• Aliante Middle School</li>
-                      <li>• Sawyer Middle School</li>
+                      <li>• Brian & Teri Cram Middle School</li>
+                      <li>• Jim Bridger Middle School</li>
                     </ul>
                   </div>
                   <div>
