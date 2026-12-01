@@ -196,13 +196,13 @@ export default function SummerlinPage() {
                     </ul>
                   </div>
                   <div>
-                    <h5 className="font-bold text-slate-900 mb-2">Private Schools</h5>
+                    <h5 className="font-bold text-slate-900 mb-2">Charter &amp; Private Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Bishop Gorman High School</li>
-                      <li>• The Meadows School (K-12)</li>
-                      <li>• Faith Lutheran Middle & High</li>
-                      <li>• American Heritage Academy</li>
-                      <li>• Pinecrest Academy</li>
+                      <li>• Pinecrest Academy of Nevada (public charter)</li>
+                      <li>• Bishop Gorman High School (private)</li>
+                      <li>• The Meadows School, K-12 (private)</li>
+                      <li>• Faith Lutheran Middle & High (private)</li>
+                      <li>• American Heritage Academy (private)</li>
                     </ul>
                   </div>
                 </div>

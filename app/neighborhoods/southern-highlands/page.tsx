@@ -188,12 +188,12 @@ export default function SouthernHighlandsPage() {
                     </ul>
                   </div>
                   <div>
-                    <h5 className="font-bold text-slate-900 mb-2">Private Options</h5>
+                    <h5 className="font-bold text-slate-900 mb-2">Charter &amp; Private Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Bishop Gorman High School</li>
-                      <li>• Pinecrest Academy</li>
-                      <li>• Henderson International</li>
-                      <li>• Coral Academy</li>
+                      <li>• Pinecrest Academy of Nevada (public charter)</li>
+                      <li>• Coral Academy of Science (public charter)</li>
+                      <li>• Bishop Gorman High School (private)</li>
+                      <li>• Henderson International School (private)</li>
                     </ul>
                   </div>
                 </div>

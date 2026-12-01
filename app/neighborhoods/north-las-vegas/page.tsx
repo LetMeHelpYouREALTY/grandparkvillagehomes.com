@@ -278,7 +278,6 @@ export default function NorthLasVegasPage() {
                       Charter Options
                     </h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Pinecrest Academy North</li>
                       <li>• Somerset Academy</li>
                       <li>• Coral Academy of Science</li>
                       <li>• SLAM! Academy</li>

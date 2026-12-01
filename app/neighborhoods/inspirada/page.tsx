@@ -51,7 +51,7 @@ const faqSchema = {
       name: "Which schools serve Inspirada?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Inspirada is served by Clark County School District. Public schools near the community include Shirley & Bill Wallin Elementary, Del Webb Middle School, and Coronado High School. Private options include Henderson International and Pinecrest Academy. Verify school assignments for any specific address with CCSD.",
+        text: "Inspirada is served by Clark County School District. Public schools near the community include Shirley & Bill Wallin Elementary, Del Webb Middle School, and Coronado High School. Choice options include the Inspirada campus of Pinecrest Academy of Nevada (a public charter) and Henderson International School (private). Verify school assignments for any specific address with CCSD.",
       },
     },
     {
@@ -188,12 +188,12 @@ export default function InspiradaPage() {
                     </ul>
                   </div>
                   <div>
-                    <h5 className="font-bold text-slate-900 mb-2">Private Options</h5>
+                    <h5 className="font-bold text-slate-900 mb-2">Charter &amp; Private Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Henderson International</li>
-                      <li>• Pinecrest Academy</li>
-                      <li>• Coral Academy</li>
-                      <li>• The Adelson School</li>
+                      <li>• Pinecrest Academy of Nevada Inspirada (public charter)</li>
+                      <li>• Coral Academy of Science (public charter)</li>
+                      <li>• Henderson International School (private)</li>
+                      <li>• The Adelson School (private)</li>
                     </ul>
                   </div>
                 </div>
@@ -322,7 +322,7 @@ export default function InspiradaPage() {
                   Which schools serve Inspirada?
                 </h3>
                 <p className="text-slate-600">
-                  Inspirada is served by Clark County School District. Public schools near the community include Shirley & Bill Wallin Elementary, Del Webb Middle School, and Coronado High School. Private options include Henderson International and Pinecrest Academy. Verify school assignments for any specific address with CCSD.
+                  Inspirada is served by Clark County School District. Public schools near the community include Shirley & Bill Wallin Elementary, Del Webb Middle School, and Coronado High School. Choice options include the Inspirada campus of Pinecrest Academy of Nevada (a public charter) and Henderson International School (private). Verify school assignments for any specific address with CCSD.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

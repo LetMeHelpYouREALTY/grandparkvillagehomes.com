@@ -184,17 +184,17 @@ export default function GreenValleyPage() {
                       <li>• Green Valley High School</li>
                       <li>• Coronado High School</li>
                       <li>• Bob Miller Middle School</li>
-                      <li>• Burkholder Middle School</li>
+                      <li>• Lyal Burkholder Academy of Environmental Science</li>
                       <li>• Greenspun Junior High</li>
                     </ul>
                   </div>
                   <div>
-                    <h5 className="font-bold text-slate-900 mb-2">Private Options</h5>
+                    <h5 className="font-bold text-slate-900 mb-2">Charter &amp; Private Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Henderson International School</li>
-                      <li>• Pinecrest Academy (Charter)</li>
-                      <li>• Coral Academy of Science</li>
-                      <li>• St. Peter the Apostle School</li>
+                      <li>• Pinecrest Academy of Nevada (public charter)</li>
+                      <li>• Coral Academy of Science (public charter)</li>
+                      <li>• Henderson International School (private)</li>
+                      <li>• St. Peter the Apostle Catholic School (private)</li>
                     </ul>
                   </div>
                 </div>
