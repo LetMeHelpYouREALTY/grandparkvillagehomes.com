@@ -196,7 +196,7 @@ export default async function Footer() {
                 </Link>
               </div>
             </div>
-            <p className="text-slate-500 text-xs text-center mt-4 max-w-3xl mx-auto">
+            <p className="text-slate-300 text-xs text-center mt-4 max-w-3xl mx-auto">
               Equal Housing Opportunity. We do not discriminate based on race,
               color, religion, sex, handicap, familial status, national origin,
               sexual orientation, or gender identity.
