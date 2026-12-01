@@ -9,6 +9,7 @@ type DrJanPortraitProps = {
 };
 
 const SITE = siteConfig.url;
+const COPYRIGHT_NOTICE = "© Dr. Jan Duffy. All rights reserved.";
 
 export async function DrJanPortrait({
   variant = "card",
@@ -25,6 +26,8 @@ export async function DrJanPortrait({
         ? AGENT_IMAGES.circle
         : AGENT_IMAGES.portrait;
 
+  // Google Images license metadata: contentUrl + creator/creditText/copyrightNotice/license.
+  // Emit on every variant — GSC requires metadata for each page instance of the image.
   const imageSchema = {
     "@context": "https://schema.org",
     "@type": "ImageObject",
@@ -32,6 +35,8 @@ export async function DrJanPortrait({
     caption: copy.caption,
     description: copy.alt,
     creditText: "Dr. Jan Duffy",
+    copyrightNotice: COPYRIGHT_NOTICE,
+    license: `${SITE}/contact`,
     acquireLicensePage: `${SITE}/contact`,
     creator: {
       "@type": "Person",
@@ -48,9 +53,17 @@ export async function DrJanPortrait({
     },
   };
 
+  const schemaScript = (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(imageSchema) }}
+    />
+  );
+
   if (variant === "hero") {
     return (
       <figure className="mx-auto mb-6 w-fit">
+        {schemaScript}
         <Image
           src={AGENT_IMAGES.circle}
           alt={copy.alt}
@@ -69,6 +82,7 @@ export async function DrJanPortrait({
   if (variant === "feature") {
     return (
       <figure className="overflow-hidden rounded-2xl bg-white">
+        {schemaScript}
         <Image
           src={AGENT_IMAGES.badge}
           alt={copy.alt}
@@ -90,10 +104,7 @@ export async function DrJanPortrait({
       className="border-t border-slate-200 bg-white"
       aria-label="Dr. Jan Duffy"
     >
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(imageSchema) }}
-      />
+      {schemaScript}
       <div className="container mx-auto flex flex-col items-center gap-5 px-4 py-10 md:flex-row md:items-center md:gap-8">
         <Image
           src={AGENT_IMAGES.portrait}

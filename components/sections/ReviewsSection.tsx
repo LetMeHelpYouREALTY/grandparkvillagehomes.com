@@ -93,6 +93,22 @@ export default function ReviewsSection({
               itemScope
               itemType="https://schema.org/Review"
             >
+              {/* Standalone Review requires itemReviewed (Google review snippet docs). */}
+              <div
+                itemProp="itemReviewed"
+                itemScope
+                itemType="https://schema.org/RealEstateAgent"
+              >
+                <meta
+                  itemProp="name"
+                  content="Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties"
+                />
+                <meta
+                  itemProp="url"
+                  content="https://www.grandparkvillagehomes.com"
+                />
+                <meta itemProp="telephone" content="+17025001942" />
+              </div>
               <div className="flex items-center mb-4">
                 <div className="relative w-16 h-16 rounded-full overflow-hidden mr-4 flex-shrink-0">
                   {review.image ? (
@@ -109,9 +125,16 @@ export default function ReviewsSection({
                   )}
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900" itemProp="author">
-                    {review.name}
-                  </h3>
+                  {/* author must be Person or Organization (GSC: Invalid object type for field "author") */}
+                  <div
+                    itemProp="author"
+                    itemScope
+                    itemType="https://schema.org/Person"
+                  >
+                    <h3 className="font-bold text-slate-900" itemProp="name">
+                      {review.name}
+                    </h3>
+                  </div>
                   <p className="text-sm text-slate-600">{review.location}</p>
                 </div>
               </div>
