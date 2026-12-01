@@ -59,7 +59,7 @@ const faqSchema = {
       name: "Why work with Dr. Jan Duffy in North Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Dr. Jan Duffy provides expert guidance for first-time buyers navigating the purchase process, plus free representation on new construction purchases. She helps clients find value while avoiding common pitfalls in emerging neighborhoods.",
+        text: "Dr. Jan Duffy guides first-time buyers through the purchase process and represents buyers on new construction—contracts, upgrades, and incentives—while builder sales staff represent the builder.",
       },
     },
   ],
@@ -335,7 +335,7 @@ export default function NorthLasVegasPage() {
                   Why work with Dr. Jan Duffy in North Las Vegas?
                 </h3>
                 <p className="text-slate-600">
-                  Dr. Jan Duffy provides expert guidance for first-time buyers navigating the purchase process, plus free representation on new construction purchases. She helps clients find value while avoiding common pitfalls in emerging neighborhoods.
+                  Dr. Jan Duffy guides first-time buyers through the purchase process and represents buyers on new construction—contracts, upgrades, and incentives—while builder sales staff represent the builder.
                 </p>
               </div>
             </div>

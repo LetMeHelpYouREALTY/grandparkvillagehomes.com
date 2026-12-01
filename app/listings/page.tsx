@@ -299,9 +299,9 @@ export default function ListingsPage() {
                 <div className="bg-blue-600 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-3">
                   <CheckCircle className="h-6 w-6" />
                 </div>
-                <h3 className="font-bold mb-2">Free for Buyers</h3>
+                <h3 className="font-bold mb-2">Buyer Representation</h3>
                 <p className="text-slate-400 text-sm">
-                  The seller pays the commission—you get full representation at no cost
+                  An agent who works for you on search, offers, and contract review
                 </p>
               </div>
             </div>
@@ -453,9 +453,8 @@ export default function ListingsPage() {
               Ready to Find Your Las Vegas Home?
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Contact Dr. Jan Duffy for personalized guidance, off-market listings, and expert 
-              representation. Free buyer consultations 
-              available—the seller pays the commission.
+              Contact Dr. Jan Duffy for personalized guidance, off-market listings, and buyer
+              representation. Call (702) 500-1942 to schedule a consultation.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a

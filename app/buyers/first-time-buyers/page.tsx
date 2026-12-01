@@ -416,11 +416,11 @@ export default function FirstTimeBuyersPage() {
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2 flex items-center">
                   <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
-                  Do I pay for Dr. Jan's services as a buyer?
+                  What does working with Dr. Jan as a buyer include?
                 </h3>
                 <p className="text-slate-600">
-                  No! Buyer's agent services are typically free to buyers—the seller pays the commission.
-                  You get full professional representation from Dr. Jan at no cost to you.
+                  Independent buyer representation: MLS search, showings, offer strategy, and
+                  contract review. Call (702) 500-1942 to walk through the process before you tour.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

@@ -15,17 +15,17 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
 
   community: [
     { question: "What is the current median home price in this community?",
-      answer: "Median prices shift monthly. Call/text Dr. Jan at (702) 500-1942 for a live comp pull — she tracks every sale in this community and can give you a precise number within minutes." },
+      answer: "Medians move with recent closed sales. Call or text Dr. Jan at (702) 500-1942 for a current MLS pull on the streets and floor plans you care about." },
     { question: "How long do homes stay on the market here?",
-      answer: "Well-priced homes in master-planned Las Vegas communities typically sell in 14–28 days. Overpriced listings can sit for 60+ days. Dr. Jan's insider knowledge of days-on-market data helps buyers spot value and sellers price right the first time." },
+      answer: "Days on market vary by price, condition, and how the home is priced against recent comps. Dr. Jan reviews live MLS timing for the specific homes you are considering." },
     { question: "Are there HOA fees in this community?",
-      answer: "Most Las Vegas master-planned communities have HOA fees ranging from $50–$350/month depending on amenities. Dr. Jan will give you the exact HOA amount, what it covers, and any special assessments before you make an offer." },
+      answer: "Many master-planned Las Vegas communities have HOA dues. Dr. Jan will confirm the current amount, what it covers, and any special assessments for a specific address before you write an offer." },
     { question: "What new construction options are available?",
-      answer: "Builder availability changes weekly. Dr. Jan works directly with on-site sales teams at all major builders — Toll Brothers, Lennar, Century, KB Home — and can alert you to new lots, spec homes, and builder incentives before they're publicly listed." },
+      answer: "Builder inventory and incentives change often. Dr. Jan helps you compare active collections, lot premiums, and option packages so you can tour with a clear budget." },
     { question: "Can I use a buyer's agent for new construction?",
-      answer: "Yes — and you should. Builder representation is free to buyers (the builder pays the commission), but an independent agent like Dr. Jan negotiates upgrades, closing costs, and contract terms that on-site sales reps won't offer on their own." },
+      answer: "Yes. An independent buyer's agent like Dr. Jan reviews the builder contract, upgrades, and incentives, and represents your interests while on-site sales staff represent the builder. Call (702) 500-1942 before your first model visit." },
     { question: "What schools serve this community?",
-      answer: "School assignments are based on your specific address. Dr. Jan Duffy can provide the exact school district information for any home you're considering in this community." },
+      answer: "School assignments are based on your specific address. Dr. Jan can provide the assigned school names for any home you're considering in this community." },
   ],
 
   luxury: [
@@ -83,7 +83,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     { question: "What should I compare when choosing a Las Vegas neighborhood?",
       answer: "Compare commute times, HOA fees, home and lot sizes, and amenities such as parks and recreation centers. For schools, check each address's zone with the Clark County School District. Dr. Jan gives every relocation client a side-by-side comparison before they tour." },
     { question: "What hidden costs should I know about moving to Nevada?",
-      answer: "Las Vegas has relatively low property taxes (about 0.5–0.7% of assessed value) but Nevada has higher vehicle registration fees. HOA fees in master-planned communities run $50–$350/month. Dr. Jan gives every relocation client a full cost comparison worksheet before they commit." },
+      answer: "Nevada has no state income tax, and property tax rates differ by county and assessed value. HOA dues vary by community. Dr. Jan can walk a relocation client through a cost comparison for a specific address before they commit." },
     { question: "How fast can I close if I find the right home?",
       answer: "Cash buyers can close in 7–10 days. Financed buyers typically close in 21–30 days. Dr. Jan's network of local title companies and lenders can expedite the process significantly — important if you have a lease ending or a job start date to hit." },
   ],

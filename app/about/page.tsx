@@ -90,7 +90,7 @@ const specializations = [
   },
   {
     title: "New Construction",
-    description: "Free buyer representation with Toll Brothers, Lennar, Century Communities, and more",
+    description: "Buyer representation on new construction, including Grand Park and other Las Vegas Valley builders",
   },
   {
     title: "Investment Properties",

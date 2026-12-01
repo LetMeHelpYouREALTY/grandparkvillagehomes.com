@@ -156,7 +156,7 @@ export const services = [
   {
     name: "New Construction",
     slug: "new-construction",
-    description: "Free buyer representation for new home purchases",
+    description: "Buyer representation for new home purchases",
     icon: "Building",
   },
   {

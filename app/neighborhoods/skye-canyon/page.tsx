@@ -51,7 +51,7 @@ const faqSchema = {
       name: "Why use a buyer's agent for Skye Canyon new construction?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Dr. Jan Duffy provides free buyer representation on new construction purchases—the builder pays the commission. She can negotiate upgrades, review contracts, and make sure your interests are protected when builder sales agents work for the builder.",
+        text: "Dr. Jan Duffy represents buyers on new construction—negotiating upgrades, reviewing contracts, and protecting your interests while builder sales agents work for the builder.",
       },
     },
   ],
@@ -118,12 +118,10 @@ export default function SkyeCanyonPage() {
                 community connections that transform neighborhoods into true communities.
               </p>
               <p>
-                <strong>Dr. Jan Duffy</strong> offers free buyer
-                representation on all Skye Canyon new construction purchases. This is crucial because
-                when you walk into a builder's sales center, those agents work for the builder—not you.
-                Dr. Jan represents your interests, negotiates upgrades, reviews contracts for
-                hidden pitfalls, and ensures you're getting fair value. This service costs buyers
-                nothing—builders pay the commission.
+                <strong>Dr. Jan Duffy</strong> represents buyers on Skye Canyon new construction.
+                When you walk into a builder's sales center, those agents work for the builder—not
+                you. Dr. Jan represents your interests, negotiates upgrades, reviews contracts, and
+                helps you compare options before you sign.
               </p>
 
               {/* Community Highlights */}
@@ -333,7 +331,7 @@ export default function SkyeCanyonPage() {
                   Why use a buyer's agent for Skye Canyon new construction?
                 </h3>
                 <p className="text-slate-600">
-                  Dr. Jan Duffy provides free buyer representation on new construction purchases—the builder pays the commission. She can negotiate upgrades, review contracts, and make sure your interests are protected when builder sales agents work for the builder.
+                  Dr. Jan Duffy represents buyers on new construction—negotiating upgrades, reviewing contracts, and protecting your interests while builder sales agents work for the builder.
                 </p>
               </div>
             </div>

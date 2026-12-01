@@ -58,7 +58,7 @@ const coreServices = [
     title: "Home Buying Services",
     slug: "buyers",
     description:
-      "Expert guidance through every step of the home buying process. Free buyer representation—the seller pays the commission, so you get professional advocacy at no cost to you.",
+      "Guidance through every step of the home buying process—MLS search, offer strategy, and contract review with an agent who represents you.",
     highlights: ["Full MLS access", "Expert negotiation", "Contract protection", "Closing coordination"],
     stats: { label: "Transactions", value: "500+" },
   },
@@ -85,8 +85,8 @@ const coreServices = [
     title: "New Construction Services",
     slug: "new-construction",
     description:
-      "Free buyer representation on any new construction purchase. The builder pays—you get contract review, upgrade negotiation, and construction monitoring at no cost.",
-    highlights: ["Free representation", "Upgrade negotiation", "Contract review", "Construction oversight"],
+      "Buyer representation on new construction—contract review, upgrade negotiation, and construction monitoring while on-site staff represent the builder.",
+    highlights: ["Buyer representation", "Upgrade negotiation", "Contract review", "Construction oversight"],
     stats: { label: "Transactions", value: "500+" },
   },
 ];

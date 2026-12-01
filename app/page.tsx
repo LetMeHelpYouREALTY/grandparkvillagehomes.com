@@ -29,7 +29,7 @@ import { GRAND_PARK_AREA_SERVED } from "@/lib/schema";
 const FAQ_SECTION_COPY: Record<string, { title: string; subtitle: string }> = {
   community: {
     title: "Community Real Estate FAQ",
-    subtitle: "Common questions from buyers and sellers in this neighborhood",
+    subtitle: "Village-wide builders, floor plans, and how to start buying in Grand Park",
   },
   luxury: {
     title: "Luxury Las Vegas Real Estate FAQ",

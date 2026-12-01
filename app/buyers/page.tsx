@@ -28,7 +28,7 @@ import PageIllustration from "@/components/PageIllustration";
 export const metadata: Metadata = {
   title: "Home Buying Guide Las Vegas",
   description:
-    "Looking to buy a home in Las Vegas? Dr. Jan Duffy of Grand Park Village Homes guides you through every step. Free buyer consultation. Call (702) 500-1942.",
+    "Looking to buy a home in Las Vegas? Dr. Jan Duffy of Grand Park Village Homes guides you through every step. Buyer consultation available. Call (702) 500-1942.",
   keywords: [
     "buy home Las Vegas",
     "Las Vegas home buyer",
@@ -117,11 +117,11 @@ export default function BuyersPage() {
             </h1>
             <p className="text-xl text-slate-600 mb-8">
               When you work with <strong>Dr. Jan Duffy</strong> as your buyer's agent, you get
-              A career licensed since 2008 on your side—and it costs you nothing.
-              The seller pays the commission, but the representation is yours.
+              independent representation from a career licensed since 2008—MLS search, offer strategy,
+              and contract review on your side.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
-              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Free Buyer Representation</span>
+              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Buyer Representation</span>
               <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Full MLS Access</span>
               <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Expert Negotiation</span>
             </div>
@@ -134,10 +134,10 @@ export default function BuyersPage() {
               <div>
                 <h2 className="text-3xl font-bold mb-4">Why You Need a Buyer's Agent</h2>
                 <p className="text-slate-300 mb-6">
-                  Here's what many buyers don't know: having your own agent costs you nothing. The
-                  seller pays the commission, but the representation is yours.{" "}
-                  Dr. Jan protects your interests, not the seller's. In a competitive market like Las Vegas, having expert 
-                  representation can mean the difference between winning your dream home and losing out.
+                  Listing agents and builder sales staff represent the seller or the builder. Dr. Jan
+                  represents you—search, showings, offer strategy, and contract review. In a competitive
+                  Las Vegas market, clear representation helps you move on the right home without
+                  guessing at terms.
                 </p>
                 <ul className="space-y-2">
                   {[
@@ -378,7 +378,7 @@ export default function BuyersPage() {
                 },
                 {
                   q: "Does Dr. Jan help with new construction purchases?",
-                  a: "Yes! Dr. Jan provides free representation for new construction purchases from builders like Toll Brothers, Lennar, and Century Communities. The builder pays her commission, but she works for you—reviewing contracts, negotiating upgrades, and protecting your interests during the build process.",
+                  a: "Yes. Dr. Jan represents buyers on new construction—including Grand Park collections from KB Home, Taylor Morrison, Toll Brothers, Tri Pointe Homes, Richmond American Homes, Pulte Homes, and Lennar—reviewing contracts, upgrades, and incentives while on-site staff represent the builder. Call (702) 500-1942 before your first model visit.",
                 },
                 {
                   q: "What if I'm relocating from another state?",
@@ -405,9 +405,9 @@ export default function BuyersPage() {
           <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Find Your Las Vegas Home?</h2>
             <p className="text-xl text-slate-300 mb-8">
-              Questions about buying in Las Vegas? Call or text Dr. Jan Duffy for a free buyer
-              consultation. Get expert guidance backed by a career licensed since 2008—the 
-              seller pays the commission, so representation is free for you.
+              Questions about buying in Las Vegas? Call or text Dr. Jan Duffy for a buyer
+              consultation. Get guidance from a career licensed since 2008—search, offers, and
+              new-construction walkthroughs.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a

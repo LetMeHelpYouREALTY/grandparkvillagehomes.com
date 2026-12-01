@@ -50,7 +50,7 @@ const faqCategories = [
       },
       {
         q: "Does Dr. Jan help with new construction homes?",
-        a: "Yes! Dr. Jan provides free buyer representation for new construction purchases from builders like Toll Brothers, Lennar, and Century Communities—the builder pays the commission, not you. Having representation protects your interests.",
+        a: "Yes. Dr. Jan represents buyers on new construction across Grand Park and the Las Vegas Valley—reviewing builder contracts, upgrades, incentives, and lot premiums so your interests are covered at the sales office. Call (702) 500-1942 before your first model visit.",
       },
     ],
   },
