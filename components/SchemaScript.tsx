@@ -122,6 +122,7 @@ export function ReviewSchema({
   };
 
   if (reviews && reviews.length > 0) {
+    // Nested under RealEstateAgent — Google treats the parent as itemReviewed.
     schema.review = reviews.map((review) => ({
       "@type": "Review",
       author: {
