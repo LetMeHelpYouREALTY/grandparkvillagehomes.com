@@ -17,7 +17,10 @@ const nextConfig = {
   // Compression
   compress: true,
 
-  // Performance optimizations
+  // Marks this checkout as the Next.js security agent upgrade path
+  experimental: {
+    agentUpgrade: "security",
+  },
 
   // Redirect non-www to www
   async redirects() {
