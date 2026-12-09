@@ -3,6 +3,7 @@ import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import { realscoutRange } from "@/lib/realscout-ranges";
 import { Phone, TrendingUp, DollarSign, Building, BarChart, CheckCircle, Calculator } from "lucide-react";
+import { vegasMarket, pctWord } from "@/lib/vegas-market";
 import type { Metadata } from "next";
 import { areaMarket, areaMoney } from "@/lib/area-market";
 
@@ -46,7 +47,7 @@ export default function InvestmentPropertiesPage() {
               Las Vegas Investment Properties
             </h1>
             <p className="text-xl text-slate-600">
-              No state income tax, a deep rental market, and prices that held flat this year. Discover why
+              No state income tax, a deep rental market, and prices within a few percent of last year. Discover why
               investors choose Las Vegas—with guidance from{" "}
               <strong>Dr. Jan Duffy</strong>.
             </p>
@@ -64,8 +65,8 @@ export default function InvestmentPropertiesPage() {
               </div>
               <div className="text-center">
                 <TrendingUp className="h-12 w-12 text-blue-400 mx-auto mb-3" />
-                <h3 className="font-bold mb-1">Steady Prices</h3>
-                <p className="text-slate-400 text-sm">$470K median, flat vs. Sept 2025</p>
+                <h3 className="font-bold mb-1">Valley Median</h3>
+                <p className="text-slate-400 text-sm">${Math.round(vegasMarket.lvr.sfMedian / 1000)}K single-family median, {vegasMarket.lvr.sfMedianYoY} vs. {vegasMarket.yearAgoMonth}</p>
               </div>
               <div className="text-center">
                 <Building className="h-12 w-12 text-purple-400 mx-auto mb-3" />
@@ -228,7 +229,7 @@ export default function InvestmentPropertiesPage() {
                 <BarChart className="h-8 w-8 text-purple-600 mb-4" />
                 <h3 className="font-bold text-lg text-slate-900 mb-2">Total Return</h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Cash flow + appreciation + loan paydown + tax benefits. Returns depend on the price, rent, and financing; with valley prices flat in 2026, cash flow carries more of the return.
+                  Cash flow + appreciation + loan paydown + tax benefits. Returns depend on the price, rent, and financing; with the valley single-family median {pctWord(vegasMarket.lvr.sfMedianYoY)} year over year in {vegasMarket.month}, cash flow carries more of the return.
                 </p>
                 <div className="bg-slate-50 rounded p-3 text-sm">
                   <strong>Note:</strong> Tax benefits include depreciation, mortgage interest, and expense deductions
@@ -257,7 +258,7 @@ export default function InvestmentPropertiesPage() {
               <div className="bg-white rounded-xl p-6">
                 <h3 className="font-bold text-xl text-slate-900 mb-2">North Las Vegas</h3>
                 <p className="text-slate-600 mb-4">
-                  <strong>Best for: Cash flow investors.</strong> Lower entry prices ($405,000 median sold, August 2026) often mean better cap rates. Growing population as Amazon, Fanatics, and other employers
+                  <strong>Best for: Cash flow investors.</strong> Lower entry prices ({areaMoney(areaMarket["north-las-vegas"].median)} single-family median, {areaMarket["north-las-vegas"].period}) often mean better cap rates. Growing population as Amazon, Fanatics, and other employers
                   expand. Newer construction is available at lower price points.
                 </p>
                 <div className="grid grid-cols-3 gap-4 text-sm">
@@ -282,7 +283,7 @@ export default function InvestmentPropertiesPage() {
               <div className="bg-white rounded-xl p-6">
                 <h3 className="font-bold text-xl text-slate-900 mb-2">Summerlin</h3>
                 <p className="text-slate-600 mb-4">
-                  <strong>Best for: Long-term holders.</strong> The highest prices of these areas ($660,000 single-family median, August 2026). Lower cap rates but very low vacancy. Parks, trails,
+                  <strong>Best for: Long-term holders.</strong> The highest prices of these areas ({areaMoney(areaMarket.summerlin.median)} single-family median, {areaMarket.summerlin.period}). Lower cap rates but very low vacancy. Parks, trails,
                   and Downtown Summerlin amenities.
                 </p>
                 <div className="grid grid-cols-3 gap-4 text-sm">
@@ -358,7 +359,7 @@ export default function InvestmentPropertiesPage() {
               {[
                 {
                   q: "What returns can I expect from Las Vegas rental property?",
-                  a: "Returns depend on the price, the rent, and your financing. With the 30-year rate near 7.40% and valley prices flat year over year, cash flow matters more than appreciation right now. Dr. Jan runs a property-specific ROI analysis on any home you're considering.",
+                  a: `Returns depend on the price, the rent, and your financing. With the 30-year rate near ${vegasMarket.rate.thirtyYear.toFixed(2)}% and the valley single-family median ${pctWord(vegasMarket.lvr.sfMedianYoY)} year over year, cash flow matters more than appreciation right now. Dr. Jan runs a property-specific ROI analysis on any home you're considering.`,
                 },
                 {
                   q: "Do you help out-of-state investors?",
@@ -403,7 +404,7 @@ export default function InvestmentPropertiesPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated October 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
       </main>
       <Footer />
     </>

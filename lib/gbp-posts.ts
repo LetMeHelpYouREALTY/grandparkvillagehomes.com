@@ -1,3 +1,5 @@
+import { vegasMarket, longDate } from "@/lib/vegas-market";
+import { areaMarket, areaMoney } from "@/lib/area-market";
 // GBP Posts - Weekly posts for freshness signal
 // Posts are a modest but real ranking factor (a few percent)
 
@@ -18,24 +20,24 @@ export interface GBPPost {
 // Template posts - Rotate these weekly
 export const gbpPostTemplates: GBPPost[] = [
   {
-    id: "market-update-sep-2026",
+    id: "market-update-nov-2026",
     type: "update",
-    title: "Las Vegas Market Update - September 2026",
-    content: `Las Vegas prices held flat in September. Supply is climbing.
+    title: `Las Vegas Market Update - ${vegasMarket.month}`,
+    content: `Las Vegas single-family prices dipped ${vegasMarket.lvr.sfMedianYoY.replace("-", "")} from a year ago in ${vegasMarket.monthShort}. Supply is climbing.
 
-📊 Single-family median: $470,000 (same as Sept 2025)
-📦 Supply: 5 months, up from about 4 a year ago
-⏱️ 53.4% of homes sold within 30 days
-🏦 30-year rate: 7.40% (Freddie Mac, Oct 15)
+📊 Single-family median: $${vegasMarket.lvr.sfMedian.toLocaleString()} (${vegasMarket.lvr.sfMedianYoY} vs. ${vegasMarket.yearAgoMonth})
+📦 Supply: nearly ${vegasMarket.lvr.monthsSupply} months, up from about ${vegasMarket.lvr.monthsSupplyLastYear} a year ago
+⏱️ ${vegasMarket.lvr.soldWithin30} of homes sold within 30 days
+🏦 30-year rate: ${vegasMarket.rate.thirtyYear.toFixed(2)}% (Freddie Mac, ${longDate(vegasMarket.rate.asOf)})
 
-Source: Las Vegas REALTORS, September 2026.
+Source: Las Vegas REALTORS, ${vegasMarket.month}.
 
 What does this mean for your street? Tap Call now for a free market analysis.`,
     cta: {
       text: "Get Free Market Analysis",
       url: "https://www.grandparkvillagehomes.com/home-valuation",
     },
-    publishDate: "2026-10-19",
+    publishDate: "2026-12-09",
     keywords: ["Las Vegas real estate", "Henderson homes", "Summerlin", "55+ communities", "market update"],
   },
   {
@@ -93,9 +95,9 @@ Tap Call now to schedule a community tour.`,
 Dr. Jan Duffy guides first-time buyers through every step—from pre-approval to keys. Free consultation, no pressure.
 
 Popular first-time buyer neighborhoods:
-- North Las Vegas (median sold $405K, Aug 2026)
-- Mountains Edge (median sold $472.5K, Aug 2026)
-- Centennial Hills (median sold $535K, fall 2026)
+- North Las Vegas (median sold ${areaMoney(areaMarket["north-las-vegas"].median)}, ${areaMarket["north-las-vegas"].period})
+- Mountains Edge (median sold ${areaMoney(areaMarket["mountains-edge"].median)}, ${areaMarket["mountains-edge"].period})
+- Centennial Hills (median sold ${areaMoney(areaMarket["centennial-hills"].median)}, ${areaMarket["centennial-hills"].period})
 
 Tap Call now to start your homeownership journey.`,
     cta: {
@@ -117,10 +119,10 @@ Tap Call now to start your homeownership journey.`,
 4️⃣ Address minor repairs before listing
 5️⃣ Work with an agent who knows your neighborhood
 
-Las Vegas, September 2026 (Las Vegas REALTORS):
-📊 $470,000 single-family median, flat vs. last year
-⏱️ 53.4% sold within 30 days
-📦 5 months of supply
+Las Vegas, ${vegasMarket.month} (Las Vegas REALTORS):
+📊 $${vegasMarket.lvr.sfMedian.toLocaleString()} single-family median, ${vegasMarket.lvr.sfMedianYoY} vs. last year
+⏱️ ${vegasMarket.lvr.soldWithin30} sold within 30 days
+📦 Nearly ${vegasMarket.lvr.monthsSupply} months of supply
 
 Tap Call now for a free home valuation.`,
     cta: {
@@ -136,10 +138,10 @@ Tap Call now for a free home valuation.`,
     title: "Luxury Living in Las Vegas: The Ridges, MacDonald Highlands & More",
     content: `Las Vegas luxury real estate offers world-class living at Nevada prices:
 
-🏔️ The Ridges, Summerlin - Guard-gated, custom estates, $3.46M median sale (12 mo. to Aug 2026)
+🏔️ The Ridges, Summerlin - Guard-gated, custom estates, ${areaMoney(areaMarket["the-ridges"].median)} median sale (${areaMarket["the-ridges"].period})
 ⛰️ MacDonald Highlands - Henderson hillside luxury with Strip views
 🌆 Strip High-Rises - Waldorf, Veer, Panorama condos
-🌳 Southern Highlands - Golf course living, about $610K median sale (spring 2026)
+🌳 Southern Highlands - Golf course living, ${areaMoney(areaMarket["southern-highlands"].median)} median sale (${areaMarket["southern-highlands"].period})
 
 Why luxury buyers choose Las Vegas:
 ✅ No state income tax

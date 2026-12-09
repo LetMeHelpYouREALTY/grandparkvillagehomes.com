@@ -13,7 +13,7 @@ import {
   Users,
 } from "lucide-react";
 import type { Metadata } from "next";
-import { vegasMarket } from "@/lib/vegas-market";
+import { vegasMarket, pctWord } from "@/lib/vegas-market";
 import MarketStatsBlock, { valleyStats, valleySource } from "@/components/MarketStatsBlock";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
@@ -159,7 +159,7 @@ export default function SellersPage() {
           {/* Market Stats */}
           <MarketStatsBlock
             title={`Las Vegas Seller Market Statistics | ${vegasMarket.month}`}
-            intro={`Prices held at ${"$"}${vegasMarket.lvr.sfMedian.toLocaleString()}, but supply grew to ${vegasMarket.lvr.monthsSupply} months. Homes priced to today's market still sell: ${vegasMarket.lvr.soldWithin30} sold within 30 days. Homes priced to last spring's record sit.`}
+            intro={`The single-family median was ${"$"}${vegasMarket.lvr.sfMedian.toLocaleString()} (${vegasMarket.lvr.sfMedianYoY} vs. a year earlier), and supply grew to nearly ${vegasMarket.lvr.monthsSupply} months. Homes priced to today's market still sell: ${vegasMarket.lvr.soldWithin30} sold within 30 days. Homes priced to last spring's record sit.`}
             stats={valleyStats()}
             source={valleySource}
           />
@@ -369,7 +369,7 @@ export default function SellersPage() {
               {[
                 {
                   q: "How long will it take to sell my Las Vegas home?",
-                  a: "In September 2026, 53.4% of Las Vegas homes sold within 30 days (Las Vegas REALTORS). $1M+ homes took a median of 38 days over the past year. The key is pricing correctly from day one—overpriced homes can sit for months, losing both time and money.",
+                  a: `In ${vegasMarket.month}, ${vegasMarket.lvr.soldWithin30} of Las Vegas homes sold within 30 days (Las Vegas REALTORS). $1M+ homes took a median of 38 days over the 12 months to August 2026. The key is pricing correctly from day one—overpriced homes can sit for months, losing both time and money.`,
                 },
                 {
                   q: "What do I need to do to prepare my home for sale?",
@@ -385,7 +385,7 @@ export default function SellersPage() {
                 },
                 {
                   q: "Should I wait for prices to go higher?",
-                  a: "Prices are flat: the September 2026 single-family median was $470,000, the same as a year earlier and below the $490,000 spring record. Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan Duffy can provide a personalized market analysis to help you decide.",
+                  a: `The ${vegasMarket.month} single-family median was $${vegasMarket.lvr.sfMedian.toLocaleString()}, ${pctWord(vegasMarket.lvr.sfMedianYoY)} from a year earlier and below the $${vegasMarket.lvr.sfRecord.toLocaleString()} spring record (Las Vegas REALTORS). Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan Duffy can provide a personalized market analysis to help you decide.`,
                 },
                 {
                   q: "Do I need to be moved out before listing?",
@@ -430,7 +430,7 @@ export default function SellersPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated October 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
       </main>
       <Footer />
     </>

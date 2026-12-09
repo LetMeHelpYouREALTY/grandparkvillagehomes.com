@@ -307,7 +307,7 @@ export default function HomeValuationPage() {
                 <DollarSign className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Market Conditions</h3>
                 <p className="text-slate-600 text-sm">
-                  Interest rates, inventory levels, and seasonal demand fluctuate. September 2026 showed about 5 months of supply, up from about 4 a year earlier, with the 30-year rate at 7.40%.
+                  Interest rates, inventory levels, and seasonal demand fluctuate. {vegasMarket.month} showed nearly {vegasMarket.lvr.monthsSupply} months of supply, up from about {vegasMarket.lvr.monthsSupplyLastYear} a year earlier, with the 30-year rate at {vegasMarket.rate.thirtyYear.toFixed(2)}%.
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 shadow-sm">
@@ -490,7 +490,7 @@ export default function HomeValuationPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated October 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
       </main>
       <Footer />
     </>

@@ -11,7 +11,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import type { Metadata } from "next";
-import { vegasMarket } from "@/lib/vegas-market";
+import { vegasMarket, pctWord } from "@/lib/vegas-market";
 import MarketStatsBlock, {
   valleyStats,
   valleySource,
@@ -396,7 +396,7 @@ export default function ListingsPage() {
           <MarketStatsBlock
             theme="light"
             title={`Las Vegas Real Estate Market Statistics | ${vegasMarket.month}`}
-            intro={`Prices are flat year over year, supply is up, and mortgage rates are the main pressure on buyers this fall.`}
+            intro={`The single-family median is ${pctWord(vegasMarket.lvr.sfMedianYoY)} year over year, supply is up, and mortgage rates are the main pressure on buyers.`}
             stats={valleyStats()}
             source={valleySource}
             className="max-w-6xl"
@@ -508,11 +508,7 @@ export default function ListingsPage() {
                   How competitive is the Las Vegas housing market in 2026?
                 </h3>
                 <p className="text-slate-600">
-                  Las Vegas is closer to balanced than it was a year ago: about
-                  5 months of supply in September 2026, up from about 4.
-                  Well-priced homes still move—53.4% sold within 30 days—but
-                  overpriced ones sit, which gives buyers room to negotiate.
-                  Having a pre-approval and experienced agent gives you a
+                                    Las Vegas leans toward buyers: nearly {vegasMarket.lvr.monthsSupply} months of supply in {vegasMarket.month}, up from about {vegasMarket.lvr.monthsSupplyLastYear} a year earlier. Well-priced homes still move—{vegasMarket.lvr.soldWithin30} sold within 30 days—but overpriced ones sit, which gives buyers room to negotiate. Having a  pre-approval and experienced agent gives you a
                   significant advantage.
                 </p>
               </div>
@@ -589,7 +585,7 @@ export default function ListingsPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Market figures updated October 2026
+          Market figures updated December 2026
         </div>
       </main>
       <Footer />

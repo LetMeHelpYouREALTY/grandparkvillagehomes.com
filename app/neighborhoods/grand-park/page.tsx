@@ -54,7 +54,7 @@ const grandParkFaqs = [
   {
     question: "What do homes in Grand Park cost?",
     answer:
-      "As of October 2026, builder prices in Grand Park start in the $400,000s for Caldwell Park townhomes and reach nearly $2 million at Lennar's Fairview. See the Grand Park market report for every collection's price.",
+      "As of December 2026, builder prices in Grand Park start in the $400,000s for Caldwell Park townhomes and reach nearly $2 million at Lennar's Fairview. See the Grand Park market report for every collection's price.",
   },
   {
     question: "What home types are available in Grand Park?",

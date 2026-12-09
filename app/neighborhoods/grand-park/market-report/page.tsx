@@ -1,3 +1,4 @@
+import { longDate } from "@/lib/vegas-market";
 import Navbar from "@/components/layouts/Navbar";
 import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
@@ -80,7 +81,7 @@ export default function GrandParkMarketReportPage() {
                 { value: "$400Ks", label: "Lowest builder prices", note: lowest.name },
                 { value: "~$1.9M", label: "Top collection, from", note: highest.name },
                 { value: String(m.mls.village29Listed), label: "Listed on the MLS (Village 29)", note: `${usd(m.mls.village29Low)}–${usd(m.mls.village29High)}, ${m.mls.village29AsOf}` },
-                { value: `${m.mls.zipMedianDom} days`, label: "Median days on market", note: `ZIP ${m.zip}, ${m.mls.zipAsOf}` },
+                { value: `${m.mls.zipMedianDom} days`, label: "Median days on market", note: `ZIP ${m.zip}, ${longDate(m.mls.zipAsOf)}` },
               ].map((s) => (
                 <div key={s.label} className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
                   <p className="text-3xl font-bold text-slate-900">{s.value}</p>
@@ -137,13 +138,13 @@ export default function GrandParkMarketReportPage() {
                 </p>
                 <p>
                   <strong>Base price is not the final price.</strong> At Arcadia, a finished Pinyon on Homesite 37
-                  lists at {usd(1990887)}, about 19% above the plan&apos;s {usd(1674990)} base. Glenrock has two finished
+                  lists at {usd(1749950)}, about 14% above the plan&apos;s {usd(1534990)} base (SHAWOOD, Dec. 9, 2026). Glenrock has three quick move-in
                   homes, including {qmi.label}, {qmi.sqft.toLocaleString()} square feet, at {usd(qmi.price)}. Budget for lot
                   premiums and options before you visit a sales office.
                 </p>
                 <p>
                   <strong>Grand Park sits around its ZIP&apos;s middle.</strong> The median list price across ZIP {m.zip} is{" "}
-                  {usd(m.mls.zipMedianList)}. Homes there take a median {m.mls.zipMedianDom} days to sell.
+                  {usd(m.mls.zipMedianList)}, with a median {m.mls.zipMedianDom} days on market (as of {longDate(m.mls.zipAsOf)}).
                 </p>
                 <p>
                   <strong>Neighborhoods are selling out.</strong> Summerlin lists Edgewood, Alton, Caldwell Park, and Arcadia

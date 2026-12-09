@@ -45,7 +45,7 @@ const faqs = [
   {
     question: "Which homes sit next to the park?",
     answer:
-      "Single-family homes, paired homes, and townhomes from about 1,430 square feet to more than 4,500 square feet surround the park. As of October 2026, builder prices run from the $400,000s to nearly $2 million.",
+      "Single-family homes, paired homes, and townhomes from about 1,430 square feet to more than 4,500 square feet surround the park. As of December 2026, builder prices run from the $400,000s to nearly $2 million.",
   },
 ];
 

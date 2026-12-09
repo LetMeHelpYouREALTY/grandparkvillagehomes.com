@@ -10,7 +10,7 @@ import { selfCanonicalMetadata } from "@/lib/page-metadata";
 import { agentInfo, siteConfig } from "@/lib/site-config";
 import AgentPhoto from "@/components/AgentPhoto";
 import PageIllustration from "@/components/PageIllustration";
-import { vegasMarket as v, monthlyPayment } from "@/lib/vegas-market";
+import { vegasMarket as v, monthlyPayment, pctWord } from "@/lib/vegas-market";
 import { usd } from "@/lib/format";
 
 const title = `Las Vegas Real Estate Market Report ${v.month}`;
@@ -46,8 +46,8 @@ const payYearAgo = monthlyPayment(loan, v.rate.yearAgo);
 const payGap = payNow - payYearAgo;
 
 const snapshot = [
-  { value: usd(v.lvr.sfMedian), label: "Single-family median", note: `${v.lvr.sfMedianYoY} vs. Sept 2025` },
-  { value: `${v.lvr.monthsSupply} months`, label: "Housing supply", note: `About ${v.lvr.monthsSupplyLastYear} months a year ago` },
+  { value: usd(v.lvr.sfMedian), label: "Single-family median", note: `${v.lvr.sfMedianYoY} vs. ${v.yearAgoMonth}` },
+  { value: `${v.lvr.monthsSupply} months`, label: "Housing supply", note: `Nearly ${v.lvr.monthsSupply}, per LVR; about ${v.lvr.monthsSupplyLastYear} a year ago` },
   { value: v.lvr.sfNoOffer.toLocaleString(), label: "Homes listed with no offer", note: `${v.lvr.sfNoOfferYoY} vs. last year` },
   { value: `${v.rate.thirtyYear.toFixed(2)}%`, label: "30-year fixed rate", note: `${v.rate.yearAgo}% a year ago` },
 ];
@@ -55,11 +55,11 @@ const snapshot = [
 const faqs = [
   {
     q: "Are Las Vegas home prices falling?",
-    a: `Flat, not falling. The September single-family median was ${usd(v.lvr.sfMedian)}, the same as September 2025, and ${usd(v.lvr.sfRecord - v.lvr.sfMedian)} below the ${usd(v.lvr.sfRecord)} record set in ${v.lvr.sfRecordMonths}.`,
+    a: `Slightly, year over year. The ${v.monthShort} single-family median was ${usd(v.lvr.sfMedian)}, ${pctWord(v.lvr.sfMedianYoY)} from ${v.yearAgoMonth} and ${pctWord(v.lvr.sfMedianMoM)} from the month before. That is ${usd(v.lvr.sfRecord - v.lvr.sfMedian)} below the ${usd(v.lvr.sfRecord)} record set in ${v.lvr.sfRecordMonths}.`,
   },
   {
     q: "Is this a buyer's or seller's market?",
-    a: `Las Vegas is at ${v.lvr.monthsSupply} months of supply, up from about ${v.lvr.monthsSupplyLastYear} a year ago. That leans toward buyers in most price ranges, but ${v.lvr.soldWithin30} of homes still sold within 30 days in September.`,
+    a: `Las Vegas is at nearly ${v.lvr.monthsSupply} months of supply, up from about ${v.lvr.monthsSupplyLastYear} a year ago. That leans toward buyers in most price ranges, but ${v.lvr.soldWithin30} of homes still sold within 30 days in ${v.monthShort}.`,
   },
   {
     q: "How much do higher rates change my payment?",
@@ -67,7 +67,7 @@ const faqs = [
   },
   {
     q: "How many buyers are paying cash?",
-    a: `${v.lvr.cashShare} of September sales were cash, close to last year's level. Short sales and foreclosures were ${v.lvr.distressedShare} of sales.`,
+    a: `${v.lvr.cashShare} of ${v.monthShort} sales were cash, compared with ${v.lvr.cashShareLastYear} a year earlier. Short sales and foreclosures were ${v.lvr.distressedShare} of sales.`,
   },
 ];
 
@@ -87,8 +87,8 @@ export default function MarketReportPage() {
               Las Vegas Real Estate Market Report — {v.month}
             </h1>
             <p className="text-xl text-slate-600">
-              Prices held flat at {usd(v.lvr.sfMedian)} while supply grew to {v.lvr.monthsSupply} months. Rates at{" "}
-              {v.rate.thirtyYear.toFixed(2)}% are doing most of the work.
+              The single-family median was {usd(v.lvr.sfMedian)} ({v.lvr.sfMedianYoY} vs. a year earlier) while supply grew to
+              nearly {v.lvr.monthsSupply} months. Rates at {v.rate.thirtyYear.toFixed(2)}% are doing most of the work.
             </p>
           </div>
           <RealScoutListings compact {...realscoutRange("/market-report")} />
@@ -106,13 +106,13 @@ export default function MarketReportPage() {
             </div>
             <p className="mt-8 text-center text-sm text-slate-400">
               Condos and townhomes: {usd(v.lvr.condoMedian)} median ({v.lvr.condoMedianYoY} vs. last year).{" "}
-              {v.lvr.totalSales.toLocaleString()} total sales in September.
+              {v.lvr.totalSales.toLocaleString()} total sales in {v.monthShort}.
             </p>
           </section>
 
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-2 text-center">Median Price by Area</h2>
-            <p className="text-slate-600 mb-8 text-center">Closed sales, {v.areasMonth}, resale and new construction.</p>
+            <p className="text-slate-600 mb-8 text-center">Single-family MLS sales, {v.areasMonth}, grouped by the month the home went under contract (Nevada Real Estate Group).</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {v.areas.map((a) => (
                 <div key={a.area} className="bg-white border border-slate-200 rounded-lg p-6">
@@ -141,9 +141,9 @@ export default function MarketReportPage() {
             <div className="flex gap-4 items-start mb-8">
               <AgentPhoto size={64} className="mt-1 ring-2 ring-amber-400" />
               <p className="text-lg text-slate-700">
-                The rate is the story this fall. On a {usd(v.lvr.sfMedian)} home with 20% down, the monthly
-                payment is about {usd(payGap)} higher than a year ago — at the same price. Sellers are holding
-                price, home sales are down {v.lvr.sfSalesYoY.replace("-", "")} from last year, and listings without offers keep stacking up.
+                The rate is still the story. On a {usd(v.lvr.sfMedian)} home with 20% down, the monthly
+                payment is about {usd(payGap)} higher than at last year&apos;s rate — at the same price. The median is{" "}
+                {pctWord(v.lvr.sfMedianYoY)} from a year ago, home sales are down {v.lvr.sfSalesYoY.replace("-", "")}, and listings without offers keep stacking up.
               </p>
             </div>
             <div className="grid md:grid-cols-2 gap-6">
@@ -164,7 +164,7 @@ export default function MarketReportPage() {
                   For Sellers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• Price to September, not to the {usd(v.lvr.sfRecord)} spring record</li>
+                  <li>• Price to {v.monthShort}&apos;s sales, not to the {usd(v.lvr.sfRecord)} spring record</li>
                   <li>• {v.lvr.soldWithin30} of homes still sold within 30 days</li>
                   <li>• Offering a rate buydown widens your buyer pool</li>
                 </ul>

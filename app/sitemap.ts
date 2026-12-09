@@ -3,7 +3,7 @@ import { siteConfig } from "@/lib/site-config";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.url;
-  const lastModified = new Date("2026-10-18T00:00:00.000Z");
+  const lastModified = new Date("2026-12-09T00:00:00.000Z");
 
   // Core pages
   const corePages = [

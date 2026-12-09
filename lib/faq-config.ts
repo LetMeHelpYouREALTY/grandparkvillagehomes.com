@@ -1,3 +1,4 @@
+import { vegasMarket } from "@/lib/vegas-market";
 /**
  * Domain-aware FAQ sets for Dr. Jan Duffy's real estate network.
  * Keyed by DomainConfig.pageType — each pageType gets targeted Q&A
@@ -127,7 +128,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     {
       question: "What is the current Las Vegas market like for buyers?",
       answer:
-        "In September 2026, Las Vegas had about 5 months of supply, up from about 4 a year earlier (Las Vegas REALTORS). Well-priced homes still sell: 53.4% sold within 30 days. Higher price points give buyers more negotiating room. Dr. Jan adjusts strategy by price point and neighborhood.",
+        `In ${vegasMarket.month}, Las Vegas had nearly ${vegasMarket.lvr.monthsSupply} months of supply, up from about ${vegasMarket.lvr.monthsSupplyLastYear} a year earlier (Las Vegas REALTORS). Well-priced homes still sell: ${vegasMarket.lvr.soldWithin30} sold within 30 days. Higher price points give buyers more negotiating room. Dr. Jan adjusts strategy by price point and neighborhood.`,
     },
     {
       question: "Do I need a pre-approval before I start looking?",
@@ -296,7 +297,7 @@ export const FAQ_DOMAIN_OVERRIDES: Record<string, FAQ[]> = {
     {
       question: "What do new homes cost in Grand Park Village?",
       answer:
-        "As of October 2026, builder base prices in Grand Park range from the $400,000s to nearly $2 million, with floor plans from about 1,430 to 4,731 square feet (summerlin.com, Oct 13, 2026; village market data checked 2026-10-17). Lot premiums and design options add to published base prices.",
+        "As of December 2026, builder base prices in Grand Park range from the $400,000s to nearly $2 million, with floor plans from about 1,430 to 4,731 square feet (summerlin.com, Nov 30 and Oct 13, 2026; village market data checked 2026-12-09). Lot premiums and design options add to published base prices.",
     },
     {
       question: "Which builders sell new homes in Grand Park Village?",

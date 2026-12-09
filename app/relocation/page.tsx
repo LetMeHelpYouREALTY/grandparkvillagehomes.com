@@ -62,7 +62,7 @@ const popularRelocationAreas = [
     name: "Arcadia at Grand Park",
     fit: "SHAWOOD luxury new construction",
     highlights: "40-home gated enclave, Grand Park village, Summerlin West",
-    from: "$1.5M",
+    from: "$1.44M",
     path: "/neighborhoods/grand-park",
   },
   {

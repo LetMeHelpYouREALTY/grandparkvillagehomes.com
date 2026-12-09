@@ -326,7 +326,7 @@ export default function HendersonPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated October 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
       </main>
       <Footer />
     </>

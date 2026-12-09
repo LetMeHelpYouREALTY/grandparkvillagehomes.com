@@ -6,7 +6,7 @@ import Link from "next/link";
 import { Phone, TreePine, ShoppingBag } from "lucide-react";
 import type { Metadata } from "next";
 import { AreaStatsBlock } from "@/components/MarketStatsBlock";
-import { areaFaq, areaSummary } from "@/lib/area-market";
+import { areaFaq, areaSummary, areaMarket } from "@/lib/area-market";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
 import AgentPhoto from "@/components/AgentPhoto";
@@ -43,7 +43,7 @@ const faqSchema = {
       name: "How long do homes stay on the market in Green Valley?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Green Valley homes sold in a median of 34 days in July 2026 (MLS closed sales). Properties near The District at Green Valley Ranch and those with upgraded features often sell faster, sometimes within the first two weeks.",
+        text: `Green Valley single-family homes went under contract in a median of ${areaMarket["green-valley"].dom} days in ${areaMarket["green-valley"].period} (MLS sold data, Nevada Real Estate Group). Properties near The District at Green Valley Ranch and those with upgraded features often sell faster, sometimes within the first two weeks.`,
       },
     },
     {
@@ -292,7 +292,8 @@ export default function GreenValleyPage() {
                   How long do homes stay on the market in Green Valley?
                 </h3>
                 <p className="text-slate-600">
-                  Green Valley homes sold in a median of 34 days in July 2026 (MLS closed sales). Properties near The District at Green Valley
+                  Green Valley single-family homes went under contract in a median of {areaMarket["green-valley"].dom} days in{" "}
+                  {areaMarket["green-valley"].period} (MLS sold data, Nevada Real Estate Group). Properties near The District at Green Valley
                   Ranch and those with upgraded features often sell faster, sometimes within the first two weeks.
                 </p>
               </div>
@@ -336,7 +337,7 @@ export default function GreenValleyPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated October 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
       </main>
       <Footer />
     </>

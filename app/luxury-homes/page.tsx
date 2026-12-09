@@ -54,7 +54,7 @@ const luxuryNeighborhoods = [
   {
     name: "Arcadia at Grand Park",
     location: "Summerlin West",
-    priceRange: "$1.5M - $2M+",
+    priceRange: "From $1.44M",
     description:
       "SHAWOOD's gated 40-home community in Grand Park village with Japanese-inspired architecture, wellness-focused design, and three two-story floor plans.",
     features: ["SHAWOOD", "Grand Park village", "Gated", "New construction"],

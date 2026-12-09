@@ -3,6 +3,8 @@
 
 import { generateRealEstateAgentSchema } from "@/lib/schema";
 import { officeInfo } from "@/lib/site-config";
+import { vegasMarket, pctWord } from "@/lib/vegas-market";
+import { areaMarket, areaMoney } from "@/lib/area-market";
 
 export const businessInfo = {
   // NAP - Must match GBP exactly
@@ -217,7 +219,7 @@ export const gbpFAQs = [
   {
     question: "What is the average home price in Las Vegas in 2026?",
     answer:
-      "In September 2026, the Las Vegas single-family median was $470,000, flat from a year earlier (Las Vegas REALTORS). In August 2026, Henderson's median sold price was $505,000 and Summerlin's single-family median was $660,000 (MLS closed sales). The Ridges ran a $3.46 million median over the 12 months to August. Contact Dr. Jan for current figures on your street.",
+      `In ${vegasMarket.month}, the Las Vegas single-family median was $${vegasMarket.lvr.sfMedian.toLocaleString()}, ${pctWord(vegasMarket.lvr.sfMedianYoY)} from a year earlier (Las Vegas REALTORS). In ${areaMarket.henderson.period}, Henderson's single-family median was ${areaMoney(areaMarket.henderson.median)} and Summerlin's was ${areaMoney(areaMarket.summerlin.median)} (Nevada Real Estate Group, MLS sold data). The Ridges ran a ${areaMoney(areaMarket["the-ridges"].median)} median over the ${areaMarket["the-ridges"].period}. Contact Dr. Jan for current figures on your street.`,
   },
   {
     question: "Does Dr. Jan work with first-time home buyers?",

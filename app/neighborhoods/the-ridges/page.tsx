@@ -194,7 +194,7 @@ export default function TheRidgesPage() {
                 </div>
                 <div className="bg-white border border-slate-200 rounded-xl p-5">
                   <h5 className="font-bold text-slate-900 mb-2">Fairway Hills</h5>
-                  <p className="text-slate-600 text-sm">Attached homes and the most accessible entry point; 12-month median sale about $1.04 million (3 sales, to Sept. 2026).</p>
+                  <p className="text-slate-600 text-sm">Attached homes and the most accessible entry point; 12-month median sale $1,070,000 (4 closings, to Sept. 21, 2026).</p>
                 </div>
               </div>
               <p className="not-prose mt-4 text-xs text-slate-500">
@@ -363,7 +363,7 @@ export default function TheRidgesPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated October 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
       </main>
       <Footer />
     </>

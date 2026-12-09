@@ -12,6 +12,7 @@ import {
   Building,
   HelpCircle,
 } from "lucide-react";
+import { areaMarket, areaMoney } from "@/lib/area-market";
 import type { Metadata } from "next";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
@@ -237,7 +238,7 @@ export default function FirstTimeBuyersPage() {
                   </span>
                 </div>
                 <div className="text-2xl font-bold text-blue-600 mb-2">
-                  $535K Median Sold
+                  {areaMoney(areaMarket["centennial-hills"].median)} Median Sold
                 </div>
                 <p className="text-slate-600 text-sm mb-4">
                   Northwest Las Vegas near Centennial Hills Hospital. Parks,
@@ -539,7 +540,7 @@ export default function FirstTimeBuyersPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Market figures updated October 2026
+          Market figures updated December 2026
         </div>
       </main>
       <Footer />

@@ -3,6 +3,7 @@ import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import { realscoutRange } from "@/lib/realscout-ranges";
 import { Phone } from "lucide-react";
+import { vegasMarket, pctWord } from "@/lib/vegas-market";
 import type { Metadata } from "next";
 import SchemaScript from "@/components/SchemaScript";
 import {
@@ -63,7 +64,7 @@ const faqCategories = [
       },
       {
         q: "How long will it take to sell my home?",
-        a: "In September 2026, 53.4% of Las Vegas homes sold within 30 days (Las Vegas REALTORS). $1M+ homes took a median of 38 days over the past year. Pricing strategy is crucial—overpriced homes can sit for months.",
+        a: `In ${vegasMarket.month}, ${vegasMarket.lvr.soldWithin30} of Las Vegas homes sold within 30 days (Las Vegas REALTORS). $1M+ homes took a median of 38 days over the 12 months to August 2026. Pricing strategy is crucial—overpriced homes can sit for months.`,
       },
       {
         q: "What do I need to do to prepare my home for sale?",
@@ -75,7 +76,7 @@ const faqCategories = [
       },
       {
         q: "Should I wait for prices to go higher?",
-        a: "Prices are flat: the September 2026 single-family median was $470,000, the same as a year earlier (Las Vegas REALTORS). Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan Duffy can provide a personalized market analysis.",
+        a: `The ${vegasMarket.month} single-family median was $${vegasMarket.lvr.sfMedian.toLocaleString()}, ${pctWord(vegasMarket.lvr.sfMedianYoY)} from a year earlier (Las Vegas REALTORS). Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan Duffy can provide a personalized market analysis.`,
       },
     ],
   },
@@ -227,7 +228,7 @@ export default function FAQPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Market figures updated October 2026
+          Market figures updated December 2026
         </div>
       </main>
       <Footer />

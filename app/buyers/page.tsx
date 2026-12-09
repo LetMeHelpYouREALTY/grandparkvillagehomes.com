@@ -467,7 +467,7 @@ export default function BuyersPage() {
                 },
                 {
                   q: "How competitive is the Las Vegas housing market?",
-                  a: "Las Vegas is closer to balanced than it was a year ago: about 5 months of supply in September 2026, up from about 4. Well-priced homes still move—53.4% sold within 30 days—but overpriced ones sit, which gives buyers room to negotiate. A pre-approval still matters on the best homes.",
+                  a: `Las Vegas leans toward buyers: nearly ${vegasMarket.lvr.monthsSupply} months of supply in ${vegasMarket.month}, up from about ${vegasMarket.lvr.monthsSupplyLastYear} a year earlier (Las Vegas REALTORS). Well-priced homes still move—${vegasMarket.lvr.soldWithin30} sold within 30 days—but overpriced ones sit, which gives buyers room to negotiate. A pre-approval still matters on the best homes.`,
                 },
                 {
                   q: "How do I choose the right Las Vegas neighborhood?",
@@ -515,7 +515,7 @@ export default function BuyersPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Market figures updated October 2026
+          Market figures updated December 2026
         </div>
       </main>
       <Footer />

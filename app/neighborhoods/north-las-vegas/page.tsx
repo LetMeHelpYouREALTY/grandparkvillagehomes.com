@@ -4,13 +4,19 @@ import RealScoutListings from "@/components/realscout/RealScoutListings";
 import { realscoutRange } from "@/lib/realscout-ranges";
 import Link from "next/link";
 import { Phone, DollarSign, TrendingUp } from "lucide-react";
+import { areaMarket, areaMoney, areaYoyPhrase, areaFaq, areaSummary } from "@/lib/area-market";
+import { vegasMarket } from "@/lib/vegas-market";
 import type { Metadata } from "next";
 import { AreaStatsBlock } from "@/components/MarketStatsBlock";
-import { areaFaq, areaSummary } from "@/lib/area-market";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
 import AgentPhoto from "@/components/AgentPhoto";
 import PageIllustration from "@/components/PageIllustration";
+
+const nlv = areaMarket["north-las-vegas"];
+const lvCity = vegasMarket.areas.find((a) => a.area === "Las Vegas (city)")!;
+const lvGap = Math.round((lvCity.median - nlv.median) / 1000) * 1000;
+const hendersonGap = Math.round((areaMarket.henderson.median - nlv.median) / 1000) * 1000;
 
 export const metadata: Metadata = {
   title: "North Las Vegas Homes for Sale | Affordable Homes",
@@ -135,9 +141,9 @@ export default function NorthLasVegasPage() {
                 potential.
               </p>
               <p>
-                With an August 2026 median sold price of{" "}
-                <strong>$405,000</strong>—about $35,000 less than the city of
-                Las Vegas and $100,000 less than Henderson—North Las Vegas
+                With its {nlv.period} single-family median sold price of{" "}
+                <strong>{areaMoney(nlv.median)}</strong>—about {areaMoney(lvGap)} less than the city of
+                Las Vegas and {areaMoney(hendersonGap)} less than Henderson (Nevada Real Estate Group)—North Las Vegas
                 offers entry to homeownership that's increasingly difficult to
                 find elsewhere in Southern Nevada. First-time buyers priced out
                 of Summerlin or Henderson find that North Las Vegas delivers
@@ -168,9 +174,8 @@ export default function NorthLasVegasPage() {
                     </h4>
                   </div>
                   <p className="text-slate-600">
-                    North Las Vegas posts one of the lowest median prices in the
-                    valley—$405,000 in August 2026, down 1.9% from a year
-                    earlier—and homes there sold in a median of 23 days. That
+                                        North Las Vegas posts one of the lowest median prices in the valley—{areaMoney(nlv.median)} in {nlv.period},{" "}
+                    {areaYoyPhrase("north-las-vegas")}—and homes there went under contract in a median of {nlv.dom} days. That
                     keeps homeownership in reach for first-time buyers, move-up
                     buyers, and investors.
                   </p>
@@ -187,8 +192,7 @@ export default function NorthLasVegasPage() {
                     new retail centers, improved roads, and major employers
                     moving to the area. The city's population has grown over 30%
                     in the past decade, bringing new amenities, restaurants, and
-                    services. Growth adds amenities, though prices dipped 1.9%
-                    year over year in August 2026.
+                    services. Growth adds amenities, though the single-family median was {areaYoyPhrase("north-las-vegas")}.
                   </p>
                 </div>
               </div>
@@ -505,7 +509,7 @@ export default function NorthLasVegasPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Market figures updated October 2026
+          Market figures updated December 2026
         </div>
       </main>
       <Footer />

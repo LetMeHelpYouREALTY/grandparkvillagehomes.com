@@ -59,7 +59,7 @@ export const neighborhoods = [
     slug: "grand-park",
     description:
       "One of Summerlin's newest villages, in West Summerlin, new construction from the $400,000s to nearly $2 million",
-    medianPrice: "$827K ZIP 89138 median list",
+    medianPrice: "$830K ZIP 89138 median list",
     highlights: [
       "90+ acre park",
       "Glenrock",

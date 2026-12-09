@@ -15,7 +15,7 @@ const MAP_QUERY = encodeURIComponent("Glenrock Grand Park Summerlin, 360 Talon H
 export const metadata: Metadata = {
   title: "Glenrock at Grand Park Village Homes | Toll Brothers Map",
   description:
-    "Glenrock is the Toll Brothers neighborhood in Grand Park, West Summerlin. Sales gallery at 360 Talon Heights St, Las Vegas, NV 89138. Plans from 2,897 to 4,557 square feet, from $1,398,995. Dr. Jan Duffy, (702) 500-1942.",
+    "Glenrock is the Toll Brothers neighborhood in Grand Park, West Summerlin. Sales gallery at 360 Talon Heights St, Las Vegas, NV 89138. Plans from 2,897 to 4,557 square feet, from $1,412,995. Dr. Jan Duffy, (702) 500-1942.",
   keywords: [
     "Glenrock Grand Park",
     "Toll Brothers Glenrock Summerlin",
@@ -33,7 +33,7 @@ const faqs = [
   {
     question: "Who builds Glenrock?",
     answer:
-      "Toll Brothers builds Glenrock. Eight plans run from 2,897 to 4,557 square feet. Toll Brothers listed prices from $1,398,995 as of October 12, 2026; Summerlin puts the top plans near $1.9 million.",
+      "Toll Brothers builds Glenrock. Eight plans run from 2,897 to 4,557 square feet. Toll Brothers listed prices from $1,412,995 as of December 9, 2026; Summerlin puts the top plans near $1.9 million.",
   },
   {
     question: "Is Glenrock the same as Grand Park?",
@@ -68,7 +68,7 @@ export default function GlenrockPage() {
           <header className="mx-auto mb-10 max-w-3xl">
             <h1 className="text-4xl font-bold text-slate-900 md:text-5xl">Glenrock at Grand Park Village Homes</h1>
             <p className="mt-4 text-xl text-slate-600">
-              Glenrock is the Toll Brothers neighborhood in Grand Park, West Summerlin. The sales gallery is at {ADDRESS}. Eight plans run from 2,897 to 4,557 square feet, priced from $1,398,995 as of October 12, 2026. Toll Brothers lists two finished homes, including a Rosendale at 253 Talon Heights St for $1,700,000.
+              Glenrock is the Toll Brothers neighborhood in Grand Park, West Summerlin. The sales gallery is at {ADDRESS}. Eight plans run from 2,897 to 4,557 square feet, priced from $1,412,995 as of December 9, 2026. Toll Brothers lists three quick move-in homes, from a Grey Crest Cottage at 229 Grange Creek Ln for $1,450,000 to a Blackwood Elite at 229 Talon Heights St for $1,875,000.
             </p>
           </header>
           <RealScoutListings compact {...realscoutRange("/neighborhoods/grand-park/glenrock")} />

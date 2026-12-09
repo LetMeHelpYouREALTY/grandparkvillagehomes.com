@@ -17,6 +17,9 @@ import {
   HelpCircle,
 } from "lucide-react";
 import type { Metadata } from "next";
+import { vegasMarket } from "@/lib/vegas-market";
+
+const rateDate = new Date(`${vegasMarket.rate.asOf}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
 import AgentPhoto from "@/components/AgentPhoto";
@@ -71,7 +74,7 @@ const faqSchema = {
       name: "What builder incentives are currently available?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of November 2026, several builders offer below-market rates through their own lenders on select move-in-ready homes, and some also offer closing-cost credits; Freddie Mac's 30-year fixed average was 7.24% on October 29, 2026. Offers change monthly and usually require the builder's lender; ask that lender for the APR and terms. Dr. Jan tracks current offers across builders.",
+        text: `As of December 2026, several builders (including Taylor Morrison and Tri Pointe) offer below-market rates through the builder's lender on select move-in-ready homes, and some offer flex cash or closing credit of up to $50,000 on select homes (Tri Pointe's credit requires its lender and a purchase by Dec. 15); Freddie Mac's 30-year fixed average was ${vegasMarket.rate.thirtyYear.toFixed(2)}% for the week of ${rateDate}. Offers change monthly and the rate programs require the builder's lender; ask that lender for the APR and terms. Dr. Jan tracks current offers across builders.`,
       },
     },
     {
@@ -97,7 +100,7 @@ const builders = [
   {
     name: "SHAWOOD at Arcadia",
     segment: "Luxury boutique",
-    priceRange: "From $1.5M",
+    priceRange: "From $1.44M",
     communities: ["Grand Park village, Summerlin West (Arcadia)"],
     currentIncentives:
       "Contact Dr. Jan Duffy for current SHAWOOD incentives and inventory",
@@ -386,7 +389,7 @@ export default function NewConstructionPage() {
               <div className="flex items-center justify-between flex-wrap gap-4 mb-6">
                 <h2 className="text-2xl font-bold text-slate-900 flex items-center">
                   <Calendar className="h-7 w-7 text-green-600 mr-3" />
-                  November 2026 Builder Incentives
+                  December 2026 Builder Incentives
                 </h2>
                 <span className="bg-green-600 text-white px-4 py-1 rounded-full text-sm font-semibold">
                   Limited Time Offers
@@ -401,42 +404,34 @@ export default function NewConstructionPage() {
                     Builder-Lender Rate Programs
                   </div>
                   <div className="text-slate-500 text-sm mt-1">
-                    Several builders offer below-market rates through the
-                    builder's lender on select move-in-ready homes; ask for APR
-                    and terms.
+                    Taylor Morrison and Tri Pointe advertise below-market rates through the builder's lender on select move-in-ready homes; ask for APR and terms. Tri Pointe's requires a purchase by Dec. 31, 2026.
                   </div>
                 </div>
                 <div className="bg-white rounded-xl p-5 border border-green-100">
                   <div className="text-3xl font-bold text-green-600 mb-1">
-                    Ask
+                    Up to $50K
                   </div>
                   <div className="text-slate-700 font-medium">
-                    Closing Cost Help
+                    Flex Cash &amp; Closing Credit
                   </div>
                   <div className="text-slate-500 text-sm mt-1">
-                    Several builders offer closing-cost credits on move-in-ready
-                    homes. Call for this month's offers.
+                    Taylor Morrison offers flex cash toward options and lot premiums with any lender or cash; Tri Pointe offers closing credit on select move-in-ready homes at Lakeview Ridge (Henderson) when you buy by Dec. 15 and finance with its lender.
                   </div>
                 </div>
                 <div className="bg-white rounded-xl p-5 border border-green-100">
                   <div className="text-3xl font-bold text-green-600 mb-1">
-                    7.24%
+                    {vegasMarket.rate.thirtyYear.toFixed(2)}%
                   </div>
                   <div className="text-slate-700 font-medium">
                     Market 30-Year Average
                   </div>
                   <div className="text-slate-500 text-sm mt-1">
-                    Freddie Mac, Oct. 29, 2026. Compare any builder rate against
-                    the home's price, too
+                    Freddie Mac, week of {rateDate}. Compare any builder rate against the home&apos;s price, too
                   </div>
                 </div>
               </div>
               <p className="text-center text-slate-600 mt-6">
-                Builder offers checked October 31, 2026 (Taylor Morrison's Las
-                Vegas offers page and Nevada Real Estate Group's builder
-                closing-cost guide, updated Oct. 21; market rate from Freddie
-                Mac PMMS, Oct. 29). Incentives change frequently—call Dr. Jan
-                for current offers in your preferred communities.
+                Builder offers checked December 9, 2026 (Taylor Morrison&apos;s Las Vegas offers page, read Dec. 8; Tri Pointe&apos;s Las Vegas promotions page, read Dec. 6; market rate from Freddie Mac PMMS, week of {rateDate}). Incentives change frequently—call Dr. Jan for current offers in your preferred communities.
               </p>
             </div>
           </section>
@@ -688,13 +683,7 @@ export default function NewConstructionPage() {
                   What builder incentives are currently available?
                 </h3>
                 <p className="text-slate-600">
-                  As of November 2026, several builders offer below-market rates
-                  through their own lenders on select move-in-ready homes, and
-                  some also offer closing-cost credits; Freddie Mac's 30-year
-                  fixed average was 7.24% on October 29, 2026. Offers change
-                  monthly and usually require the builder's lender; ask that
-                  lender for the APR and terms. Dr. Jan tracks current offers
-                  across builders.
+                  {`As of December 2026, several builders (including Taylor Morrison and Tri Pointe) offer below-market rates through the builder's lender on select move-in-ready homes, and some offer flex cash or closing credit of up to $50,000 on select homes (Tri Pointe's credit requires its lender and a purchase by Dec. 15); Freddie Mac's 30-year fixed average was ${vegasMarket.rate.thirtyYear.toFixed(2)}% for the week of ${rateDate}. Offers change monthly and the rate programs require the builder's lender; ask that lender for the APR and terms. Dr. Jan tracks current offers across builders.`}
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -789,7 +778,7 @@ export default function NewConstructionPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Incentives checked October 31, 2026 | Subject to change
+          Incentives checked December 9, 2026 | Subject to change
         </div>
       </main>
       <Footer />

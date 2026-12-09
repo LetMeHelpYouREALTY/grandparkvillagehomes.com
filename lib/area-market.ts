@@ -27,151 +27,158 @@ export type AreaMarket = {
   source: { label: string; url: string; checked: string };
 };
 
-const NREG_CHECKED = "2026-10-19";
+const CHECKED = "2026-12-09";
+
+/** NREG market-report pages group each month by MLS sold date, which on their feed is the contract date. */
+const NREG_SCOPE_NOTE = "single-family homes, by month under contract";
 
 export const areaMarket: Record<string, AreaMarket> = {
   summerlin: {
     name: "Summerlin",
-    median: 660000,
-    period: "August 2026",
-    scope: "single-family homes",
-    yoy: "-2.1%",
-    dom: 31,
+    median: 736000,
+    period: "October 2026",
+    scope: `Summerlin ZIP codes, ${NREG_SCOPE_NOTE}`,
+    yoy: "+9.0%",
+    dom: 38,
     context:
-      "Village medians run from about $510,000 in Sun City Summerlin to about $3.46 million in The Ridges (12 months to Aug. 31, 2026).",
+      "Nevada Real Estate Group counted 136 Summerlin single-family sales for that month, 13.4% fewer than a year earlier, and the median home took 38 days to go under contract.",
     source: {
-      label: "Nevada Real Estate Group — Summerlin market report (MLS closed sales)",
+      label: "Nevada Real Estate Group — Summerlin market report (MLS sold data)",
       url: "https://www.nevadarealestategroup.com/market-report/cities/summerlin/",
-      checked: NREG_CHECKED,
+      checked: CHECKED,
     },
   },
   henderson: {
     name: "Henderson",
-    median: 505000,
-    period: "August 2026",
-    scope: "city of Henderson",
-    yoy: "+5.2%",
-    dom: 35,
-    context: "Prices run from condos in the $300,000s to guard-gated estates above $2 million in MacDonald Highlands.",
+    median: 490000,
+    period: "October 2026",
+    scope: `MLS city of Henderson, ${NREG_SCOPE_NOTE}`,
+    yoy: "-6.7%",
+    dom: 40,
+    context:
+      "Nevada Real Estate Group counted 261 Henderson single-family sales for that month, 24.1% fewer than a year earlier, and homes took 6 days longer to go under contract.",
     source: {
-      label: "Nevada Real Estate Group — Las Vegas market by city (MLS closed sales)",
-      url: "https://www.nevadarealestategroup.com/data/las-vegas-market/",
-      checked: NREG_CHECKED,
+      label: "Nevada Real Estate Group — Henderson market report (MLS sold data)",
+      url: "https://www.nevadarealestategroup.com/market-report/cities/henderson/",
+      checked: CHECKED,
     },
   },
   "north-las-vegas": {
     name: "North Las Vegas",
-    median: 405000,
-    period: "August 2026",
-    scope: "city of North Las Vegas",
-    yoy: "-1.9%",
-    dom: 23,
-    context: "It remains one of the lowest-priced cities in the valley, and homes there sell faster than the valley median.",
+    median: 429000,
+    period: "October 2026",
+    scope: `MLS city of North Las Vegas, ${NREG_SCOPE_NOTE}`,
+    yoy: "-1.8%",
+    dom: 27,
+    context:
+      "Nevada Real Estate Group counted 165 North Las Vegas single-family sales for that month, 19.5% fewer than a year earlier, and the median home went under contract in 27 days.",
     source: {
-      label: "Nevada Real Estate Group — Las Vegas market by city (MLS closed sales)",
-      url: "https://www.nevadarealestategroup.com/data/las-vegas-market/",
-      checked: NREG_CHECKED,
+      label: "Nevada Real Estate Group — North Las Vegas market report (MLS sold data)",
+      url: "https://www.nevadarealestategroup.com/market-report/cities/north-las-vegas/",
+      checked: CHECKED,
     },
   },
   "green-valley": {
     name: "Green Valley",
-    median: 596000,
-    period: "July 2026",
-    scope: "Green Valley ZIP codes",
-    yoy: "+1.9%",
-    dom: 34,
-    context: "Homes took about eight days longer to go under contract than a year earlier.",
+    median: 502500,
+    period: "October 2026",
+    scope: `Green Valley ZIP codes, ${NREG_SCOPE_NOTE}`,
+    yoy: "-13.4%",
+    dom: 38,
+    context: "Homes took about 8 days longer to go under contract than a year earlier, and the month's 114 sales were 32.1% fewer.",
     source: {
-      label: "Nevada Real Estate Group — Green Valley market report (MLS closed sales)",
+      label: "Nevada Real Estate Group — Green Valley market report (MLS sold data)",
       url: "https://www.nevadarealestategroup.com/market-report/cities/green-valley/",
-      checked: NREG_CHECKED,
+      checked: CHECKED,
     },
   },
   "mountains-edge": {
     name: "Mountains Edge",
-    median: 472500,
-    period: "August 2026",
-    scope: "Mountains Edge plats",
-    yoy: "-4.5%",
-    extra: { value: "99.2%", label: "Sale-to-list price (12 mo.)" },
+    median: 495000,
+    period: "October 2026",
+    scope: `Mountains Edge ZIP codes, ${NREG_SCOPE_NOTE}`,
+    yoy: "-3.9%",
+    dom: 33,
+    extra: { value: "39", label: "Homes sold (Oct.)" },
     context:
-      "On October 5, 2026, 46% of Mountains Edge listings had cut their asking price at least once.",
+      "Nevada Real Estate Group counted 39 Mountains Edge single-family sales for that month, 17.0% fewer than a year earlier, and homes went under contract 26 days faster.",
     source: {
-      label: "Nevada Real Estate Group — Mountains Edge market report (MLS closed sales)",
+      label: "Nevada Real Estate Group — Mountains Edge market report (MLS sold data)",
       url: "https://www.nevadarealestategroup.com/market-report/cities/mountains-edge/",
-      checked: NREG_CHECKED,
+      checked: CHECKED,
     },
   },
   inspirada: {
     name: "Inspirada",
-    median: 540500,
-    period: "12 months to Aug. 31, 2026",
+    median: 544375,
+    period: "12 months to Sept. 30, 2026",
     scope: "Inspirada and South Edge plats, ZIP 89044",
     dom: 34,
-    extra: { value: "372", label: "Closings (12 mo.)" },
-    context: "Those 372 sales ran from $355,000 to $1,150,000, and townhomes and condos were 30% of them.",
+    extra: { value: "390", label: "Closings (12 mo.)" },
+    context:
+      "Those 390 sales ran from $350,000 to $1,150,000; detached homes had a $609,450 median and townhomes $423,000.",
     source: {
-      label: "Nevada Real Estate Group — Summerlin vs. Inspirada (MLS pull, Oct. 5, 2026)",
-      url: "https://www.nevadarealestategroup.com/blog/summerlin-vs-inspirada-community-comparison",
-      checked: NREG_CHECKED,
+      label: "Nevada Real Estate Group — Inspirada buyer's guide (MLS pull, Nov. 20, 2026)",
+      url: "https://www.nevadarealestategroup.com/blog/inspirada-henderson-buyers-lifestyle-guide-2026",
+      checked: CHECKED,
     },
   },
   "centennial-hills": {
     name: "Centennial Hills",
-    median: 535000,
-    period: "past 100 days, Oct. 2026",
-    scope: "ZIPs 89131, 89149 and 89143",
+    median: 482500,
+    period: "November 2026",
+    scope: "Centennial Hills, houses, condos and townhomes",
+    yoy: "-3.0%",
     dom: 28,
-    extra: { value: "$649,500", label: "Median asking price (Oct.)" },
-    context: "Asking prices run well above what homes actually close at, so offers should start from sold comps.",
+    extra: { value: "$522,500", label: "Houses only (Nov.)" },
+    context:
+      "Over the 12 months to November 2026, 1,705 homes sold at a $485,000 median, so one month's median moves with the mix of homes that closed.",
     source: {
-      label: "Nevada Real Estate Group — Centennial Hills guide (MLS closed sales)",
-      url: "https://www.nevadarealestategroup.com/las-vegas/centennial-hills",
-      checked: NREG_CHECKED,
+      label: "The Rivlin Group — Centennial Hills market report (MLS closed sales)",
+      url: "https://therivlingroup.com/market-report/centennial-hills/",
+      checked: CHECKED,
     },
   },
   "skye-canyon": {
     name: "Skye Canyon",
-    median: 511100,
-    period: "6 months to Oct. 19, 2026",
+    median: 510000,
+    period: "June 5 to Dec. 7, 2026",
     scope: "ZIP 89166",
-    extra: { value: "$441K–$575K", label: "Middle half of sales" },
+    extra: { value: "$435K–$580K", label: "Middle half of sales" },
     context:
-      "That figure covers 375 tracked sales across ZIP 89166, which also includes Trilogy Sunstone and part of Providence, so treat it as a corridor figure.",
+      "That figure covers 365 tracked sales across ZIP 89166, which also includes Trilogy Sunstone and part of Providence, so treat it as a corridor figure.",
     source: {
       label: "Resideline — ZIP 89166 market snapshot (closed sales sample)",
       url: "https://resideline.com/market/89166/",
-      checked: NREG_CHECKED,
+      checked: CHECKED,
     },
   },
   "southern-highlands": {
     name: "Southern Highlands",
-    median: 610000,
-    approx: true,
-    period: "90 days to July 12, 2026",
-    scope: "Southern Highlands closings",
-    dom: 20,
-    extra: { value: "$975,000", label: "Median asking price" },
+    median: 630000,
+    period: "12 months to Sept. 30, 2026",
+    scope: "Southern Highlands closings, all home types, age-restricted homes excluded",
+    extra: { value: "290", label: "Closings (12 mo.)" },
     context:
-      "Asking prices skew higher because the guard-gated Estates make up much of the for-sale inventory.",
+      "Resale houses alone had a $627,500 median, and the median price per square foot across all 290 sales was $261.",
     source: {
-      label: "Nevada Real Estate Group — Las Vegas vs. Southern Highlands (GLVAR data)",
-      url: "https://www.nevadarealestategroup.com/blog/las-vegas-vs-southern-highlands/",
-      checked: NREG_CHECKED,
+      label: "Nevada Real Estate Group — Southern Highlands vs. Summerlin (MLS pull, Nov. 22, 2026)",
+      url: "https://www.nevadarealestategroup.com/blog/southern-highlands-vs-summerlin",
+      checked: CHECKED,
     },
   },
   "the-ridges": {
     name: "The Ridges",
-    median: 3462500,
-    period: "12 months to Aug. 31, 2026",
+    median: 3300000,
+    period: "12 months to Sept. 21, 2026",
     scope: "Summerlin Village 18",
-    extra: { value: "$797", label: "Median price per sq ft" },
+    extra: { value: "$778", label: "Median price per sq ft" },
     dom: undefined,
-    context: "The 36 closings in that window ran from $1,750,000 to $16,000,000.",
+    context: "The 39 closings in that window ran from $927,000 to $16,000,000.",
     source: {
-      label: "Nevada Real Estate Group — Summerlin villages ranked by price (MLS)",
-      url: "https://www.nevadarealestategroup.com/blog/most-expensive-summerlin-villages-ranked-2026",
-      checked: NREG_CHECKED,
+      label: "Nevada Real Estate Group — The Ridges buyer's guide (MLS)",
+      url: "https://www.nevadarealestategroup.com/blog/the-ridges-summerlin-complete-guide-2026",
+      checked: CHECKED,
     },
   },
 };
@@ -209,3 +216,11 @@ export function areaSummary(key: string): string {
 }
 
 export const areaMoney = money;
+
+/** "down 2.2% year over year in October 2026" — for body copy. */
+export function areaYoyPhrase(key: string): string {
+  const a = areaMarket[key];
+  if (!a.yoy) return `as of ${a.period}`;
+  const dir = a.yoy.startsWith("-") ? "down" : "up";
+  return `${dir} ${a.yoy.replace(/^[+-]/, "")} year over year in ${a.period}`;
+}

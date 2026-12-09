@@ -14,6 +14,7 @@ import {
   DollarSign,
   CheckCircle,
 } from "lucide-react";
+import { areaMarket, areaMoney, areaYoyPhrase } from "@/lib/area-market";
 import type { Metadata } from "next";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
@@ -143,8 +144,8 @@ export default function MarketInsightsPage() {
                   <li className="flex items-start">
                     <CheckCircle className="h-5 w-5 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
                     <span className="text-slate-700">
-                      <strong>Henderson appreciation:</strong> Henderson's August 2026 median sold price
-                      was $505,000, up 5.2% from a year earlier—ahead of the flat valley median
+                      <strong>Henderson prices:</strong> Henderson&apos;s {areaMarket.henderson.period} single-family median
+                      was {areaMoney(areaMarket.henderson.median)}, {areaYoyPhrase("henderson")} (Nevada Real Estate Group)
                     </span>
                   </li>
                   <li className="flex items-start">
@@ -289,7 +290,7 @@ export default function MarketInsightsPage() {
                 </div>
                 <p className="text-slate-600 text-sm mb-3">
                   Tech corridor growth, 60+ city parks, and master-planned amenities driving consistent demand.
-                  Henderson's median sold price rose 5.2% year over year in August 2026.
+                  Henderson&apos;s single-family median was {areaYoyPhrase("henderson")}.
                 </p>
                 <div className="text-sm text-slate-500">
                   Hot areas: Inspirada, MacDonald Highlands, Green Valley Ranch
@@ -304,7 +305,7 @@ export default function MarketInsightsPage() {
                 </div>
                 <p className="text-slate-600 text-sm mb-3">
                   Red Rock views, Downtown Summerlin, and 150+ parks maintain premium positioning.
-                  Single-family prices dipped 2.1% year over year in August 2026.
+                  The single-family median was {areaYoyPhrase("summerlin")}.
                 </p>
                 <div className="text-sm text-slate-500">
                   Hot areas: The Ridges, Regency at Summerlin, Paseos
@@ -334,7 +335,7 @@ export default function MarketInsightsPage() {
                 </div>
                 <p className="text-slate-600 text-sm mb-3">
                   Master-planned area with the valley's largest park. New construction
-                  competing with resales. Prices dipped 4.5% year over year in August 2026.
+                  competing with resales. The single-family median was {areaYoyPhrase("mountains-edge")}.
                 </p>
                 <div className="text-sm text-slate-500">
                   Hot areas: Exploration Peak, Southern Highlands adjacent
@@ -455,7 +456,7 @@ export default function MarketInsightsPage() {
             </div>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated October 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
       </main>
       <Footer />
     </>

@@ -4,9 +4,9 @@ import RealScoutListings from "@/components/realscout/RealScoutListings";
 import { realscoutRange } from "@/lib/realscout-ranges";
 import Link from "next/link";
 import { Phone, TreePine, Mountain, GraduationCap, ShoppingBag } from "lucide-react";
+import { areaMarket, areaFaq, areaSummary } from "@/lib/area-market";
 import type { Metadata } from "next";
 import { AreaStatsBlock } from "@/components/MarketStatsBlock";
-import { areaFaq, areaSummary } from "@/lib/area-market";
 import SchemaScript from "@/components/SchemaScript";
 import {
   generateFAQSchema,
@@ -42,7 +42,7 @@ const summerlinFaqs = [
   {
     question: "How long do homes stay on the market in Summerlin?",
     answer:
-      "Summerlin single-family homes sold in a median of 31 days in August 2026 (MLS closed sales). Well-priced homes in popular villages still move faster; overpriced ones sit.",
+      `Summerlin single-family homes went under contract in a median of ${areaMarket.summerlin.dom} days in ${areaMarket.summerlin.period} (MLS sold data, Nevada Real Estate Group). Well-priced homes in popular villages still move faster; overpriced ones sit.`,
   },
   {
     question: "What makes Summerlin different from other Las Vegas communities?",
@@ -303,7 +303,8 @@ export default function SummerlinPage() {
                   How long do homes stay on the market in Summerlin?
                 </h3>
                 <p className="text-slate-600">
-                  Summerlin single-family homes sold in a median of 31 days in August 2026 (MLS closed sales).
+                  Summerlin single-family homes went under contract in a median of {areaMarket.summerlin.dom} days in{" "}
+                  {areaMarket.summerlin.period} (MLS sold data, Nevada Real Estate Group).
                   Well-priced homes in popular villages still move faster; overpriced ones sit.
                 </p>
               </div>
@@ -351,7 +352,7 @@ export default function SummerlinPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated October 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
       </main>
       <Footer />
     </>

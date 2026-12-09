@@ -1,5 +1,5 @@
 import { areaMarket, areaStats } from "@/lib/area-market";
-import { vegasMarket as v } from "@/lib/vegas-market";
+import { vegasMarket as v, longDate } from "@/lib/vegas-market";
 
 export type Stat = { value: string; label: string };
 
@@ -21,13 +21,13 @@ function usd(n: number) {
 export function valleyStats(): Stat[] {
   return [
     { value: usd(v.lvr.sfMedian), label: `Single-family median (${v.lvr.sfMedianYoY === "0.0%" ? "flat" : v.lvr.sfMedianYoY} YoY)` },
-    { value: `${v.lvr.monthsSupply} months`, label: "Housing supply" },
+    { value: `Nearly ${v.lvr.monthsSupply} months`, label: "Housing supply" },
     { value: v.lvr.soldWithin30, label: "Sold within 30 days" },
     { value: `${v.rate.thirtyYear.toFixed(2)}%`, label: "30-year fixed rate" },
   ];
 }
 
-export const valleySource = `Las Vegas REALTORS, ${v.month} (existing homes); Freddie Mac, week of ${v.rate.asOf}.`;
+export const valleySource = `Las Vegas REALTORS, ${v.month} (existing homes); Freddie Mac, week of ${longDate(v.rate.asOf)}.`;
 
 type Props = {
   title: string;

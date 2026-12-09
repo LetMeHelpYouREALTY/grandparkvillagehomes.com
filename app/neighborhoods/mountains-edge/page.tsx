@@ -4,13 +4,17 @@ import RealScoutListings from "@/components/realscout/RealScoutListings";
 import { realscoutRange } from "@/lib/realscout-ranges";
 import Link from "next/link";
 import { Phone, Mountain, DollarSign } from "lucide-react";
+import { areaMarket, areaMoney, areaFaq, areaSummary } from "@/lib/area-market";
 import type { Metadata } from "next";
 import { AreaStatsBlock } from "@/components/MarketStatsBlock";
-import { areaFaq, areaSummary } from "@/lib/area-market";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
 import AgentPhoto from "@/components/AgentPhoto";
 import PageIllustration from "@/components/PageIllustration";
+
+const me = areaMarket["mountains-edge"];
+const summ = areaMarket.summerlin;
+const hend = areaMarket.henderson;
 
 export const metadata: Metadata = {
   title: "Mountains Edge Homes for Sale | Southwest Las Vegas",
@@ -154,7 +158,7 @@ export default function MountainsEdgePage() {
                     <h4 className="font-bold text-slate-900 text-lg">Exceptional Value</h4>
                   </div>
                   <p className="text-slate-600">
-                    Mountains Edge's August 2026 median sold price of $472,500 sat about $188,000 below Summerlin's single-family median and about $33,000 below Henderson's. Buyers get newer construction, master-planned parks, and mountain views at a lower entry price.
+                    Mountains Edge's {me.period} single-family median sold price of {areaMoney(me.median)} compares with {areaMoney(summ.median)} in Summerlin and {areaMoney(hend.median)} in Henderson ({summ.period}, Nevada Real Estate Group). Buyers get newer construction, master-planned parks, and mountain views well below Summerlin prices.
                   </p>
                 </div>
               </div>
@@ -363,7 +367,7 @@ export default function MountainsEdgePage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated October 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
       </main>
       <Footer />
     </>
