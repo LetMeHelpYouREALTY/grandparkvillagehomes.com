@@ -5,6 +5,7 @@ import { headers } from "next/headers";
 import { getDomainConfig } from "@/lib/domain-config";
 import { getCanonicalUrl, getPreferredOrigin } from "@/lib/canonical";
 import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import Script from "next/script";
 import GlobalHeroBanner from "@/components/layout/GlobalHeroBanner";
 import AutoBreadcrumbSchema from "@/components/AutoBreadcrumbSchema";
@@ -80,6 +81,7 @@ export default function RootLayout({
         <GlobalHeroBanner />
         {children}
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
