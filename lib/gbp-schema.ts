@@ -2,7 +2,6 @@
 // Supports GBP ranking factors: Relevance, Distance, Prominence
 
 import { generateRealEstateAgentSchema } from "@/lib/schema";
-import { officeInfo } from "@/lib/site-config";
 import { vegasMarket, pctWord } from "@/lib/vegas-market";
 import { areaMarket, areaMoney } from "@/lib/area-market";
 
@@ -10,10 +9,8 @@ export const businessInfo = {
   // NAP - Must match GBP exactly
   name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
   address: {
-    streetAddress: "9406 W Lake Mead Blvd, Suite 100",
     addressLocality: "Las Vegas",
     addressRegion: "NV",
-    postalCode: "89134",
     addressCountry: "US",
   },
   phone: {
@@ -36,12 +33,6 @@ export const businessInfo = {
     friday: "09:00-18:00",
     saturday: "10:00-16:00",
     sunday: "By Appointment",
-  },
-
-  // Geo coordinates for distance ranking
-  geo: {
-    latitude: officeInfo.coordinates.lat,
-    longitude: officeInfo.coordinates.lng,
   },
 
   // Service areas - Start focused, expand with prominence
@@ -185,7 +176,7 @@ Dr. Jan's approach is simple: treat every client like family, know the market in
 
 55+ active adult community specialization covers Sun City Summerlin (Nevada's largest 55+ community), Sun City Anthem in Henderson, Del Webb Lake Las Vegas, and Solera at Anthem. Investment property expertise spans single-family rentals, multi-family opportunities, and short-term rental analysis across the Las Vegas metro area.
 
-Office located at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Available Monday through Friday 9am-6pm, Saturday 10am-4pm, and Sunday by appointment. Call (702) 500-1942 for a free consultation or visit grandparkvillagehomes.com to start your Las Vegas real estate journey today.`,
+Available Monday through Friday 9am-6pm, Saturday 10am-4pm, and Sunday by appointment. Call (702) 500-1942 for a free consultation or visit grandparkvillagehomes.com to start your Las Vegas real estate journey today.`,
 };
 
 // FAQ Schema for GBP Q&A section
@@ -234,7 +225,7 @@ export const gbpFAQs = [
   {
     question: "How do I schedule a consultation with Dr. Jan Duffy?",
     answer:
-      "Call or text (702) 500-1942 for immediate assistance, or email homes@heyberkshire.com. Office visits available at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Monday-Friday 9am-6pm, Saturday 10am-4pm, Sunday by appointment.",
+      "Call or text (702) 500-1942 for immediate assistance, or email homes@heyberkshire.com. Monday-Friday 9am-6pm, Saturday 10am-4pm, Sunday by appointment.",
   },
   {
     question: "Does Dr. Jan help with investment properties in Las Vegas?",

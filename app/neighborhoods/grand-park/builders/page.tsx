@@ -91,7 +91,7 @@ export default function GrandParkBuildersPage() {
               <Link href="/new-construction" className="font-medium text-blue-700 hover:underline">All new construction</Link>
             </p>
             <p>
-              Call or text Dr. Jan Duffy at <a href="tel:+17025001942" className="font-medium text-blue-700">(702) 500-1942</a> before you walk into a model. Office: 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. <Link href="/neighborhoods/grand-park/market-report" className="font-medium text-blue-700 hover:underline">See every collection's price</Link>.
+              Call or text Dr. Jan Duffy at <a href="tel:+17025001942" className="font-medium text-blue-700">(702) 500-1942</a> before you walk into a model. <Link href="/neighborhoods/grand-park/market-report" className="font-medium text-blue-700 hover:underline">See every collection's price</Link>.
             </p>
             <p>
               Comparing builders?{" "}

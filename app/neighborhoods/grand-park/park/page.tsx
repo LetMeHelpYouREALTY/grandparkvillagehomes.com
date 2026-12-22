@@ -99,7 +99,7 @@ export default function GrandParkParkPage() {
               <Link href="/neighborhoods/grand-park/glenrock" className="font-medium text-blue-700 hover:underline">Glenrock at 360 Talon Heights St</Link>.
             </p>
             <p className="mt-4 text-lg text-slate-700">
-              Call or text Dr. Jan Duffy at <a href="tel:+17025001942" className="font-medium text-blue-700">(702) 500-1942</a>. Office: 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.
+              Call or text Dr. Jan Duffy at <a href="tel:+17025001942" className="font-medium text-blue-700">(702) 500-1942</a>.
             </p>
           </section>
           <section className="mx-auto mt-12 max-w-3xl">

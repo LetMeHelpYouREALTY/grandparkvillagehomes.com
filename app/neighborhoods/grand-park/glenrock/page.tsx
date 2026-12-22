@@ -105,7 +105,7 @@ export default function GlenrockPage() {
               Grand Park sits west of the 215 Beltway north of Far Hills Avenue, next to the Redpoint and Kestrel districts. Glenrock is the gated Toll Brothers collection inside that village.
             </p>
             <p>
-              Call Dr. Jan Duffy before your first visit to the sales gallery. Builders usually require your agent to be registered at that first visit. Her office is at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.
+              Call Dr. Jan Duffy before your first visit to the sales gallery. Builders usually require your agent to be registered at that first visit.
             </p>
             <p>
               <Link href="/neighborhoods/grand-park/builders" className="font-medium text-blue-700 hover:underline">See the other Grand Park builders</Link>

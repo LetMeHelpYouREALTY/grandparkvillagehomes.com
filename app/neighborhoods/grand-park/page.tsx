@@ -23,7 +23,7 @@ const GLENROCK_ADDRESS = "360 Talon Heights St, Las Vegas, NV 89138";
 const GLENROCK_MAP_QUERY = encodeURIComponent(
   "Glenrock Grand Park Summerlin, 360 Talon Heights St, Las Vegas, NV 89138"
 );
-const OFFICE_ADDRESS = "9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134";
+const OFFICE_ADDRESS = "Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC";
 
 export const metadata: Metadata = {
   title: "Grand Park Village Homes in West Summerlin | Glenrock Map",

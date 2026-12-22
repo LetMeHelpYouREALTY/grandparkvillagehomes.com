@@ -38,7 +38,7 @@ const PAGES: Record<string, PageFacts> = {
   "/contact": {
     topic: "a Las Vegas home search",
     place: "Las Vegas, Nevada",
-    detail: "scheduling a call or a visit at 9406 W Lake Mead Blvd, Suite 100",
+    detail: "scheduling a call with Berkshire Hathaway HomeServices Nevada Properties",
   },
   "/neighborhoods": {
     topic: "Las Vegas Valley neighborhoods",
@@ -243,7 +243,7 @@ const PAGES: Record<string, PageFacts> = {
   "/google-business": {
     topic: "her Las Vegas real estate office",
     place: "Las Vegas, Nevada",
-    detail: "her office at 9406 W Lake Mead Blvd",
+    detail: "Berkshire Hathaway HomeServices Nevada Properties",
   },
   "/security-policy": {
     topic: "this website's security policy",
