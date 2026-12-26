@@ -64,7 +64,7 @@ const faqCategories = [
       },
       {
         q: "How long will it take to sell my home?",
-        a: `In ${vegasMarket.month}, ${vegasMarket.lvr.soldWithin30} of Las Vegas homes sold within 30 days (Las Vegas REALTORS). $1M+ homes took a median of 38 days over the 12 months to August 2026. Pricing strategy is crucial—overpriced homes can sit for months.`,
+        a: `In ${vegasMarket.month}, ${vegasMarket.lvr.soldWithin30} of Las Vegas homes sold within 30 days (Las Vegas REALTORS). In The Ridges, homes took an average of 49 days to sell over the 12 months to November 2026 (Rechat). Pricing strategy is crucial—overpriced homes can sit for months.`,
       },
       {
         q: "What do I need to do to prepare my home for sale?",
@@ -89,7 +89,7 @@ const faqCategories = [
       },
       {
         q: "What kind of returns can I expect?",
-        a: "Returns vary by property type and location. Typical Las Vegas rental properties generate 5-8% cash-on-cash returns. Dr. Jan Duffy can analyze specific opportunities and provide realistic projections.",
+        a: "Returns vary by property type and location. Dr. Jan Duffy can analyze specific opportunities and provide realistic projections.",
       },
       {
         q: "Does Dr. Jan help with rental properties?",
@@ -228,7 +228,7 @@ export default function FAQPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Market figures updated December 2026
+          Last updated December 26, 2026
         </div>
       </main>
       <Footer />

@@ -32,7 +32,7 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "What is the current median home price in Skye Canyon?",
+      name: "What do homes sell for in Skye Canyon?",
       acceptedAnswer: {
         "@type": "Answer",
         text: areaFaq("skye-canyon"),
@@ -300,16 +300,13 @@ export default function SkyeCanyonPage() {
                   </h5>
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>
-                      <strong>Toll Brothers:</strong> Luxury homes from
-                      $600K-$800K. Known for quality and customization.
+                      <strong>Toll Brothers:</strong> Larger homes with customization options.
                     </li>
                     <li>
-                      <strong>Woodside Homes:</strong> Mid-range to premium,
-                      $500K-$700K. Strong value.
+                      <strong>Woodside Homes:</strong> Mid-range to larger homes.
                     </li>
                     <li>
-                      <strong>Shea Homes:</strong> Energy-efficient designs,
-                      $550K-$750K.
+                      <strong>Shea Homes:</strong> Energy-efficient designs.
                     </li>
                   </ul>
                 </div>
@@ -319,16 +316,14 @@ export default function SkyeCanyonPage() {
                   </h5>
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>
-                      <strong>Lennar:</strong> Entry to mid-range, $450K-$600K.
+                      <strong>Lennar:</strong> Entry to mid-range.
                       "Everything's Included" packages.
                     </li>
                     <li>
-                      <strong>KB Home:</strong> Energy Star certified,
-                      $420K-$550K. Customization options.
+                      <strong>KB Home:</strong> Energy Star certified, with customization options.
                     </li>
                     <li>
-                      <strong>Century Communities:</strong> Affordable entry
-                      points, $400K-$520K.
+                      <strong>Century Communities:</strong> Lower entry prices.
                     </li>
                   </ul>
                 </div>
@@ -358,7 +353,7 @@ export default function SkyeCanyonPage() {
                   </h5>
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>• Floyd Lamb Park (680 acres adjacent)</li>
-                    <li>• 10+ miles of community trails</li>
+                    <li>• Community trails</li>
                     <li>• Multiple neighborhood parks</li>
                     <li>• Dog parks throughout community</li>
                     <li>• Mountain biking access</li>
@@ -368,6 +363,7 @@ export default function SkyeCanyonPage() {
               </div>
 
               <p className="mt-8">{areaSummary("skye-canyon")}</p>
+              <p className="mt-2 text-sm text-slate-500">Last updated December 26, 2026</p>
               <p>
                 Choosing <strong>Dr. Jan Duffy</strong> for your Skye Canyon
                 purchase means working with someone who knows which builders
@@ -408,7 +404,7 @@ export default function SkyeCanyonPage() {
             <div className="space-y-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What is the current median home price in Skye Canyon?
+                  What do homes sell for in Skye Canyon?
                 </h3>
                 <p className="text-slate-600">{areaFaq("skye-canyon")}</p>
               </div>
@@ -470,7 +466,7 @@ export default function SkyeCanyonPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Market figures updated December 2026
+          Last updated December 26, 2026
         </div>
       </main>
       <Footer />

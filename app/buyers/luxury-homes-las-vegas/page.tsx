@@ -13,6 +13,7 @@ import {
   DollarSign,
 } from "lucide-react";
 import type { Metadata } from "next";
+import { areaMarket, areaMoney, areaPriceTag } from "@/lib/area-market";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
 import AgentPhoto from "@/components/AgentPhoto";
@@ -21,7 +22,7 @@ import PageIllustration from "@/components/PageIllustration";
 export const metadata: Metadata = {
   title: "Luxury Homes Las Vegas",
   description:
-    "Las Vegas luxury real estate from $1.2M to $10M+. Guard-gated estates, Strip penthouses, and custom homes. Dr. Jan Duffy provides discrete, expert representation. Call (702) 500-1942.",
+    "Las Vegas luxury real estate: guard-gated estates, Strip penthouses, and custom homes. Dr. Jan Duffy provides discrete, expert representation. Call (702) 500-1942.",
   keywords: [
     "luxury homes Las Vegas",
     "The Ridges Las Vegas",
@@ -56,7 +57,7 @@ export default function LuxuryHomesPage() {
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-slate-900 text-white px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Star className="h-4 w-4 mr-2" />
-              $1.2M - $10M+
+              Luxury Homes
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Las Vegas Luxury Real Estate
@@ -81,29 +82,29 @@ export default function LuxuryHomesPage() {
             </h2>
             <div className="grid md:grid-cols-4 gap-6 mb-8">
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">$1.4M</div>
-                <div className="text-slate-300 text-sm">$1M+ median sale</div>
+                <div className="text-4xl font-bold text-amber-400 mb-2">{areaMoney(areaMarket["the-ridges"].price)}</div>
+                <div className="text-slate-300 text-sm">The Ridges average sale ({areaMarket["the-ridges"].sold} sales)</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">1,928</div>
-                <div className="text-slate-300 text-sm">$1M+ sales, +13.9%</div>
+                <div className="text-4xl font-bold text-amber-400 mb-2">{areaMarket["the-ridges"].dom} days</div>
+                <div className="text-slate-300 text-sm">The Ridges average days on market</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">8.7 mo</div>
-                <div className="text-slate-300 text-sm">$1M+ supply (Oct. 16)</div>
+                <div className="text-4xl font-bold text-amber-400 mb-2">{areaMoney(areaMarket["southern-highlands"].price)}</div>
+                <div className="text-slate-300 text-sm">Southern Highlands average sale</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">81%</div>
-                <div className="text-slate-300 text-sm">Closed below list price</div>
+                <div className="text-4xl font-bold text-amber-400 mb-2">{areaMoney(areaMarket.summerlin.price)}</div>
+                <div className="text-slate-300 text-sm">Summerlin West average sale</div>
               </div>
             </div>
             <p className="text-center text-slate-300">
-              Luxury closings rose while the overall market slipped, but buyers set the terms: more supply,
-              longer market times, and most sales below list.
+              Averages in small, high-priced areas swing with one or two big sales, so Dr. Jan pulls the individual
+              sales behind them before you set a price or make an offer.
             </p>
             <p className="mt-4 text-center text-xs text-slate-400">
-              Source: Nevada Real Estate Group analysis of MLS closings, Sept. 2025–Aug. 2026, Las Vegas, Henderson,
-              North Las Vegas and Boulder City. Checked 2026-10-19.
+              Source: Rechat market data, December 2025 to November 2026, all home types; areas named as Rechat names
+              them. Read December 26, 2026.
             </p>
           </section>
 
@@ -121,7 +122,7 @@ export default function LuxuryHomesPage() {
                 </div>
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-4">
-                    <span className="text-2xl font-bold text-slate-900">$1.5M - $10M+</span>
+                    <span className="text-2xl font-bold text-slate-900">{areaPriceTag("the-ridges")}</span>
                     <span className="bg-amber-100 text-amber-700 px-3 py-1 rounded-full text-xs font-semibold">
                       Guard-Gated
                     </span>
@@ -164,7 +165,7 @@ export default function LuxuryHomesPage() {
                 </div>
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-4">
-                    <span className="text-2xl font-bold text-slate-900">$2M - $15M+</span>
+                    <span className="text-2xl font-bold text-slate-900">Ask for recent sales</span>
                     <span className="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-xs font-semibold">
                       Strip Views
                     </span>
@@ -208,7 +209,7 @@ export default function LuxuryHomesPage() {
                 </div>
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-4">
-                    <span className="text-2xl font-bold text-slate-900">$1M - $15M+</span>
+                    <span className="text-2xl font-bold text-slate-900">Ask for recent sales</span>
                     <span className="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-xs font-semibold">
                       Full Service
                     </span>
@@ -252,7 +253,7 @@ export default function LuxuryHomesPage() {
                 </div>
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-4">
-                    <span className="text-2xl font-bold text-slate-900">$750K - $3M+</span>
+                    <span className="text-2xl font-bold text-slate-900">{areaPriceTag("southern-highlands")}</span>
                     <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold">
                       Golf Community
                     </span>
@@ -385,7 +386,7 @@ export default function LuxuryHomesPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated October 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

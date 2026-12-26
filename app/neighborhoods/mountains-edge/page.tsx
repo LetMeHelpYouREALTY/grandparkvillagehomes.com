@@ -4,7 +4,7 @@ import RealScoutListings from "@/components/realscout/RealScoutListings";
 import { realscoutRange } from "@/lib/realscout-ranges";
 import Link from "next/link";
 import { Phone, Mountain, DollarSign } from "lucide-react";
-import { areaMarket, areaMoney, areaFaq, areaSummary } from "@/lib/area-market";
+import { areaMarket, areaFaq, areaSummary, areaMoney } from "@/lib/area-market";
 import type { Metadata } from "next";
 import { AreaStatsBlock } from "@/components/MarketStatsBlock";
 
@@ -36,7 +36,7 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "What is the current median home price in Mountains Edge?",
+      name: "What do homes sell for in Mountains Edge?",
       acceptedAnswer: {
         "@type": "Answer",
         text: areaFaq("mountains-edge"),
@@ -158,7 +158,7 @@ export default function MountainsEdgePage() {
                     <h4 className="font-bold text-slate-900 text-lg">Exceptional Value</h4>
                   </div>
                   <p className="text-slate-600">
-                    Mountains Edge's {me.period} single-family median sold price of {areaMoney(me.median)} compares with {areaMoney(summ.median)} in Summerlin and {areaMoney(hend.median)} in Henderson ({summ.period}, Nevada Real Estate Group). Buyers get newer construction, master-planned parks, and mountain views well below Summerlin prices.
+                    Over the 12 months to November 2026, homes in Rechat&apos;s Mountain&apos;s Edge area sold at an average of {areaMoney(me.price)}, compared with {areaMoney(summ.price)} in Summerlin West over the same months and a {areaMoney(hend.price)} November median in Henderson (Rechat market data, all home types). Buyers get newer construction, master-planned parks, and mountain views well below Summerlin West prices.
                   </p>
                 </div>
               </div>
@@ -272,6 +272,7 @@ export default function MountainsEdgePage() {
               </div>
 
               <p className="mt-8">{areaSummary("mountains-edge")}</p>
+              <p className="mt-2 text-sm text-slate-500">Last updated December 26, 2026</p>
               <p>
                 Working with <strong>Dr. Jan Duffy</strong> in Mountains Edge means
                 getting honest guidance about where the community offers the best value. She
@@ -308,7 +309,7 @@ export default function MountainsEdgePage() {
             <div className="space-y-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What is the current median home price in Mountains Edge?
+                  What do homes sell for in Mountains Edge?
                 </h3>
                 <p className="text-slate-600">{areaFaq("mountains-edge")}</p>
               </div>
@@ -367,7 +368,7 @@ export default function MountainsEdgePage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

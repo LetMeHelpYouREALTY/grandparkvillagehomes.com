@@ -9,7 +9,7 @@ export const vegasMarket = {
   monthShort: "November",
   /** Same month a year earlier, for YoY labels. */
   yearAgoMonth: "November 2025",
-  updated: "2026-12-09",
+  updated: "2026-12-26",
   nextUpdate: "January 2027 (December figures)",
 
   /** Las Vegas REALTORS, November 2026, released 2026-12-08. Existing homes, Southern Nevada MLS. */
@@ -37,20 +37,20 @@ export const vegasMarket = {
     distressedShare: "1.3%",
   },
 
-  /** Freddie Mac PMMS, week of 2026-12-03. */
-  rate: { thirtyYear: 7.21, yearAgo: 6.19, asOf: "2026-12-03" },
+  /** Freddie Mac PMMS, week of 2026-12-24. */
+  rate: { thirtyYear: 7.21, weekBefore: 7.15, yearAgo: 6.18, asOf: "2026-12-24" },
 
   /**
-   * Nevada Real Estate Group market-report pages, single-family homes, October 2026 (latest settled month).
-   * NREG groups these months by MLS sold date, which on its feed is the contract date.
+   * Rechat market data, November 2026, all home types. Areas named as Rechat names them.
+   * Summerlin West is a 12-month average (small area); the others are November medians.
    */
   areas: [
-    { area: "Las Vegas (city)", median: 470000, yoy: "-2.5%", dom: 29 },
-    { area: "Henderson", median: 490000, yoy: "-6.7%", dom: 40 },
-    { area: "North Las Vegas", median: 429000, yoy: "-1.8%", dom: 27 },
-    { area: "Summerlin (single-family)", median: 736000, yoy: "+9.0%", dom: 38 },
+    { area: "Las Vegas", key: "las-vegas" },
+    { area: "Henderson", key: "henderson" },
+    { area: "North Las Vegas", key: "north-las-vegas" },
+    { area: "Summerlin West", key: "summerlin" },
   ],
-  areasMonth: "October 2026",
+  areasMonth: "November 2026",
 
   sources: [
     {
@@ -59,34 +59,19 @@ export const vegasMarket = {
       checked: "2026-12-09",
     },
     {
+      label: "Rechat market data, November 2026 (area figures)",
+      url: "",
+      checked: "2026-12-26",
+    },
+    {
       label: "Nevada Business Magazine — LVR November 2026 release",
       url: "https://nevadabusiness.com/2026/12/lvr-report-shows-housing-market-cooling-off-heading-into-holidays/",
       checked: "2026-12-09",
     },
     {
-      label: "Freddie Mac — Primary Mortgage Market Survey",
+      label: "Freddie Mac — Primary Mortgage Market Survey (week of Dec. 24, 2026)",
       url: "https://www.freddiemac.com/pmms",
-      checked: "2026-12-09",
-    },
-    {
-      label: "Nevada Real Estate Group — Las Vegas market report (October 2026)",
-      url: "https://www.nevadarealestategroup.com/market-report/cities/las-vegas/",
-      checked: "2026-12-09",
-    },
-    {
-      label: "Nevada Real Estate Group — Henderson market report (October 2026)",
-      url: "https://www.nevadarealestategroup.com/market-report/cities/henderson/",
-      checked: "2026-12-09",
-    },
-    {
-      label: "Nevada Real Estate Group — North Las Vegas market report (October 2026)",
-      url: "https://www.nevadarealestategroup.com/market-report/cities/north-las-vegas/",
-      checked: "2026-12-09",
-    },
-    {
-      label: "Nevada Real Estate Group — Summerlin market report (October 2026)",
-      url: "https://www.nevadarealestategroup.com/market-report/cities/summerlin/",
-      checked: "2026-12-09",
+      checked: "2026-12-26",
     },
   ],
 };

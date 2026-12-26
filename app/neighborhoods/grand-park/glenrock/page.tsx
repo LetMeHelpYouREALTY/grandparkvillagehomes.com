@@ -33,7 +33,7 @@ const faqs = [
   {
     question: "Who builds Glenrock?",
     answer:
-      "Toll Brothers builds Glenrock. Eight plans run from 2,897 to 4,557 square feet. Toll Brothers listed prices from $1,412,995 as of December 9, 2026; Summerlin puts the top plans near $1.9 million.",
+      "Toll Brothers builds Glenrock. Eight plans run from 2,897 to 4,557 square feet. Toll Brothers lists base prices from $1,412,995 for the Blackwood plan to $1,889,995 for the Westcliff plan (tollbrothers.com, read December 26, 2026).",
   },
   {
     question: "Is Glenrock the same as Grand Park?",
@@ -68,7 +68,7 @@ export default function GlenrockPage() {
           <header className="mx-auto mb-10 max-w-3xl">
             <h1 className="text-4xl font-bold text-slate-900 md:text-5xl">Glenrock at Grand Park Village Homes</h1>
             <p className="mt-4 text-xl text-slate-600">
-              Glenrock is the Toll Brothers neighborhood in Grand Park, West Summerlin. The sales gallery is at {ADDRESS}. Eight plans run from 2,897 to 4,557 square feet, priced from $1,412,995 as of December 9, 2026. Toll Brothers lists three quick move-in homes, from a Grey Crest Cottage at 229 Grange Creek Ln for $1,450,000 to a Blackwood Elite at 229 Talon Heights St for $1,875,000.
+              Glenrock is the Toll Brothers neighborhood in Grand Park, West Summerlin. The sales gallery is at {ADDRESS}. Eight plans run from 2,897 to 4,557 square feet, with base prices from $1,412,995 to $1,889,995 (tollbrothers.com, read December 26, 2026). Toll Brothers also lists four quick move-in homes; ask for the current addresses and prices, which change often. Last updated December 26, 2026.
             </p>
           </header>
           <RealScoutListings compact {...realscoutRange("/neighborhoods/grand-park/glenrock")} />

@@ -13,8 +13,10 @@ import {
   CheckCircle,
   TrendingUp,
 } from "lucide-react";
-import { areaMarket, areaMoney } from "@/lib/area-market";
+import { areaPriceTag } from "@/lib/area-market";
 import type { Metadata } from "next";
+import { vegasMarket } from "@/lib/vegas-market";
+import { usd } from "@/lib/format";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
 import AgentPhoto from "@/components/AgentPhoto";
@@ -23,7 +25,7 @@ import PageIllustration from "@/components/PageIllustration";
 export const metadata: Metadata = {
   title: "Relocating from California to Las Vegas",
   description:
-    "Moving from California to Las Vegas? Zero state income tax, 40-60% lower home prices, same sunshine. Dr. Jan Duffy helps CA relocators find their perfect Las Vegas home. Call (702) 500-1942.",
+    "Moving from California to Las Vegas? No state income tax, a $476,000 valley single-family median (Nov. 2026), and new homes in Grand Park. Dr. Jan Duffy helps CA relocators find their perfect Las Vegas home. Call (702) 500-1942.",
   keywords: [
     "California to Las Vegas relocation",
     "moving from California to Nevada",
@@ -48,7 +50,7 @@ const realEstateAgentSchema = {
     addressRegion: "NV",
   },
   areaServed: ["Las Vegas", "Henderson", "Summerlin", "North Las Vegas"],
-  priceRange: "$350,000 - $10,000,000+",
+  priceRange: "$400,000+",
 };
 
 export default function CaliforniaRelocatorPage() {
@@ -77,14 +79,14 @@ export default function CaliforniaRelocatorPage() {
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-amber-100 text-amber-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Sun className="h-4 w-4 mr-2" />
-              37% of Las Vegas Buyers Are From California
+              Moving from California
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Relocating from California?<br />
               <span className="text-blue-600">Welcome Home to Las Vegas</span>
             </h1>
             <p className="text-xl md:text-2xl text-slate-600 mb-8">
-              Zero state income tax. 40-60% lower home prices. Same sunshine.
+              No state income tax. A {usd(vegasMarket.lvr.sfMedian)} valley single-family median. Same sunshine.
             </p>
             <a
               href="tel:+17025001942"
@@ -106,73 +108,53 @@ export default function CaliforniaRelocatorPage() {
               <div className="text-center bg-white/10 rounded-xl p-6">
                 <div className="text-4xl font-bold mb-2">0%</div>
                 <div className="text-green-100">Nevada State Income Tax</div>
-                <div className="text-sm text-green-200 mt-2">vs. CA 9.3%-13.3%</div>
+                <div className="text-sm text-green-200 mt-2">Nevada has no personal income tax</div>
               </div>
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">40-60%</div>
-                <div className="text-green-100">Lower Home Prices</div>
-                <div className="text-sm text-green-200 mt-2">Similar quality homes</div>
+                <div className="text-4xl font-bold mb-2">{usd(vegasMarket.lvr.sfMedian)}</div>
+                <div className="text-green-100">Valley Single-Family Median</div>
+                <div className="text-sm text-green-200 mt-2">{vegasMarket.month}, Las Vegas REALTORS®</div>
               </div>
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">$150K+</div>
-                <div className="text-green-100">5-Year Savings</div>
-                <div className="text-sm text-green-200 mt-2">$200K income example</div>
+                <div className="text-4xl font-bold mb-2">$730,000</div>
+                <div className="text-green-100">ZIP 89138 Median Sale</div>
+                <div className="text-sm text-green-200 mt-2">Includes Grand Park; November 2026, Rechat</div>
               </div>
             </div>
             <div className="text-center">
               <p className="text-green-100 text-lg">
-                A California family earning $250,000/year saves <strong>$25,000+ annually</strong> in state income tax alone by moving to Nevada.
+                Your tax savings depend on your income and what you sell in California. Ask a tax advisor for your own numbers before you move.
               </p>
             </div>
           </section>
 
-          {/* What Your CA Equity Buys */}
+          {/* What new homes cost in Grand Park */}
           <section className="mb-16 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              What Your California Equity Buys in Las Vegas
+            <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
+              What New Homes Cost in Grand Park
             </h2>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-red-50 border border-red-200 rounded-xl p-6">
-                <div className="flex items-center mb-4">
-                  <MapPin className="h-6 w-6 text-red-600 mr-2" />
-                  <h3 className="font-bold text-lg text-red-900">In California</h3>
+            <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
+              Base prices builders list today for three Grand Park collections, before lot premiums and options. Compare
+              them with what your California home would sell for.
+            </p>
+            <div className="grid md:grid-cols-3 gap-6">
+              {[
+                { price: "$574,950", what: "Iris Glen paired home, 2,040 sq ft", src: "Richmond American Homes" },
+                { price: "$645,000", what: "Aberdeen Collection I, 1,869 sq ft, two-story", src: "Tri Pointe Homes" },
+                { price: "$1,039,990", what: "Ashland single-story, 2,450 sq ft", src: "Taylor Morrison" },
+              ].map((r) => (
+                <div key={r.what} className="bg-green-50 border border-green-200 rounded-xl p-6">
+                  <div className="text-2xl font-bold text-green-900">From {r.price}</div>
+                  <p className="mt-2 text-green-800">{r.what}</p>
+                  <p className="mt-2 text-xs text-green-700">{r.src} website, read December 26, 2026</p>
                 </div>
-                <ul className="space-y-3 text-red-800">
-                  <li className="flex items-start">
-                    <span className="font-bold mr-2">$1.2M:</span>
-                    <span>3BR/2BA 1,800 sq ft in decent suburb</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="font-bold mr-2">$800K:</span>
-                    <span>2BR condo or older townhome</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="font-bold mr-2">$600K:</span>
-                    <span>Fixer-upper or long commute</span>
-                  </li>
-                </ul>
-              </div>
-              <div className="bg-green-50 border border-green-200 rounded-xl p-6">
-                <div className="flex items-center mb-4">
-                  <MapPin className="h-6 w-6 text-green-600 mr-2" />
-                  <h3 className="font-bold text-lg text-green-900">In Las Vegas</h3>
-                </div>
-                <ul className="space-y-3 text-green-800">
-                  <li className="flex items-start">
-                    <span className="font-bold mr-2">$700K:</span>
-                    <span>4BR/3BA 3,000 sq ft in Summerlin + $500K pocket</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="font-bold mr-2">$550K:</span>
-                    <span>Beautiful 4BR in Henderson + cash left over</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="font-bold mr-2">$450K:</span>
-                    <span>Brand new construction, turnkey ready</span>
-                  </li>
-                </ul>
-              </div>
+              ))}
             </div>
+            <p className="mt-4 text-center text-sm text-slate-500">
+              <Link href="/neighborhoods/grand-park/market-report" className="text-blue-600 hover:underline">
+                See every Grand Park collection
+              </Link>
+            </p>
           </section>
 
           {/* Top Neighborhoods for CA Relocators */}
@@ -184,11 +166,11 @@ export default function CaliforniaRelocatorPage() {
               <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                 <div className="bg-blue-600 text-white p-4">
                   <h3 className="font-bold text-xl">Summerlin</h3>
-                  <p className="text-blue-100 text-sm">Single-family median: {areaMoney(areaMarket.summerlin.median)} ({areaMarket.summerlin.period})</p>
+                  <p className="text-blue-100 text-sm">Summerlin West: {areaPriceTag("summerlin")} (Rechat)</p>
                 </div>
                 <div className="p-6">
                   <p className="text-slate-600 mb-4">
-                    "The Irvine of Las Vegas" - Master-planned with 150+ parks & trails,
+                    "The Irvine of Las Vegas" - Master-planned with 300+ parks & trails,
                     Downtown Summerlin shopping, and Red Rock Canyon views.
                   </p>
                   <div className="text-sm text-slate-500 mb-4">
@@ -201,7 +183,7 @@ export default function CaliforniaRelocatorPage() {
                     </li>
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      150+ parks & trails
+                      300+ parks & trails
                     </li>
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
@@ -220,7 +202,7 @@ export default function CaliforniaRelocatorPage() {
               <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                 <div className="bg-green-600 text-white p-4">
                   <h3 className="font-bold text-xl">Henderson / Inspirada</h3>
-                  <p className="text-green-100 text-sm">Henderson single-family median: {areaMoney(areaMarket.henderson.median)} ({areaMarket.henderson.period})</p>
+                  <p className="text-green-100 text-sm">Henderson: {areaPriceTag("henderson")} (Rechat)</p>
                 </div>
                 <div className="p-6">
                   <p className="text-slate-600 mb-4">
@@ -256,7 +238,7 @@ export default function CaliforniaRelocatorPage() {
               <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                 <div className="bg-purple-600 text-white p-4">
                   <h3 className="font-bold text-xl">The Ridges</h3>
-                  <p className="text-purple-100 text-sm">$1.5M - $10M+</p>
+                  <p className="text-purple-100 text-sm">{areaPriceTag("the-ridges")} (Rechat)</p>
                 </div>
                 <div className="p-6">
                   <p className="text-slate-600 mb-4">
@@ -322,9 +304,8 @@ export default function CaliforniaRelocatorPage() {
               <div className="bg-white rounded-xl p-6 border border-slate-200">
                 <h3 className="font-bold text-slate-900 mb-4">Henderson Tech Corridor</h3>
                 <p className="text-slate-600 mb-4">
-                  Google's $600M data center. Amazon Web Services. Switch Supernap. Henderson is
-                  becoming a legitimate tech hub, with companies attracted by zero corporate
-                  income tax and quality of life.
+                  Large data centers operate across the valley, including in Henderson, and
+                  Nevada has no corporate income tax.
                 </p>
                 <p className="text-sm text-slate-500">
                   Many California tech workers find themselves with <em>more</em> local job options
@@ -345,9 +326,10 @@ export default function CaliforniaRelocatorPage() {
                   How much can I save moving from California to Nevada?
                 </h3>
                 <p className="text-slate-600">
-                  Nevada has zero state income tax, saving Californians 9.3%-13.3% depending on
-                  income bracket. Combined with 40-60% lower home prices, a family earning $200K
-                  buying a $600K home could save $150K+ over 5 years compared to staying in California.
+                  Nevada has no state income tax, so the savings depend on your California tax
+                  bill. On housing, the Las Vegas Valley single-family median was {usd(vegasMarket.lvr.sfMedian)} in{" "}
+                  {vegasMarket.month} (Las Vegas REALTORS®). Dr. Jan can price a specific Las Vegas home against
+                  what your California home would sell for.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -444,7 +426,7 @@ export default function CaliforniaRelocatorPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

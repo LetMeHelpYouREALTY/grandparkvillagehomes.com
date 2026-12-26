@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import type { Metadata } from "next";
 import { vegasMarket } from "@/lib/vegas-market";
+import { areaMarket, areaMoney, areaPriceTag } from "@/lib/area-market";
 import MarketStatsBlock, { valleySource } from "@/components/MarketStatsBlock";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
@@ -84,8 +85,8 @@ const communities = [
     slug: "sun-city-summerlin",
     location: "Summerlin, Las Vegas",
     ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$155-$195/month",
-    priceRange: "$320,000 - $850,000",
+    hoaFees: "Ask for current dues",
+    priceRange: areaPriceTag("sun-city-summerlin"),
     homes: "7,700+ homes",
     amenities: ["3 golf courses", "4 rec centers", "100+ clubs", "Pools"],
     highlights: [
@@ -104,8 +105,8 @@ const communities = [
     slug: "sun-city-anthem",
     location: "Henderson",
     ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$180-$230/month",
-    priceRange: "$350,000 - $1,200,000",
+    hoaFees: "Ask for current dues",
+    priceRange: areaPriceTag("sun-city-anthem"),
     homes: "7,100+ homes",
     amenities: ["2 golf courses", "64K sf clubhouse", "80+ clubs", "Pools"],
     highlights: [
@@ -123,8 +124,8 @@ const communities = [
     slug: "sun-city-aliante",
     location: "North Las Vegas",
     ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$140-$175/month",
-    priceRange: "$280,000 - $550,000",
+    hoaFees: "Ask for current dues",
+    priceRange: areaPriceTag("sun-city-aliante"),
     homes: "2,800+ homes",
     amenities: ["Golf course", "Fitness center", "Pools", "Tennis"],
     highlights: [
@@ -142,8 +143,8 @@ const communities = [
     slug: "del-webb-lake-las-vegas",
     location: "Henderson (Lake Las Vegas)",
     ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$200-$280/month",
-    priceRange: "$400,000 - $900,000",
+    hoaFees: "Ask for current dues",
+    priceRange: "Ask for recent sales",
     homes: "1,800+ homes",
     amenities: ["Lake access", "Resort pools", "Fitness", "Pickleball"],
     highlights: [
@@ -161,8 +162,8 @@ const communities = [
     slug: "heritage-stonebridge",
     location: "Summerlin",
     ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$175-$220/month",
-    priceRange: "$400,000 - $750,000",
+    hoaFees: "Ask for current dues",
+    priceRange: "Ask for recent sales",
     homes: "1,100+ homes",
     amenities: ["Clubhouse", "Pool & spa", "Fitness", "Social clubs"],
     highlights: [
@@ -180,8 +181,8 @@ const communities = [
     slug: "solera-anthem",
     location: "Henderson",
     ageRequirement: "55+ (all residents)",
-    hoaFees: "$170-$210/month",
-    priceRange: "$380,000 - $650,000",
+    hoaFees: "Ask for current dues",
+    priceRange: "Ask for recent sales",
     homes: "1,200+ homes",
     amenities: ["Guard-gated", "Clubhouse", "Fitness", "Tennis"],
     highlights: [
@@ -199,8 +200,8 @@ const communities = [
     slug: "trilogy-summerlin",
     location: "Summerlin",
     ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$250-$350/month",
-    priceRange: "$500,000 - $1,100,000",
+    hoaFees: "Ask for current dues",
+    priceRange: "Ask for recent sales",
     homes: "800+ homes",
     amenities: ["Farm-to-table dining", "Spa", "Fitness", "Resort pool"],
     highlights: [
@@ -218,8 +219,8 @@ const communities = [
     slug: null, // No dedicated page yet
     location: "Summerlin",
     ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$140-$180/month",
-    priceRange: "$280,000 - $550,000",
+    hoaFees: "Ask for current dues",
+    priceRange: "Ask for recent sales",
     homes: "2,300+ homes",
     amenities: ["Golf course", "Pools", "Fitness", "Social clubs"],
     highlights: [
@@ -338,12 +339,12 @@ export default function FiftyFiveCommunitiesPage() {
           <MarketStatsBlock
             title={`Las Vegas 55+ Market Overview | ${vegasMarket.month}`}
             stats={[
-              { value: "$510,000", label: "Sun City Summerlin median sale (12 mo.)" },
+              { value: areaMoney(areaMarket["sun-city-summerlin"].price), label: "Sun City Summerlin average sale (12 mo.)" },
               { value: `$${vegasMarket.lvr.sfMedian.toLocaleString()}`, label: "Valley single-family median" },
               { value: `${vegasMarket.lvr.monthsSupply} months`, label: "Valley housing supply" },
               { value: `${vegasMarket.lvr.cashShare}`, label: "Valley cash purchases" },
             ]}
-            source={`Sun City Summerlin: Nevada Real Estate Group MLS analysis, 12 months to Aug. 31, 2026. ${valleySource}`}
+            source={`Sun City Summerlin: Rechat market data, December 2025 to November 2026, all home types. ${valleySource}`}
           />
 
           {/* California Relocator Section */}
@@ -370,18 +371,18 @@ export default function FiftyFiveCommunitiesPage() {
                     </div>
                     <div className="bg-white rounded-lg p-4 text-center">
                       <div className="text-2xl font-bold text-green-600">
-                        50-60%
+                        {areaMoney(areaMarket["sun-city-summerlin"].price)}
                       </div>
                       <div className="text-sm text-slate-600">
-                        Less Than CA Prices
+                        Sun City Summerlin average sale, 12 months (Rechat)
                       </div>
                     </div>
                     <div className="bg-white rounded-lg p-4 text-center">
                       <div className="text-2xl font-bold text-green-600">
-                        45 min
+                        Short flights
                       </div>
                       <div className="text-sm text-slate-600">
-                        Easy flight connections
+                        to Southern California airports
                       </div>
                     </div>
                   </div>
@@ -493,10 +494,10 @@ export default function FiftyFiveCommunitiesPage() {
                     <div className="grid grid-cols-2 gap-4 mb-4">
                       <div>
                         <div className="text-xs text-slate-500 uppercase tracking-wide mb-1">
-                          Starting Price
+                          Recent Prices
                         </div>
                         <div className="font-bold text-slate-900">
-                          {community.priceRange.split(" - ")[0]}+
+                          {community.priceRange}
                         </div>
                       </div>
                       <div>
@@ -678,8 +679,8 @@ export default function FiftyFiveCommunitiesPage() {
                 <p className="text-slate-600">
                   HOA fees typically cover access to clubhouses, pools, fitness
                   centers, golf courses, organized activities, landscaping, and
-                  exterior maintenance. Fees range from $140-$350/month depending
-                  on amenities. Some communities have separate golf memberships.
+                  exterior maintenance. Dues differ by community and amenities, so
+                  Dr. Jan confirms the current amount for each address. Some communities have separate golf memberships.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -689,7 +690,7 @@ export default function FiftyFiveCommunitiesPage() {
                 </h3>
                 <p className="text-slate-600">
                   California retirees love Las Vegas for no state income tax,
-                  lower property prices (50-60% less), lower cost of living, warm
+                  lower home prices than many California markets, warm
                   weather, world-class healthcare, and the ability to get more
                   home and amenities for their money. Many sell their California
                   home and buy in Las Vegas with cash to spare.
@@ -815,7 +816,7 @@ export default function FiftyFiveCommunitiesPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Market figures updated December 2026
+          Last updated December 26, 2026
         </div>
       </main>
       <Footer />

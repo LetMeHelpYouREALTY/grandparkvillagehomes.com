@@ -1,7 +1,6 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import PalmsListingCard from "./PalmsListingCard";
 
 function formatPrice(n: number) {
   return n >= 1_000_000
@@ -15,12 +14,18 @@ type RealScoutListingsProps = {
   /** Price range for this page's buyers (see lib/realscout-ranges.ts). */
   priceMin?: number;
   priceMax?: number;
+  /** Section heading; defaults to "Featured Properties". */
+  title?: string;
+  /** Line under the heading; defaults to the price range. */
+  subtitle?: string;
 };
 
 export default function RealScoutListings({
   compact = false,
   priceMin = 500000,
   priceMax = 800000,
+  title = "Featured Properties",
+  subtitle,
 }: RealScoutListingsProps) {
   return (
     <section
@@ -31,10 +36,10 @@ export default function RealScoutListings({
         <div className="flex flex-col md:flex-row justify-between items-center mb-12">
           <div>
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
-              Featured Properties
+              {title}
             </h2>
             <p className="text-slate-600 text-lg">
-              Homes for sale from {formatPrice(priceMin)} to {formatPrice(priceMax)}
+              {subtitle ?? `Homes for sale from ${formatPrice(priceMin)} to ${formatPrice(priceMax)}`}
             </p>
           </div>
           <Button
@@ -65,7 +70,6 @@ export default function RealScoutListings({
             ></realscout-office-listings>`,
           }}
         />
-        <PalmsListingCard />
       </div>
     </section>
   );

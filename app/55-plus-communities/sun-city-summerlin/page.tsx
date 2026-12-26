@@ -19,7 +19,7 @@ import PageIllustration from "@/components/PageIllustration";
 export const metadata: Metadata = {
   title: "Sun City Summerlin Homes for Sale",
   description:
-    "Nevada's largest 55+ community. Sun City Summerlin homes from $320K-$850K. 3 golf courses, 4 rec centers, 100+ clubs. Dr. Jan Duffy, 55+ specialist. Call (702) 500-1942.",
+    "Nevada's largest 55+ community. 3 golf courses, 4 rec centers, 100+ clubs. Dr. Jan Duffy, 55+ specialist. Call (702) 500-1942.",
   keywords: [
     "Sun City Summerlin homes for sale",
     "Sun City Summerlin Las Vegas",
@@ -92,12 +92,12 @@ export default function SunCitySummerlinPage() {
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-amber-400 mb-1">$320K-$850K</div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-3xl font-bold text-amber-400 mb-1">$504,400</div>
+                <div className="text-slate-300 text-sm">Average sale, 12 mo. (Rechat)</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-amber-400 mb-1">$155-$195</div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-3xl font-bold text-amber-400 mb-1">Ask</div>
+                <div className="text-slate-300 text-sm">Current monthly HOA dues</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold mb-1">7,700+</div>
@@ -192,7 +192,7 @@ export default function SunCitySummerlinPage() {
                 <h3 className="font-bold text-slate-900 mb-2">The Highlands</h3>
                 <p className="text-slate-600 text-sm mb-3">
                   Original section with mature landscaping. Walking distance to Highland Falls golf
-                  and Mountain Shadows rec center. Homes $320K-$500K.
+                  and Mountain Shadows rec center.
                 </p>
                 <div className="text-xs text-slate-500">Best for: Golf lovers, budget-conscious buyers</div>
               </div>
@@ -200,7 +200,6 @@ export default function SunCitySummerlinPage() {
                 <h3 className="font-bold text-slate-900 mb-2">Sun Terrace</h3>
                 <p className="text-slate-600 text-sm mb-3">
                   Elevated homes with Strip and mountain views. Near Sun Shadows rec center.
-                  Premium lots command $450K-$700K.
                 </p>
                 <div className="text-xs text-slate-500">Best for: View seekers, larger homes</div>
               </div>
@@ -208,7 +207,7 @@ export default function SunCitySummerlinPage() {
                 <h3 className="font-bold text-slate-900 mb-2">Eagle Crest</h3>
                 <p className="text-slate-600 text-sm mb-3">
                   Newer section (2000s) with updated floor plans. Adjacent to Eagle Crest golf course.
-                  Homes $400K-$650K.
+                 
                 </p>
                 <div className="text-xs text-slate-500">Best for: Modern amenities, golf course views</div>
               </div>
@@ -216,7 +215,6 @@ export default function SunCitySummerlinPage() {
                 <h3 className="font-bold text-slate-900 mb-2">Pinnacle/Del Webb</h3>
                 <p className="text-slate-600 text-sm mb-3">
                   Premium custom and semi-custom homes. Largest lots, highest elevations, best views.
-                  $600K-$850K+.
                 </p>
                 <div className="text-xs text-slate-500">Best for: Luxury buyers, privacy</div>
               </div>
@@ -232,9 +230,9 @@ export default function SunCitySummerlinPage() {
               <div className="flex items-start">
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
                 <div>
-                  <strong className="text-slate-900">Lowest HOA fees in Las Vegas 55+ market</strong>
+                  <strong className="text-slate-900">HOA dues</strong>
                   <p className="text-slate-600 text-sm">
-                    $155-$195/month includes all amenities—significantly less than newer communities
+                    Dues include access to the community's amenities; ask Dr. Jan for the current amount
                   </p>
                 </div>
               </div>
@@ -313,6 +311,7 @@ export default function SunCitySummerlinPage() {
             </div>
           </section>
         </div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

@@ -15,6 +15,8 @@ import {
   CheckCircle,
 } from "lucide-react";
 import { areaMarket, areaMoney, areaYoyPhrase } from "@/lib/area-market";
+import { usd } from "@/lib/format";
+import { vegasMarket } from "@/lib/vegas-market";
 import type { Metadata } from "next";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
@@ -90,30 +92,33 @@ export default function MarketInsightsPage() {
           {/* Key Drivers */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold mb-8 text-center">
-              5 Forces Driving Las Vegas Real Estate in 2026
+              The Las Vegas Market in Five Numbers
             </h2>
             <div className="grid md:grid-cols-5 gap-4">
               <div className="text-center">
-                <div className="text-3xl font-bold text-amber-400 mb-2">37%</div>
-                <div className="text-slate-300 text-sm">California Migration</div>
+                <div className="text-3xl font-bold text-amber-400 mb-2">{usd(vegasMarket.lvr.sfMedian)}</div>
+                <div className="text-slate-300 text-sm">Single-family median, {vegasMarket.month}</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-2">0%</div>
-                <div className="text-slate-300 text-sm">State Income Tax</div>
+                <div className="text-3xl font-bold text-blue-400 mb-2">~{vegasMarket.lvr.monthsSupply} months</div>
+                <div className="text-slate-300 text-sm">Housing supply ({vegasMarket.lvr.monthsSupplyLastYear} a year ago)</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-2">$1B+</div>
-                <div className="text-slate-300 text-sm">Data Center Investment</div>
+                <div className="text-3xl font-bold text-green-400 mb-2">{vegasMarket.lvr.cashShare}</div>
+                <div className="text-slate-300 text-sm">Sales paid in cash</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-purple-400 mb-2">2.8%</div>
-                <div className="text-slate-300 text-sm">Job Growth Rate</div>
+                <div className="text-3xl font-bold text-purple-400 mb-2">{vegasMarket.rate.thirtyYear.toFixed(2)}%</div>
+                <div className="text-slate-300 text-sm">30-year fixed rate</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-red-400 mb-2">45M</div>
-                <div className="text-slate-300 text-sm">Annual Visitors</div>
+                <div className="text-3xl font-bold text-red-400 mb-2">0%</div>
+                <div className="text-slate-300 text-sm">Nevada state income tax</div>
               </div>
             </div>
+            <p className="mt-6 text-center text-xs text-slate-400">
+              Las Vegas Valley, {vegasMarket.month} · Source: Las Vegas REALTORS®. Rate: Freddie Mac, week of December 24, 2026.
+            </p>
           </section>
 
           {/* Tech Transformation */}
@@ -133,9 +138,8 @@ export default function MarketInsightsPage() {
                 </p>
                 <h3 className="text-xl font-bold text-slate-900 mt-6 mb-3">Data Center Corridor</h3>
                 <p>
-                  Henderson's data center corridor now hosts Google, Amazon Web Services, Switch,
-                  and other major operators. These facilities bring high-paying jobs and attract
-                  supporting technology companies.
+                  Large data centers operate across the Las Vegas Valley, including in Henderson.
+                  Ask Dr. Jan how new employers near a neighborhood could affect it before you buy.
                 </p>
               </div>
               <div className="bg-slate-50 rounded-xl p-6">
@@ -144,8 +148,8 @@ export default function MarketInsightsPage() {
                   <li className="flex items-start">
                     <CheckCircle className="h-5 w-5 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
                     <span className="text-slate-700">
-                      <strong>Henderson prices:</strong> Henderson&apos;s {areaMarket.henderson.period} single-family median
-                      was {areaMoney(areaMarket.henderson.median)}, {areaYoyPhrase("henderson")} (Nevada Real Estate Group)
+                      <strong>Henderson prices:</strong> the {areaMarket.henderson.period} median in Rechat&apos;s Henderson
+                      area was {areaMoney(areaMarket.henderson.price)}, {areaYoyPhrase("henderson")} (all home types)
                     </span>
                   </li>
                   <li className="flex items-start">
@@ -176,21 +180,17 @@ export default function MarketInsightsPage() {
             <div className="grid md:grid-cols-2 gap-8">
               <div>
                 <p className="text-blue-100 mb-6">
-                  California remains the #1 source of Las Vegas home buyers. Understanding this
-                  migration pattern is essential for both buyers and sellers.
+                  Many Las Vegas buyers are moving from California. The numbers that matter most
+                  for them are price and taxes.
                 </p>
                 <div className="space-y-4">
                   <div className="bg-white/10 rounded-lg p-4">
-                    <div className="text-2xl font-bold">37%</div>
-                    <div className="text-blue-200 text-sm">of all Las Vegas buyers from CA</div>
+                    <div className="text-2xl font-bold">{usd(vegasMarket.lvr.sfMedian)}</div>
+                    <div className="text-blue-200 text-sm">Las Vegas Valley single-family median, {vegasMarket.month} (Las Vegas REALTORS®)</div>
                   </div>
                   <div className="bg-white/10 rounded-lg p-4">
-                    <div className="text-2xl font-bold">$250K+</div>
-                    <div className="text-blue-200 text-sm">Avg. equity CA buyers bring</div>
-                  </div>
-                  <div className="bg-white/10 rounded-lg p-4">
-                    <div className="text-2xl font-bold">Bay Area & LA</div>
-                    <div className="text-blue-200 text-sm">Primary source markets</div>
+                    <div className="text-2xl font-bold">0%</div>
+                    <div className="text-blue-200 text-sm">Nevada state income tax</div>
                   </div>
                 </div>
               </div>
@@ -199,15 +199,15 @@ export default function MarketInsightsPage() {
                 <ul className="space-y-2 text-blue-100">
                   <li className="flex items-start">
                     <span className="text-amber-400 mr-2">1.</span>
-                    <span><strong>Tax savings:</strong> 9.3%-13.3% state income tax eliminated</span>
+                    <span><strong>Tax savings:</strong> Nevada has no state income tax</span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-amber-400 mr-2">2.</span>
-                    <span><strong>Housing costs:</strong> 40-60% less than comparable CA markets</span>
+                    <span><strong>Housing costs:</strong> a {usd(vegasMarket.lvr.sfMedian)} valley single-family median in {vegasMarket.month}</span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-amber-400 mr-2">3.</span>
-                    <span><strong>Proximity:</strong> 4-hour drive, 1-hour flight to most of CA</span>
+                    <span><strong>Proximity:</strong> a drive or a short flight from Southern California</span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-amber-400 mr-2">4.</span>
@@ -289,8 +289,8 @@ export default function MarketInsightsPage() {
                   </span>
                 </div>
                 <p className="text-slate-600 text-sm mb-3">
-                  Tech corridor growth, 60+ city parks, and master-planned amenities driving consistent demand.
-                  Henderson&apos;s single-family median was {areaYoyPhrase("henderson")}.
+                  Master-planned communities and newer construction. The November 2026 median in Rechat&apos;s
+                  Henderson area was {areaYoyPhrase("henderson")}.
                 </p>
                 <div className="text-sm text-slate-500">
                   Hot areas: Inspirada, MacDonald Highlands, Green Valley Ranch
@@ -304,8 +304,8 @@ export default function MarketInsightsPage() {
                   </span>
                 </div>
                 <p className="text-slate-600 text-sm mb-3">
-                  Red Rock views, Downtown Summerlin, and 150+ parks maintain premium positioning.
-                  The single-family median was {areaYoyPhrase("summerlin")}.
+                  Red Rock views, Downtown Summerlin, and 300+ parks (summerlin.com). Rechat&apos;s Summerlin West
+                  area, where Grand Park sits, averaged {areaYoyPhrase("summerlin")}.
                 </p>
                 <div className="text-sm text-slate-500">
                   Hot areas: The Ridges, Regency at Summerlin, Paseos
@@ -334,8 +334,8 @@ export default function MarketInsightsPage() {
                   </span>
                 </div>
                 <p className="text-slate-600 text-sm mb-3">
-                  Master-planned area with the valley's largest park. New construction
-                  competing with resales. The single-family median was {areaYoyPhrase("mountains-edge")}.
+                  Master-planned area where new construction competes with resales. Rechat&apos;s
+                  Mountain&apos;s Edge area averaged {areaYoyPhrase("mountains-edge")}.
                 </p>
                 <div className="text-sm text-slate-500">
                   Hot areas: Exploration Peak, Southern Highlands adjacent
@@ -456,7 +456,7 @@ export default function MarketInsightsPage() {
             </div>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

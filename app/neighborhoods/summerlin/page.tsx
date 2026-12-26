@@ -35,19 +35,19 @@ export const metadata: Metadata = {
 // FAQ data for schema
 const summerlinFaqs = [
   {
-    question: "What is the current median home price in Summerlin?",
+    question: "What do homes sell for in Summerlin?",
     answer:
       areaFaq("summerlin"),
   },
   {
     question: "How long do homes stay on the market in Summerlin?",
     answer:
-      `Summerlin single-family homes went under contract in a median of ${areaMarket.summerlin.dom} days in ${areaMarket.summerlin.period} (MLS sold data, Nevada Real Estate Group). Well-priced homes in popular villages still move faster; overpriced ones sit.`,
+      `In Rechat's Summerlin West area, homes took an average of ${areaMarket.summerlin.dom} days to sell over the ${areaMarket.summerlin.period} (Rechat market data). Well-priced homes in popular villages still move faster; overpriced ones sit.`,
   },
   {
     question: "What makes Summerlin different from other Las Vegas communities?",
     answer:
-      "Summerlin offers 150+ parks, 150+ miles of trails, nine golf courses, and stunning Red Rock Canyon views. The Howard Hughes Corporation has developed Summerlin with careful planning since 1990, creating distinct villages each with unique character.",
+      "Summerlin offers more than 300 parks, over 200 miles of trails, 10 golf courses, and stunning Red Rock Canyon views. Howard Hughes has been building Summerlin since 1990, creating distinct villages each with unique character.",
   },
   {
     question: "Why should I work with Dr. Jan Duffy in Summerlin?",
@@ -62,7 +62,7 @@ const pageSchemas = combineSchemas(
     name: "Summerlin",
     slug: "summerlin",
     description:
-      "Premier master-planned community in Las Vegas featuring Red Rock Canyon views, 150+ parks, trail systems, and luxury homes from $400K to $10M+.",
+      "Master-planned community of about 22,500 acres on the west side of Las Vegas beside Red Rock Canyon, with more than 300 parks and over 200 miles of trails.",
     latitude: 36.1672,
     longitude: -115.331,
     containedIn: "Las Vegas",
@@ -123,15 +123,16 @@ export default function SummerlinPage() {
                 Developed by The Howard Hughes Corporation since 1990, Summerlin spans 22,500 acres along the
                 western rim of the Las Vegas Valley. The community offers an unparalleled lifestyle with Red Rock
                 Canyon as its backdrop—providing hiking, biking, and outdoor recreation just minutes from your
-                front door. With over 150 parks, 150 miles of trails, and nine golf courses, Summerlin residents
+                front door. With more than 300 parks, over 200 miles of trails, and 10 golf courses (summerlin.com), Summerlin residents
                 enjoy an active, healthy lifestyle that's hard to find elsewhere in the desert Southwest.
               </p>
               <p>
                 <Link href="/neighborhoods/grand-park" className="text-blue-600 hover:underline">
                   Grand Park
                 </Link>{" "}
-                is one of Summerlin&apos;s newest villages, west of the 215 Beltway and built around a 90-plus-acre park.
-                New homes there run from about $400,000 for townhomes to over $2 million at SHAWOOD&apos;s Arcadia.
+                is one of Summerlin&apos;s newest villages, west of the 215 Beltway and named for a park Summerlin plans at more than 90 acres; its first 21 acres opened in December 2025.
+                Builder base prices there run from the $400,000s for townhomes to just under $1.9 million at Lennar&apos;s Fairview
+                (summerlin.com, Nov. 30, 2026).
               </p>
               <p>
                 <strong>Dr. Jan Duffy</strong> has deep roots in Summerlin and understands the nuances of
@@ -260,6 +261,7 @@ export default function SummerlinPage() {
               </div>
 
               <p className="mt-8">{areaSummary("summerlin")}</p>
+              <p className="mt-2 text-sm text-slate-500">Last updated December 26, 2026</p>
               <p>
                 Working with <strong>Dr. Jan Duffy</strong> gives you access to listings before they hit
                 the market and expert negotiation skills. She has been licensed since 2008, which means you'll have insights that online 
@@ -294,7 +296,7 @@ export default function SummerlinPage() {
             <div className="space-y-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What is the current median home price in Summerlin?
+                  What do homes sell for in Summerlin?
                 </h3>
                 <p className="text-slate-600">{areaFaq("summerlin")}</p>
               </div>
@@ -303,8 +305,8 @@ export default function SummerlinPage() {
                   How long do homes stay on the market in Summerlin?
                 </h3>
                 <p className="text-slate-600">
-                  Summerlin single-family homes went under contract in a median of {areaMarket.summerlin.dom} days in{" "}
-                  {areaMarket.summerlin.period} (MLS sold data, Nevada Real Estate Group).
+                  In Rechat&apos;s Summerlin West area, homes took an average of {areaMarket.summerlin.dom} days to sell over
+                  the {areaMarket.summerlin.period} (Rechat market data).
                   Well-priced homes in popular villages still move faster; overpriced ones sit.
                 </p>
               </div>
@@ -313,7 +315,7 @@ export default function SummerlinPage() {
                   What makes Summerlin different from other Las Vegas communities?
                 </h3>
                 <p className="text-slate-600">
-                  Summerlin offers 150+ parks, 150+ miles of trails, nine golf courses, and stunning
+                  Summerlin offers more than 300 parks, over 200 miles of trails, 10 golf courses, and stunning
                   Red Rock Canyon views. The Howard Hughes Corporation has developed Summerlin with
                   careful planning since 1990, creating distinct villages each with unique character.
                 </p>
@@ -352,7 +354,7 @@ export default function SummerlinPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

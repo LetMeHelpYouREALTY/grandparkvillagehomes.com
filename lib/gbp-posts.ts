@@ -1,5 +1,5 @@
 import { vegasMarket, longDate } from "@/lib/vegas-market";
-import { areaMarket, areaMoney } from "@/lib/area-market";
+import { areaPriceTag } from "@/lib/area-market";
 // GBP Posts - Weekly posts for freshness signal
 // Posts are a modest but real ranking factor (a few percent)
 
@@ -44,14 +44,13 @@ What does this mean for your street? Tap Call now for a free market analysis.`,
     id: "california-relocation",
     type: "update",
     title: "California Buyers: Your Home Equity Goes Further in Las Vegas",
-    content: `Thinking about relocating from California to Las Vegas? Here's why 37% of Las Vegas home buyers come from CA:
+    content: `Thinking about relocating from California to Las Vegas? Here's what changes when you move:
 
-✅ 0% state income tax (save thousands annually)
-✅ 40-60% lower home prices vs. comparable CA properties
-✅ Named public school campuses, better affordability
-✅ 4-hour drive to LA, easy flights everywhere
+✅ No state income tax in Nevada
+✅ Las Vegas Valley single-family median: $${vegasMarket.lvr.sfMedian.toLocaleString()} (Las Vegas REALTORS, ${vegasMarket.month})
+✅ A drive or a short flight from Southern California
 
-A $1.2M California home could buy you a luxury property in Summerlin or The Ridges. Dr. Jan Duffy specializes in California-to-Nevada relocations and can help you maximize your equity.
+Dr. Jan Duffy specializes in California-to-Nevada relocations and can help you maximize your equity.
 
 Tap Call now for a free California equity comparison.`,
     cta: {
@@ -95,9 +94,9 @@ Tap Call now to schedule a community tour.`,
 Dr. Jan Duffy guides first-time buyers through every step—from pre-approval to keys. Free consultation, no pressure.
 
 Popular first-time buyer neighborhoods:
-- North Las Vegas (median sold ${areaMoney(areaMarket["north-las-vegas"].median)}, ${areaMarket["north-las-vegas"].period})
-- Mountains Edge (median sold ${areaMoney(areaMarket["mountains-edge"].median)}, ${areaMarket["mountains-edge"].period})
-- Centennial Hills (median sold ${areaMoney(areaMarket["centennial-hills"].median)}, ${areaMarket["centennial-hills"].period})
+- North Las Vegas (${areaPriceTag("north-las-vegas")}, Rechat)
+- Mountains Edge (${areaPriceTag("mountains-edge")}, Rechat)
+- Centennial Hills (${areaPriceTag("centennial-hills")}, Rechat)
 
 Tap Call now to start your homeownership journey.`,
     cta: {
@@ -138,16 +137,15 @@ Tap Call now for a free home valuation.`,
     title: "Luxury Living in Las Vegas: The Ridges, MacDonald Highlands & More",
     content: `Las Vegas luxury real estate offers world-class living at Nevada prices:
 
-🏔️ The Ridges, Summerlin - Guard-gated, custom estates, ${areaMoney(areaMarket["the-ridges"].median)} median sale (${areaMarket["the-ridges"].period})
+🏔️ The Ridges, Summerlin - Guard-gated, custom estates, ${areaPriceTag("the-ridges")} (Rechat)
 ⛰️ MacDonald Highlands - Henderson hillside luxury with Strip views
 🌆 Strip High-Rises - Waldorf, Veer, Panorama condos
-🌳 Southern Highlands - Golf course living, ${areaMoney(areaMarket["southern-highlands"].median)} median sale (${areaMarket["southern-highlands"].period})
+🌳 Southern Highlands - Golf course living, ${areaPriceTag("southern-highlands")} (Rechat)
 
 Why luxury buyers choose Las Vegas:
 ✅ No state income tax
 ✅ Privacy and discretion
 ✅ World-class dining, entertainment, golf
-✅ 40-60% lower than comparable CA/NY properties
 
 Tap Call now for a confidential luxury home search.`,
     cta: {

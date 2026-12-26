@@ -69,7 +69,7 @@ const grandParkFaqs = [
   {
     question: "What amenities does Grand Park include?",
     answer:
-      "The village is planned around a 90-plus-acre central park with baseball fields, basketball and pickleball courts, playgrounds, a splash pad, and fitness stations.",
+      "The village is named for Grand Park, which Summerlin plans at more than 90 acres in phases. The first phase, the 21-acre Council Park at Grand Park, opened in December 2025 with baseball fields, pickleball and basketball courts, a splash pad, a playground and adult exercise stations. Terrace Park, 2.6 acres with a play area and pickleball courts, opened the same month. The remaining phases are still being planned (summerlin.com).",
   },
 ];
 
@@ -147,7 +147,7 @@ export default function GrandParkPage() {
                 Builders
               </Link>
               <Link href="/neighborhoods/grand-park/park" className="rounded-full bg-slate-100 px-4 py-2 font-medium text-slate-800 hover:bg-blue-50 hover:text-blue-700">
-                90-acre park
+                The park
               </Link>
               <Link href="/neighborhoods/grand-park/market-report" className="rounded-full bg-slate-100 px-4 py-2 font-medium text-slate-800 hover:bg-blue-50 hover:text-blue-700">
                 Market report
@@ -258,8 +258,8 @@ export default function GrandParkPage() {
                 <div className="text-slate-300 text-sm">Caldwell Park townhomes</div>
               </div>
               <div className="text-center">
-                <div className="text-2xl md:text-3xl font-bold mb-1">{usd(m.mls.zipMedianList)}</div>
-                <div className="text-slate-300 text-sm">ZIP {m.zip} median list</div>
+                <div className="text-2xl md:text-3xl font-bold mb-1">{usd(m.zipStats.novMedian)}</div>
+                <div className="text-slate-300 text-sm">ZIP {m.zip} median sale, Nov. 2026</div>
               </div>
               <div className="text-center">
                 <div className="text-2xl md:text-3xl font-bold text-blue-400 mb-1">~$2M</div>
@@ -271,7 +271,8 @@ export default function GrandParkPage() {
               </div>
             </div>
             <p className="mt-6 text-center text-sm text-slate-400">
-              Builder base prices and MLS figures checked {m.updated}.{" "}
+              Builder base prices read December 26, 2026. ZIP figure: Rechat market data, November 2026 (whole ZIP, all
+              home types).{" "}
               <Link href="/neighborhoods/grand-park/market-report" className="underline hover:text-white">
                 See every collection
               </Link>
@@ -306,7 +307,7 @@ export default function GrandParkPage() {
               <div className="bg-slate-50 p-6 rounded-xl md:col-span-2">
                 <div className="flex items-center mb-4">
                   <TreePine className="h-8 w-8 text-blue-600 mr-3" aria-hidden="true" />
-                  <h3 className="font-bold text-slate-900 text-lg">90+ Acre Park</h3>
+                  <h3 className="font-bold text-slate-900 text-lg">The Park: Open Now and Planned</h3>
                 </div>
                 <div className="relative mb-4 h-56 overflow-hidden rounded-xl">
                   <Image
@@ -319,7 +320,10 @@ export default function GrandParkPage() {
                   <span className="absolute bottom-2 right-3 rounded bg-black/40 px-2 py-0.5 text-[11px] font-medium text-white/90">Illustration</span>
                 </div>
                 <p className="text-slate-600">
-                  The village is built around a central park of more than 90 acres: baseball fields, basketball and pickleball courts, playgrounds, a splash pad, and fitness stations.
+                  Summerlin plans Grand Park at more than 90 acres, built in phases. Open now: the 21-acre Council Park at
+                  Grand Park (December 2025), with baseball fields, pickleball and basketball courts, a splash pad, a
+                  playground and adult exercise stations, plus the 2.6-acre Terrace Park with a play area and pickleball
+                  courts. The remaining phases are still being planned. Source: summerlin.com.
                 </p>
               </div>
               <div className="bg-slate-50 p-6 rounded-xl">
@@ -423,7 +427,7 @@ export default function GrandParkPage() {
             </div>
           </section>
 
-          <p className="text-center text-sm text-slate-500">Last updated: {m.updated}</p>
+          <p className="text-center text-sm text-slate-500">Last updated: December 26, 2026</p>
         </div>
       </main>
       <Footer />

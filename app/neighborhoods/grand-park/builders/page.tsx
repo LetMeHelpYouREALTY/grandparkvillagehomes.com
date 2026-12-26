@@ -68,6 +68,7 @@ export default function GrandParkBuildersPage() {
             <p className="mt-4 text-xl text-slate-600">
               Eight builders sell new homes across Grand Park's 11 neighborhoods. Floor plans run from 1,430 to 4,731 square feet. As of December 2026, prices start in the $400,000s and reach nearly $2 million.
             </p>
+            <p className="mt-2 text-sm text-slate-500">Prices read from each builder&apos;s page or Summerlin.com. Last updated December 26, 2026.</p>
           </header>
           <RealScoutListings compact {...realscoutRange("/neighborhoods/grand-park/builders")} />
           <section className="mx-auto grid max-w-5xl gap-4 md:grid-cols-2">
@@ -86,7 +87,7 @@ export default function GrandParkBuildersPage() {
             <p>
               <Link href="/neighborhoods/grand-park/glenrock" className="font-medium text-blue-700 hover:underline">Open the Glenrock map</Link>
               {" · "}
-              <Link href="/neighborhoods/grand-park/park" className="font-medium text-blue-700 hover:underline">See the 90-acre park</Link>
+              <Link href="/neighborhoods/grand-park/park" className="font-medium text-blue-700 hover:underline">See what is open at the park</Link>
               {" · "}
               <Link href="/new-construction" className="font-medium text-blue-700 hover:underline">All new construction</Link>
             </p>

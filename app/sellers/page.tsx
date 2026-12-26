@@ -369,7 +369,7 @@ export default function SellersPage() {
               {[
                 {
                   q: "How long will it take to sell my Las Vegas home?",
-                  a: `In ${vegasMarket.month}, ${vegasMarket.lvr.soldWithin30} of Las Vegas homes sold within 30 days (Las Vegas REALTORS). $1M+ homes took a median of 38 days over the 12 months to August 2026. The key is pricing correctly from day one—overpriced homes can sit for months, losing both time and money.`,
+                  a: `In ${vegasMarket.month}, ${vegasMarket.lvr.soldWithin30} of Las Vegas homes sold within 30 days (Las Vegas REALTORS). In The Ridges, homes took an average of 49 days to sell over the 12 months to November 2026 (Rechat). The key is pricing correctly from day one—overpriced homes can sit for months, losing both time and money.`,
                 },
                 {
                   q: "What do I need to do to prepare my home for sale?",
@@ -430,7 +430,7 @@ export default function SellersPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

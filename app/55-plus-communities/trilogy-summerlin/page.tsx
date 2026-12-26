@@ -21,7 +21,7 @@ import PageIllustration from "@/components/PageIllustration";
 export const metadata: Metadata = {
   title: "Trilogy at Summerlin Homes for Sale | Luxury Resort 55+ Living | Dr. Jan Duffy",
   description:
-    "Trilogy at Summerlin - luxury resort-style 55+ community. Homes from $500K-$1.1M. On-site farm-to-table restaurant, spa, contemporary designs. Dr. Jan Duffy, Grand Park Village Homes. Call (702) 500-1942.",
+    "Trilogy at Summerlin - luxury resort-style 55+ community. On-site farm-to-table restaurant, spa, contemporary designs. Dr. Jan Duffy, Grand Park Village Homes. Call (702) 500-1942.",
   keywords: [
     "Trilogy at Summerlin homes for sale",
     "Trilogy Summerlin Las Vegas",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Trilogy at Summerlin - Luxury Resort 55+ Living",
     description:
-      "Where resort living meets 55+ community. Farm-to-table dining, spa, contemporary homes. From $500K. Dr. Jan Duffy, Grand Park Village Homes.",
+      "Where resort living meets 55+ community. Farm-to-table dining, spa, contemporary homes. Dr. Jan Duffy, Grand Park Village Homes.",
     type: "website",
   },
   ...selfCanonicalMetadata,
@@ -108,15 +108,15 @@ export default function TrilogySummerlinPage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-rose-400 mb-1">
-                  $500K-$1.1M
+                  Ask
                 </div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-slate-300 text-sm">Recent sale prices</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-rose-400 mb-1">
-                  $250-$350
+                  Ask
                 </div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-slate-300 text-sm">Current monthly HOA dues</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold mb-1">800+</div>
@@ -426,6 +426,7 @@ export default function TrilogySummerlinPage() {
             </p>
           </section>
         </div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

@@ -210,7 +210,7 @@ export const gbpFAQs = [
   {
     question: "What is the average home price in Las Vegas in 2026?",
     answer:
-      `In ${vegasMarket.month}, the Las Vegas single-family median was $${vegasMarket.lvr.sfMedian.toLocaleString()}, ${pctWord(vegasMarket.lvr.sfMedianYoY)} from a year earlier (Las Vegas REALTORS). In ${areaMarket.henderson.period}, Henderson's single-family median was ${areaMoney(areaMarket.henderson.median)} and Summerlin's was ${areaMoney(areaMarket.summerlin.median)} (Nevada Real Estate Group, MLS sold data). The Ridges ran a ${areaMoney(areaMarket["the-ridges"].median)} median over the ${areaMarket["the-ridges"].period}. Contact Dr. Jan for current figures on your street.`,
+      `In ${vegasMarket.month}, the Las Vegas single-family median was $${vegasMarket.lvr.sfMedian.toLocaleString()}, ${pctWord(vegasMarket.lvr.sfMedianYoY)} from a year earlier (Las Vegas REALTORS). In ${areaMarket.henderson.period}, the median sale in Rechat's Henderson area was ${areaMoney(areaMarket.henderson.price)}; in ZIP 89138, which includes Grand Park, it was $730,000 (Rechat market data, all home types). Contact Dr. Jan for current figures on your street.`,
   },
   {
     question: "Does Dr. Jan work with first-time home buyers?",

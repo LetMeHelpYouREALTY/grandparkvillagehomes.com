@@ -81,9 +81,9 @@ export default function MoveUpSellerPage() {
             </h2>
             <div className="grid md:grid-cols-3 gap-6 mb-8">
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">$100K-$250K+</div>
-                <div className="text-green-100">Typical Equity Gain</div>
-                <div className="text-sm text-green-200 mt-2">For 2015-2021 purchases</div>
+                <div className="text-4xl font-bold mb-2">Free</div>
+                <div className="text-green-100">Equity Estimate</div>
+                <div className="text-sm text-green-200 mt-2">From recent sales near your home</div>
               </div>
               <div className="text-center bg-white/10 rounded-xl p-6">
                 <div className="text-4xl font-bold mb-2">Nearly {vegasMarket.lvr.monthsSupply} Months</div>
@@ -117,7 +117,7 @@ export default function MoveUpSellerPage() {
                 <div className="flex-grow">
                   <h3 className="font-bold text-slate-900 mb-1">Centennial Hills → Summerlin</h3>
                   <p className="text-slate-600 text-sm">
-                    Upgrade from $450K starter to $650K+ in Downtown Summerlin area. Shopping and dining,
+                    Rechat&apos;s Centennial Hills median was $470,000 in Nov. 2026; Summerlin West averaged $947,800 over 12 months. Shopping and dining,
                     walkable amenities, Red Rock views.
                   </p>
                 </div>
@@ -133,7 +133,7 @@ export default function MoveUpSellerPage() {
                 <div className="flex-grow">
                   <h3 className="font-bold text-slate-900 mb-1">Green Valley → MacDonald Ranch</h3>
                   <p className="text-slate-600 text-sm">
-                    Move from Green Valley ($520K) to luxury Henderson ($800K+).
+                    Green Valley averaged $545,400 over the 12 months to Nov. 2026 (Rechat).
                     Larger lots, custom features, mountain views.
                   </p>
                 </div>
@@ -149,7 +149,7 @@ export default function MoveUpSellerPage() {
                 <div className="flex-grow">
                   <h3 className="font-bold text-slate-900 mb-1">Inspirada → Southern Highlands</h3>
                   <p className="text-slate-600 text-sm">
-                    Graduate from master-planned ($525K) to golf community luxury ($750K+).
+                    Inspirada averaged $586,200 over the 12 months to Nov. 2026; Southern Highlands $1.07M (Rechat).
                     Country club lifestyle, guard-gated options.
                   </p>
                 </div>
@@ -356,7 +356,7 @@ export default function MoveUpSellerPage() {
               {[
                 {
                   q: "How much equity do I need to move up?",
-                  a: "Most move-up buyers have 20-40% equity in their current home. If you purchased between 2015-2021, Las Vegas appreciation means you likely have $100,000-$250,000+ in equity. Dr. Jan provides free equity analysis to show exactly what you have to work with.",
+                  a: "It depends on what you paid, what you owe and what your home would sell for today. Dr. Jan provides free equity analysis to show exactly what you have to work with.",
                 },
                 {
                   q: "What if I can't find a new home before selling?",
@@ -409,6 +409,7 @@ export default function MoveUpSellerPage() {
             </div>
           </section>
         </div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

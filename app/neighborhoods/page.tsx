@@ -5,7 +5,7 @@ import { realscoutRange } from "@/lib/realscout-ranges";
 import Link from "next/link";
 import { MapPin, Phone, Home, GraduationCap } from "lucide-react";
 import type { Metadata } from "next";
-import { areaMarket, areaMoney } from "@/lib/area-market";
+import { areaMarket, areaPriceTag } from "@/lib/area-market";
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
 import AgentPhoto from "@/components/AgentPhoto";
 import PageIllustration from "@/components/PageIllustration";
@@ -38,7 +38,7 @@ const neighborhoods = [
   {
     name: "Summerlin",
     slug: "summerlin",
-    medianPrice: areaMoney(areaMarket["summerlin"].median),
+    medianPrice: areaPriceTag("summerlin"),
     priceChange: areaMarket["summerlin"].yoy,
     description: "Premier master-planned community with parks, trails, and village amenities",
     highlights: ["150+ Parks", "Trail network", "Red Rock Views", "Downtown Summerlin"],
@@ -47,7 +47,7 @@ const neighborhoods = [
   {
     name: "Henderson",
     slug: "henderson",
-    medianPrice: areaMoney(areaMarket["henderson"].median),
+    medianPrice: areaPriceTag("henderson"),
     priceChange: areaMarket["henderson"].yoy,
     description: "Nevada's second-largest city with master-planned neighborhoods and lake access",
     highlights: ["Lake Las Vegas", "Green Valley", "Parks", "Shopping districts"],
@@ -56,7 +56,7 @@ const neighborhoods = [
   {
     name: "Green Valley",
     slug: "green-valley",
-    medianPrice: areaMoney(areaMarket["green-valley"].median),
+    medianPrice: areaPriceTag("green-valley"),
     priceChange: areaMarket["green-valley"].yoy,
     description: "Henderson community with mature landscaping, golf, and trails",
     highlights: ["Golf Courses", "Walking Trails", "The District", "Mature Trees"],
@@ -65,7 +65,7 @@ const neighborhoods = [
   {
     name: "The Ridges",
     slug: "the-ridges",
-    medianPrice: areaMoney(areaMarket["the-ridges"].median),
+    medianPrice: areaPriceTag("the-ridges"),
     priceChange: areaMarket["the-ridges"].yoy,
     description: "Ultra-luxury guard-gated community with custom estates and golf",
     highlights: ["Guard-Gated", "Custom Estates", "Amara Golf Club (private)", "Strip Views"],
@@ -74,7 +74,7 @@ const neighborhoods = [
   {
     name: "Southern Highlands",
     slug: "southern-highlands",
-    medianPrice: areaMoney(areaMarket["southern-highlands"].median),
+    medianPrice: areaPriceTag("southern-highlands"),
     priceChange: areaMarket["southern-highlands"].yoy,
     description: "Master-planned luxury community with championship golf and mountain views",
     highlights: ["Golf Community", "Guard-Gated", "Mountain Views", "Luxury Amenities"],
@@ -83,7 +83,7 @@ const neighborhoods = [
   {
     name: "North Las Vegas",
     slug: "north-las-vegas",
-    medianPrice: areaMoney(areaMarket["north-las-vegas"].median),
+    medianPrice: areaPriceTag("north-las-vegas"),
     priceChange: areaMarket["north-las-vegas"].yoy,
     description: "Growing area with new construction and entry-level price points",
     highlights: ["New Construction", "Affordable", "Growing Area", "Parks"],
@@ -92,7 +92,7 @@ const neighborhoods = [
   {
     name: "Skye Canyon",
     slug: "skye-canyon",
-    medianPrice: areaMoney(areaMarket["skye-canyon"].median),
+    medianPrice: areaPriceTag("skye-canyon"),
     priceChange: areaMarket["skye-canyon"].yoy,
     description: "Newer master-planned community in northwest Las Vegas with mountain views",
     highlights: ["New Homes", "Mountain Views", "Skye Center", "Trail network"],
@@ -101,7 +101,7 @@ const neighborhoods = [
   {
     name: "Centennial Hills",
     slug: "centennial-hills",
-    medianPrice: areaMoney(areaMarket["centennial-hills"].median),
+    medianPrice: areaPriceTag("centennial-hills"),
     priceChange: areaMarket["centennial-hills"].yoy,
     description: "Northwest Las Vegas community with mountain proximity and parks",
     highlights: ["Mountain Access", "Parks", "Shopping", "Trails"],
@@ -110,7 +110,7 @@ const neighborhoods = [
   {
     name: "Inspirada",
     slug: "inspirada",
-    medianPrice: areaMoney(areaMarket["inspirada"].median),
+    medianPrice: areaPriceTag("inspirada"),
     priceChange: areaMarket["inspirada"].yoy,
     description: "Henderson master-planned community with resort-style pools and modern homes",
     highlights: ["Resort Pools", "Walking Trails", "New Construction", "Parks"],
@@ -119,7 +119,7 @@ const neighborhoods = [
   {
     name: "Mountains Edge",
     slug: "mountains-edge",
-    medianPrice: areaMoney(areaMarket["mountains-edge"].median),
+    medianPrice: areaPriceTag("mountains-edge"),
     priceChange: areaMarket["mountains-edge"].yoy,
     description: "Southwest Las Vegas master-planned community with mountain views and parks",
     highlights: ["Mountain Views", "Parks", "Growing Area", "Affordable Luxury"],
@@ -190,6 +190,11 @@ export default function NeighborhoodsPage() {
                 </Link>
               ))}
             </div>
+            <p className="mt-6 text-center text-xs text-slate-500">
+              Prices: Rechat market data, all home types, read December 26, 2026. Larger areas show the November 2026
+              median and change from November 2025; smaller areas show the 12-month average. The Summerlin card uses
+              Rechat&apos;s Summerlin West area, the western part of Summerlin where Grand Park sits.
+            </p>
           </section>
 
           {/* Expert Quote */}
@@ -256,6 +261,7 @@ export default function NeighborhoodsPage() {
             </a>
           </section>
         </div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

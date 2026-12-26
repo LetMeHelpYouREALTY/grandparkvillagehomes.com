@@ -32,7 +32,7 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "What is the current median home price in Inspirada?",
+      name: "What do homes sell for in Inspirada?",
       acceptedAnswer: {
         "@type": "Answer",
         text: areaFaq("inspirada"),
@@ -238,7 +238,7 @@ export default function InspiradaPage() {
                 <div className="bg-green-50 border border-green-200 rounded-xl p-6">
                   <h5 className="font-bold text-slate-900 mb-3">Active Living Amenities</h5>
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li>• 10+ miles of walking/biking trails</li>
+                    <li>• Walking and biking trails</li>
                     <li>• Multiple neighborhood parks</li>
                     <li>• Tennis and pickleball courts</li>
                     <li>• Basketball courts</li>
@@ -253,19 +253,20 @@ export default function InspiradaPage() {
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <div className="grid md:grid-cols-2 gap-4">
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li><strong>Toll Brothers:</strong> Premium homes $600K-$750K. Known for quality and upgrades.</li>
-                    <li><strong>Beazer Homes:</strong> Mid-range to premium $500K-$650K. Energy-efficient designs.</li>
-                    <li><strong>Lennar:</strong> Entry to mid-range $450K-$580K. "Everything's Included" packages.</li>
+                    <li><strong>Toll Brothers:</strong> Premium homes. Known for quality and upgrades.</li>
+                    <li><strong>Beazer Homes:</strong> Mid-range to premium. Energy-efficient designs.</li>
+                    <li><strong>Lennar:</strong> Entry to mid-range. "Everything's Included" packages.</li>
                   </ul>
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li><strong>Woodside Homes:</strong> Mid-range $480K-$620K. Strong value proposition.</li>
-                    <li><strong>Richmond American:</strong> Entry to mid-range $450K-$550K. Personalization options.</li>
-                    <li><strong>Century Communities:</strong> Affordable entry $420K-$500K. Modern designs.</li>
+                    <li><strong>Woodside Homes:</strong> Mid-range. Strong value proposition.</li>
+                    <li><strong>Richmond American:</strong> Entry to mid-range. Personalization options.</li>
+                    <li><strong>Century Communities:</strong> Affordable entry. Modern designs.</li>
                   </ul>
                 </div>
               </div>
 
               <p className="mt-8">{areaSummary("inspirada")}</p>
+              <p className="mt-2 text-sm text-slate-500">Last updated December 26, 2026</p>
               <p>
                 Choosing <strong>Dr. Jan Duffy</strong> for your Inspirada purchase
                 means working with an agent who understands the community's various neighborhoods, which
@@ -303,7 +304,7 @@ export default function InspiradaPage() {
             <div className="space-y-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What is the current median home price in Inspirada?
+                  What do homes sell for in Inspirada?
                 </h3>
                 <p className="text-slate-600">{areaFaq("inspirada")}</p>
               </div>
@@ -359,7 +360,7 @@ export default function InspiradaPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

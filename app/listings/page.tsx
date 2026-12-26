@@ -16,7 +16,7 @@ import MarketStatsBlock, {
   valleyStats,
   valleySource,
 } from "@/components/MarketStatsBlock";
-import { areaMarket, areaMoney } from "@/lib/area-market";
+import { areaMarket, areaPriceTag } from "@/lib/area-market";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
 import AgentPhoto from "@/components/AgentPhoto";
@@ -60,89 +60,81 @@ const popularSearches = [
   {
     name: "Summerlin Homes",
     href: "/neighborhoods/summerlin",
-    count: "1,200+",
   },
   {
     name: "Henderson Properties",
     href: "/neighborhoods/henderson",
-    count: "980+",
   },
-  { name: "Green Valley", href: "/neighborhoods/green-valley", count: "450+" },
+  { name: "Green Valley", href: "/neighborhoods/green-valley" },
   {
     name: "The Ridges Luxury",
     href: "/neighborhoods/the-ridges",
-    count: "85+",
   },
-  { name: "55+ Communities", href: "/55-plus-communities", count: "320+" },
-  { name: "New Construction", href: "/new-construction", count: "600+" },
+  { name: "55+ Communities", href: "/55-plus-communities" },
+  { name: "New Construction", href: "/new-construction" },
 ];
 
 const priceRanges = [
   {
     range: "Under $400K",
     description: "Starter homes, condos, townhomes",
-    count: "1,500+",
   },
   {
     range: "$400K - $600K",
     description: "Single-family homes, resale and new builds",
-    count: "2,100+",
   },
   {
     range: "$600K - $1M",
     description: "Premium locations, larger homes",
-    count: "1,200+",
   },
   {
     range: "$1M - $2M",
     description: "Luxury homes, guard-gated communities",
-    count: "450+",
   },
   {
     range: "$2M+",
     description: "Ultra-luxury estates, custom builds",
-    count: "180+",
   },
 ];
 
 const neighborhoods = [
   {
     name: "Summerlin",
-    description: "Master-planned community with Red Rock views and 150+ parks",
-    medianPrice: areaMoney(areaMarket["summerlin"].median),
+    description: "Master-planned community beside Red Rock Canyon with 300+ parks (figures: Rechat's Summerlin West area)",
+    medianPrice: areaPriceTag("summerlin"),
     daysOnMarket: areaMarket["summerlin"].dom,
   },
   {
     name: "Henderson",
     description:
       "Nevada's second-largest city with master-planned communities and parks",
-    medianPrice: areaMoney(areaMarket["henderson"].median),
+    medianPrice: areaPriceTag("henderson"),
     daysOnMarket: areaMarket["henderson"].dom,
   },
   {
     name: "Green Valley",
     description: "Henderson community with mature landscaping and golf courses",
-    medianPrice: areaMoney(areaMarket["green-valley"].median),
+    medianPrice: areaPriceTag("green-valley"),
     daysOnMarket: areaMarket["green-valley"].dom,
   },
   {
     name: "Southern Highlands",
     description:
       "Guard-gated luxury community with championship golf and mountain views",
-    medianPrice: areaMoney(areaMarket["southern-highlands"].median),
+    medianPrice: areaPriceTag("southern-highlands"),
     daysOnMarket: areaMarket["southern-highlands"].dom,
   },
   {
     name: "North Las Vegas",
     description: "Affordable new construction and growing infrastructure",
-    medianPrice: areaMoney(areaMarket["north-las-vegas"].median),
+    medianPrice: areaPriceTag("north-las-vegas"),
     daysOnMarket: areaMarket["north-las-vegas"].dom,
   },
   {
     name: "Skye Canyon",
     description:
       "Newer master-planned community with modern amenities and mountain access",
-    medianPrice: areaMoney(areaMarket["skye-canyon"].median),
+    medianPrice: areaPriceTag("skye-canyon"),
     daysOnMarket: areaMarket["skye-canyon"].dom,
   },
 ];
@@ -232,9 +224,6 @@ export default function ListingsPage() {
                     <h3 className="font-bold text-slate-900 group-hover:text-blue-600">
                       {search.name}
                     </h3>
-                    <span className="text-sm text-slate-500">
-                      {search.count} listings
-                    </span>
                   </div>
                   <ArrowRight className="h-5 w-5 text-slate-400 group-hover:text-blue-600" />
                 </Link>
@@ -248,11 +237,9 @@ export default function ListingsPage() {
               Las Vegas Home Price Guide
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              The Las Vegas real estate market offers exceptional value compared
-              to California and other western states. With no state income tax
-              and housing prices 40-60% lower than coastal cities, your dollar
-              stretches further in Southern Nevada. Here's what you can expect
-              at different price points in today's market.
+              Nevada has no state income tax, and the Las Vegas Valley single-family
+              median was $476,000 in November 2026 (Las Vegas REALTORS). Here is
+              what each price band usually buys.
             </p>
             <div className="space-y-4">
               {priceRanges.map((price, _index) => (
@@ -271,9 +258,6 @@ export default function ListingsPage() {
                       </p>
                     </div>
                   </div>
-                  <span className="text-blue-600 font-semibold">
-                    {price.count} homes
-                  </span>
                 </div>
               ))}
             </div>
@@ -307,7 +291,7 @@ export default function ListingsPage() {
                   </p>
                   <div className="flex justify-between text-sm">
                     <span className="text-slate-500">
-                      Median:{" "}
+                      Price:{" "}
                       <strong className="text-slate-900">
                         {neighborhood.medianPrice}
                       </strong>
@@ -324,6 +308,10 @@ export default function ListingsPage() {
                 </div>
               ))}
             </div>
+            <p className="mt-4 text-center text-xs text-slate-500">
+              Source: Rechat market data, all home types. Larger areas show the November 2026 median; smaller areas show
+              the average over December 2025 to November 2026. DOM = days on market.
+            </p>
             <div className="text-center mt-8">
               <Link
                 href="/neighborhoods"
@@ -585,7 +573,7 @@ export default function ListingsPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Market figures updated December 2026
+          Last updated December 26, 2026
         </div>
       </main>
       <Footer />

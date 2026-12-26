@@ -39,8 +39,8 @@ const reportSchema = {
   about: { "@id": `${siteConfig.url}/neighborhoods/grand-park#place` },
 };
 
-const rows = m.collections.map((c) => ({ ...c, psf: perSqft(c.priceFrom, c.sqftLow) }));
-const qmi = m.quickMoveIn;
+const rows = m.collections.map((c) => ({ ...c, psf: c.exact ? perSqft(c.priceFrom, c.sqftLow) : null }));
+const z = m.zipStats;
 
 export default function GrandParkMarketReportPage() {
   return (
@@ -62,7 +62,7 @@ export default function GrandParkMarketReportPage() {
           <PageIllustration scene="market" label="Illustration of a skyline with rising price bars" />
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-block bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
-              Updated {m.month}
+              Last updated {longDate(m.updated)}
             </div>
             <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
               Grand Park Village Market Report — {m.month}
@@ -80,8 +80,8 @@ export default function GrandParkMarketReportPage() {
               {[
                 { value: "$400Ks", label: "Lowest builder prices", note: lowest.name },
                 { value: "~$1.9M", label: "Top collection, from", note: highest.name },
-                { value: String(m.mls.village29Listed), label: "Listed on the MLS (Village 29)", note: `${usd(m.mls.village29Low)}–${usd(m.mls.village29High)}, ${m.mls.village29AsOf}` },
-                { value: `${m.mls.zipMedianDom} days`, label: "Median days on market", note: `ZIP ${m.zip}, ${longDate(m.mls.zipAsOf)}` },
+                { value: usd(z.novMedian), label: `ZIP ${m.zip} median sale, Nov. 2026`, note: `${z.novYoY} vs. ${usd(z.novMedianYearAgo)} in Nov. 2025; ${z.novSold} sales` },
+                { value: `${z.novDom} days`, label: `ZIP ${m.zip} median days on market`, note: `November 2026; ${z.novActive} homes listed` },
               ].map((s) => (
                 <div key={s.label} className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
                   <p className="text-3xl font-bold text-slate-900">{s.value}</p>
@@ -95,7 +95,8 @@ export default function GrandParkMarketReportPage() {
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-2">Every Grand Park Collection</h2>
             <p className="text-slate-600 mb-6">
-              Builder &quot;from&quot; prices, lowest to highest. Price per square foot uses the starting price and the smallest plan.
+              Builder &quot;from&quot; prices, lowest to highest, each with the page and day it was read. Price per square foot
+              uses the starting price and the smallest plan, and is shown only where the builder lists an exact price.
             </p>
             <div className="overflow-x-auto rounded-xl border border-slate-200">
               <table className="w-full text-left text-sm">
@@ -118,7 +119,7 @@ export default function GrandParkMarketReportPage() {
                       <td className="px-4 py-3">{r.homeType}</td>
                       <td className="px-4 py-3">{r.sqftLow.toLocaleString()}–{r.sqftHigh.toLocaleString()}</td>
                       <td className="px-4 py-3">{r.priceNote}</td>
-                      <td className="px-4 py-3">${r.psf}</td>
+                      <td className="px-4 py-3">{r.psf ? `$${r.psf}` : "—"}</td>
                       <td className="px-4 py-3 text-slate-500">{r.source}</td>
                     </tr>
                   ))}
@@ -137,18 +138,21 @@ export default function GrandParkMarketReportPage() {
                   $400,000s. Lennar&apos;s Fairview single-story homes run from just under $1.9 million to nearly $2 million.
                 </p>
                 <p>
-                  <strong>Base price is not the final price.</strong> At Arcadia, a finished Pinyon on Homesite 37
-                  lists at {usd(1749950)}, about 14% above the plan&apos;s {usd(1534990)} base (SHAWOOD, Dec. 9, 2026). Glenrock has three quick move-in
-                  homes, including {qmi.label}, {qmi.sqft.toLocaleString()} square feet, at {usd(qmi.price)}. Budget for lot
-                  premiums and options before you visit a sales office.
+                  <strong>Base price is not the final price.</strong> Builders list a base price for each plan; the lot
+                  premium and the options you choose are added on top. At Edgewood, Tri Pointe lists only move-in-ready
+                  homes now, from $889,800 for a 1,995-square-foot plan (tripointehomes.com, read Dec. 26, 2026). Ask each
+                  sales office for the lot premium on the homesite you like before you compare prices.
                 </p>
                 <p>
-                  <strong>Grand Park sits around its ZIP&apos;s middle.</strong> The median list price across ZIP {m.zip} is{" "}
-                  {usd(m.mls.zipMedianList)}, with a median {m.mls.zipMedianDom} days on market (as of {longDate(m.mls.zipAsOf)}).
+                  <strong>How resales in the ZIP are doing.</strong> Across ZIP {m.zip}, {z.twelveSold} homes sold in the
+                  12 months to November 2026 at an average of {usd(z.twelveAverage)}, about ${z.twelvePricePerSqft} a square
+                  foot, and took {z.twelveDom} days on average to sell. In November, sellers got {z.novSaleToList} of their
+                  list price on average ({z.source}). The ZIP covers more than Grand Park, so use these as a backdrop, not a
+                  price for a Grand Park home.
                 </p>
                 <p>
-                  <strong>Neighborhoods are selling out.</strong> Summerlin lists Edgewood, Alton, Caldwell Park, and Arcadia
-                  among neighborhoods reaching their final homes.
+                  <strong>Some neighborhoods are on their last homes.</strong> Summerlin listed Edgewood, Alton, Caldwell
+                  Park and Arcadia among neighborhoods reaching final inventory (summerlin.com, Sept. 14, 2026).
                 </p>
               </div>
             </div>
@@ -158,10 +162,14 @@ export default function GrandParkMarketReportPage() {
             <h2 className="text-2xl font-bold text-slate-900 mb-4">Sources</h2>
             <ul className="space-y-2 text-slate-600">
               {m.sources.map((s) => (
-                <li key={s.url}>
-                  <a href={s.url} className="text-blue-600 hover:underline" rel="noopener" target="_blank">
-                    {s.label}
-                  </a>{" "}
+                <li key={s.label}>
+                  {s.url ? (
+                    <a href={s.url} className="text-blue-600 hover:underline" rel="noopener" target="_blank">
+                      {s.label}
+                    </a>
+                  ) : (
+                    s.label
+                  )}{" "}
                   — checked {s.checked}
                 </li>
               ))}

@@ -1,4 +1,4 @@
-import { areaMarket, areaMoney } from "@/lib/area-market";
+import { areaPriceTag } from "@/lib/area-market";
 // Site Configuration - Grand Park Village Homes
 
 export const siteConfig = {
@@ -52,7 +52,7 @@ export const neighborhoods = [
     slug: "grand-park",
     description:
       "One of Summerlin's newest villages, in West Summerlin, new construction from the $400,000s to nearly $2 million",
-    medianPrice: "$830K ZIP 89138 median list",
+    medianPrice: "$730,000 ZIP 89138 median sale (Nov. 2026)",
     highlights: [
       "90+ acre park",
       "Glenrock",
@@ -63,11 +63,11 @@ export const neighborhoods = [
   {
     name: "Summerlin",
     slug: "summerlin",
-    description: "Master-planned community with 150+ parks and a trail system",
-    medianPrice: areaMoney(areaMarket["summerlin"].median),
+    description: "Master-planned community with 300+ parks and 200+ miles of trails",
+    medianPrice: areaPriceTag("summerlin"),
     highlights: [
       "Red Rock views",
-      "150+ parks",
+      "300+ parks",
       "Trail system",
       "Golf courses",
     ],
@@ -77,7 +77,7 @@ export const neighborhoods = [
     slug: "henderson",
     description:
       "Nevada's second-largest city with master-planned communities and lake access",
-    medianPrice: areaMoney(areaMarket["henderson"].median),
+    medianPrice: areaPriceTag("henderson"),
     highlights: [
       "Lake Las Vegas",
       "Green Valley",
@@ -89,14 +89,14 @@ export const neighborhoods = [
     name: "Green Valley",
     slug: "green-valley",
     description: "Henderson master-planned community with mature landscaping",
-    medianPrice: areaMoney(areaMarket["green-valley"].median),
+    medianPrice: areaPriceTag("green-valley"),
     highlights: ["Golf courses", "Walking trails", "Shopping", "Parks"],
   },
   {
     name: "The Ridges",
     slug: "the-ridges",
     description: "Ultra-luxury guard-gated community in Summerlin",
-    medianPrice: areaMoney(areaMarket["the-ridges"].median),
+    medianPrice: areaPriceTag("the-ridges"),
     highlights: [
       "Guard-gated",
       "Custom estates",
@@ -108,7 +108,7 @@ export const neighborhoods = [
     name: "Southern Highlands",
     slug: "southern-highlands",
     description: "Master-planned luxury community with championship golf",
-    medianPrice: areaMoney(areaMarket["southern-highlands"].median),
+    medianPrice: areaPriceTag("southern-highlands"),
     highlights: [
       "Golf community",
       "Guard-gated",
@@ -120,7 +120,7 @@ export const neighborhoods = [
     name: "North Las Vegas",
     slug: "north-las-vegas",
     description: "Rapidly growing area with affordable new construction",
-    medianPrice: areaMoney(areaMarket["north-las-vegas"].median),
+    medianPrice: areaPriceTag("north-las-vegas"),
     highlights: [
       "New construction",
       "Affordable",
@@ -132,7 +132,7 @@ export const neighborhoods = [
     name: "Skye Canyon",
     slug: "skye-canyon",
     description: "Newer master-planned community in northwest Las Vegas",
-    medianPrice: areaMoney(areaMarket["skye-canyon"].median),
+    medianPrice: areaPriceTag("skye-canyon"),
     highlights: [
       "New homes",
       "Mountain views",
@@ -144,14 +144,14 @@ export const neighborhoods = [
     name: "Centennial Hills",
     slug: "centennial-hills",
     description: "Northwest Las Vegas community with mountain proximity",
-    medianPrice: areaMoney(areaMarket["centennial-hills"].median),
+    medianPrice: areaPriceTag("centennial-hills"),
     highlights: ["Mountain access", "Parks", "Shopping", "Floyd Lamb Park"],
   },
   {
     name: "Inspirada",
     slug: "inspirada",
     description: "Henderson master-planned community with resort-style living",
-    medianPrice: areaMoney(areaMarket["inspirada"].median),
+    medianPrice: areaPriceTag("inspirada"),
     highlights: [
       "Resort pools",
       "Walking trails",
@@ -163,7 +163,7 @@ export const neighborhoods = [
     name: "Mountains Edge",
     slug: "mountains-edge",
     description: "Southwest Las Vegas master-planned community",
-    medianPrice: areaMoney(areaMarket["mountains-edge"].median),
+    medianPrice: areaPriceTag("mountains-edge"),
     highlights: [
       "Mountain views",
       "Parks",

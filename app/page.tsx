@@ -1,18 +1,11 @@
 import Navbar from "@/components/layouts/Navbar";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
-import WhyChooseUs from "@/components/sections/WhyChooseUs";
 import FAQSection from "@/components/sections/FAQSection";
 import Footer from "@/components/layouts/Footer";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
-import {
-  Phone,
-  Home as HomeIcon,
-  TrendingUp,
-  MapPin,
-  Users,
-} from "lucide-react";
+import { Phone } from "lucide-react";
 import { grandParkImages } from "@/lib/grand-park-media";
 import { DrJanPortrait } from "@/components/brand/DrJanPortrait";
 import { headers } from "next/headers";
@@ -21,6 +14,7 @@ import { getPageDomainConfig } from "@/lib/get-domain-config";
 import { getFaqsForDomain } from "@/lib/faq-config";
 import { realscoutRange } from "@/lib/realscout-ranges";
 import { vegasMarket as v } from "@/lib/vegas-market";
+import { grandParkMarket as gp } from "@/lib/grand-park-market";
 import { usd } from "@/lib/format";
 import { agentInfo, siteConfig } from "@/lib/site-config";
 import { GRAND_PARK_AREA_SERVED } from "@/lib/schema";
@@ -171,168 +165,227 @@ export default async function Home() {
             </div>
           </div>
         </section>
-        <RealScoutListings {...realscoutRange("/")} />
+        <RealScoutListings
+          {...realscoutRange("/")}
+          title="Homes for Sale Now"
+        />
 
-        {/* Value Proposition */}
-        <section className="py-16 md:py-20 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
-                Why Work With Dr. Jan Duffy?
-              </h2>
-              <p className="text-lg text-slate-600">
-                A career licensed since 2008 and one agent from first call to
-                closing.
-              </p>
-            </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+        {/* Grand Park at a glance — every fact from summerlin.com */}
+        <section className="py-16 md:py-20 bg-white" aria-labelledby="glance-heading">
+          <div className="container mx-auto px-4 max-w-6xl">
+            <h2 id="glance-heading" className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+              Grand Park Village at a Glance
+            </h2>
+            <p className="text-lg text-slate-600 max-w-3xl mb-10">
+              Grand Park is one of Summerlin&apos;s newest villages, on high ground west of the 215 Beltway and north of
+              Far Hills Avenue, with views back over the Las Vegas Valley. It takes its name from the park at its center.
+            </p>
+            <dl className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {[
-                {
-                  icon: MapPin,
-                  title: "Grand Park & Summerlin West",
-                  desc: "Builder contracts, lot premiums, and incentives across Grand Park's collections",
-                },
-                {
-                  icon: Users,
-                  title: "500+ Clients Served",
-                  desc: "Buyers and sellers across the Las Vegas Valley",
-                },
-                {
-                  icon: TrendingUp,
-                  title: "$127M+ Sold",
-                  desc: "Licensed since 2008",
-                },
-                {
-                  icon: HomeIcon,
-                  title: "Full Service",
-                  desc: "Buying, selling, 55+, luxury, investment — one expert handles it all",
-                },
-              ].map(({ icon: Icon, title, desc }) => (
-                <div key={title} className="text-center p-6">
-                  <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                    <Icon className="h-8 w-8 text-blue-600" />
-                  </div>
-                  <h3 className="font-bold text-lg mb-2">{title}</h3>
-                  <p className="text-slate-600 text-sm">{desc}</p>
+                { term: "Neighborhoods", value: `${gp.neighborhoods}`, note: "with more than 70 floor plans" },
+                { term: "Home sizes", value: `${gp.sqftRange} sq ft`, note: "townhomes, paired homes and houses" },
+                { term: "Builder prices", value: "$400Ks to ~$2M", note: "base prices before lot premiums and options" },
+                { term: "ZIP code", value: gp.zip, note: "Las Vegas, Clark County" },
+              ].map((f) => (
+                <div key={f.term} className="rounded-xl border border-slate-200 p-6">
+                  <dt className="text-sm font-semibold uppercase tracking-wide text-slate-500">{f.term}</dt>
+                  <dd className="mt-2 text-2xl font-bold text-slate-900">{f.value}</dd>
+                  <dd className="mt-1 text-sm text-slate-600">{f.note}</dd>
                 </div>
               ))}
-            </div>
+            </dl>
+            <p className="mt-6 text-xs text-slate-500">
+              Sources: summerlin.com, &ldquo;Summerlin&rsquo;s Grand Park Village Teeming with New Home Options&rdquo;
+              (Oct. 13, 2026) and &ldquo;Where Holiday Magic Happens&rdquo; (Nov. 30, 2026), read December 26, 2026. The
+              ZIP code is from Taylor Morrison&apos;s Ashland address. Schools are assigned by address; check zoning with
+              CCSD for any home you consider.
+            </p>
           </div>
         </section>
 
-        {
-          <section className="py-16 md:py-20 bg-slate-50">
-            <div className="container mx-auto px-4 max-w-6xl">
-              <div className="mb-6">
-                <img
-                  src={grandParkImages.logo}
-                  alt="Grand Park Village Homes"
-                  width={440}
-                  height={88}
-                  className="h-14 w-auto"
-                />
-              </div>
-              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
-                Homes Around a 90-Acre Park
-              </h2>
-              <p className="text-lg text-slate-600 max-w-3xl mb-8">
-                One of Summerlin’s newest villages, west of the 215 Beltway.
-                Townhomes and single-family homes run from the $400,000s to
-                nearly $2 million.
-              </p>
-              <div className="mb-8 grid gap-4 md:grid-cols-3">
-                <div className="relative h-56 overflow-hidden rounded-2xl md:h-72">
-                  <Image
-                    src={grandParkImages.park}
-                    alt="Illustration of a large community park with sports courts and a splash pad"
-                    fill
-                    sizes="(max-width: 768px) 100vw, 33vw"
-                    className="object-cover"
-                  />
-                  <span className="absolute bottom-2 right-3 rounded bg-black/40 px-2 py-0.5 text-[11px] font-medium text-white/90">
-                    Illustration
-                  </span>
-                </div>
-                <div className="relative h-56 overflow-hidden rounded-2xl md:h-72">
-                  <Image
-                    src={grandParkImages.singleFamily}
-                    alt="Illustration of a modern single-story desert home"
-                    fill
-                    sizes="(max-width: 768px) 100vw, 33vw"
-                    className="object-cover"
-                  />
-                  <span className="absolute bottom-2 right-3 rounded bg-black/40 px-2 py-0.5 text-[11px] font-medium text-white/90">
-                    Illustration
-                  </span>
-                </div>
-                <div className="relative h-56 overflow-hidden rounded-2xl md:h-72">
-                  <Image
-                    src={grandParkImages.townhomes}
-                    alt="Illustration of modern two-story townhomes"
-                    fill
-                    sizes="(max-width: 768px) 100vw, 33vw"
-                    className="object-cover"
-                  />
-                  <span className="absolute bottom-2 right-3 rounded bg-black/40 px-2 py-0.5 text-[11px] font-medium text-white/90">
-                    Illustration
-                  </span>
-                </div>
-              </div>
-              <Link
-                href="/neighborhoods/grand-park"
-                className="inline-flex bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-semibold"
-              >
-                View Grand Park Village Homes
-              </Link>
+        {/* The park: open now vs planned */}
+        <section className="py-16 md:py-20 bg-slate-50" aria-labelledby="park-heading">
+          <div className="container mx-auto px-4 max-w-6xl">
+            <div className="mb-6">
+              <img
+                src={grandParkImages.logo}
+                alt="Grand Park Village Homes"
+                width={440}
+                height={88}
+                className="h-14 w-auto"
+              />
             </div>
-          </section>
-        }
-
-        {/* Market Stats */}
-        <section className="py-16 bg-slate-900 text-white">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-10">
-              <h2 className="text-3xl font-bold mb-3">
-                Las Vegas Real Estate Market
-              </h2>
-              <p className="text-slate-400">
-                Las Vegas REALTORS, {v.month} · checked {v.updated}
-              </p>
-            </div>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+            <h2 id="park-heading" className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+              The Park: What&apos;s Open and What&apos;s Planned
+            </h2>
+            <p className="text-lg text-slate-600 max-w-3xl mb-8">
+              Summerlin plans Grand Park at more than 90 acres, its largest park, built in phases. About 21 acres are
+              open today.
+            </p>
+            <div className="mb-8 grid gap-4 md:grid-cols-3">
               {[
                 {
-                  value: usd(v.lvr.sfMedian),
-                  label: "Single-family median",
-                  sub: `${v.lvr.sfMedianYoY} vs. last year`,
+                  name: "Council Park at Grand Park",
+                  status: "Open · December 2025",
+                  text: "21 acres: baseball fields, pickleball and basketball courts, a splash pad, a playground and adult exercise stations.",
                 },
                 {
-                  value: v.lvr.soldWithin30,
-                  label: "Sold within 30 days",
-                  sub: "",
+                  name: "Terrace Park",
+                  status: "Open · December 2025",
+                  text: "2.6 acres with a play area and pickleball courts.",
                 },
                 {
-                  value: v.lvr.sfNoOffer.toLocaleString(),
-                  label: "Homes with no offer",
-                  sub: v.lvr.sfNoOfferYoY,
+                  name: "Later phases of Grand Park",
+                  status: "Planned · no date published",
+                  text: "The rest of the 90-plus acres. Glenrock also has a planned private park for its own residents.",
                 },
-                {
-                  value: `${v.lvr.monthsSupply}`,
-                  label: "Months of supply",
-                  sub: "",
-                },
+              ].map((p) => (
+                <article key={p.name} className="rounded-xl bg-white border border-slate-200 p-6">
+                  <p className="text-xs font-semibold uppercase tracking-wide text-blue-700">{p.status}</p>
+                  <h3 className="mt-2 text-lg font-bold text-slate-900">{p.name}</h3>
+                  <p className="mt-2 text-sm text-slate-600">{p.text}</p>
+                </article>
+              ))}
+            </div>
+            <div className="mb-8 grid gap-4 md:grid-cols-3">
+              <div className="relative h-56 overflow-hidden rounded-2xl md:h-72">
+                <Image
+                  src={grandParkImages.park}
+                  alt="Illustration of a community park with sports courts and a splash pad"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover"
+                />
+                <span className="absolute bottom-2 right-3 rounded bg-black/40 px-2 py-0.5 text-[11px] font-medium text-white/90">
+                  Illustration
+                </span>
+              </div>
+              <div className="relative h-56 overflow-hidden rounded-2xl md:h-72">
+                <Image
+                  src={grandParkImages.singleFamily}
+                  alt="Illustration of a modern single-story desert home"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover"
+                />
+                <span className="absolute bottom-2 right-3 rounded bg-black/40 px-2 py-0.5 text-[11px] font-medium text-white/90">
+                  Illustration
+                </span>
+              </div>
+              <div className="relative h-56 overflow-hidden rounded-2xl md:h-72">
+                <Image
+                  src={grandParkImages.townhomes}
+                  alt="Illustration of modern two-story townhomes"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover"
+                />
+                <span className="absolute bottom-2 right-3 rounded bg-black/40 px-2 py-0.5 text-[11px] font-medium text-white/90">
+                  Illustration
+                </span>
+              </div>
+            </div>
+            <p className="text-xs text-slate-500 mb-6">
+              Sources: summerlin.com history timeline and articles of Oct. 13 and Nov. 30, 2026, read December 26, 2026.
+            </p>
+            <Link
+              href="/neighborhoods/grand-park/park"
+              className="inline-flex bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-semibold"
+            >
+              Full Park Guide
+            </Link>
+          </div>
+        </section>
+
+        {/* Builders and base prices */}
+        <section className="py-16 md:py-20 bg-white" aria-labelledby="builders-heading">
+          <div className="container mx-auto px-4 max-w-6xl">
+            <h2 id="builders-heading" className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+              Grand Park Builders and Base Prices
+            </h2>
+            <p className="text-lg text-slate-600 max-w-3xl mb-8">
+              Every collection selling in Grand Park, lowest base price first. Lot premiums and options are extra, so the
+              price you pay is usually higher than the base.
+            </p>
+            <div className="overflow-x-auto rounded-xl border border-slate-200">
+              <table className="w-full text-left text-sm">
+                <thead className="bg-slate-50 text-slate-700">
+                  <tr>
+                    <th className="px-4 py-3">Collection</th>
+                    <th className="px-4 py-3">Builder</th>
+                    <th className="px-4 py-3">Home type</th>
+                    <th className="px-4 py-3">Sq ft</th>
+                    <th className="px-4 py-3">Base price</th>
+                    <th className="px-4 py-3">Where we read it</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-200">
+                  {gp.collections.map((c) => (
+                    <tr key={c.name}>
+                      <td className="px-4 py-3 font-semibold text-slate-900">{c.name}</td>
+                      <td className="px-4 py-3">{c.builder}</td>
+                      <td className="px-4 py-3">{c.homeType}</td>
+                      <td className="px-4 py-3 whitespace-nowrap">
+                        {c.sqftLow.toLocaleString()}–{c.sqftHigh.toLocaleString()}
+                      </td>
+                      <td className="px-4 py-3">{c.priceNote}</td>
+                      <td className="px-4 py-3 text-slate-500">{c.source}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-4 text-sm text-slate-600">
+              Builders change prices without notice. Call Dr. Jan before your first sales-office visit so she can be
+              registered as your agent.{" "}
+              <Link href="/neighborhoods/grand-park/market-report" className="text-blue-700 font-medium hover:underline">
+                Grand Park market report
+              </Link>
+            </p>
+          </div>
+        </section>
+
+        {/* ZIP 89138 sales — Rechat */}
+        <section className="py-16 bg-slate-900 text-white" aria-labelledby="sales-heading">
+          <div className="container mx-auto px-4 max-w-5xl">
+            <div className="text-center mb-10">
+              <h2 id="sales-heading" className="text-3xl font-bold mb-3">
+                Home Sales in ZIP {gp.zip}, November 2026
+              </h2>
+              <p className="text-slate-300 max-w-3xl mx-auto">
+                Rechat has no Grand Park area of its own, so these figures cover the whole ZIP code, which includes
+                Grand Park and other western Summerlin neighborhoods. All home types, resale and new.
+              </p>
+            </div>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+              {[
+                { value: usd(gp.zipStats.novMedian), label: "Median sale price", sub: `${gp.zipStats.novYoY} vs. Nov. 2025` },
+                { value: String(gp.zipStats.novSold), label: "Homes sold", sub: "November 2026" },
+                { value: `${gp.zipStats.novDom} days`, label: "Median days on market", sub: "November 2026" },
+                { value: String(gp.zipStats.novActive), label: "Homes listed for sale", sub: "end of November" },
               ].map(({ value, label, sub }) => (
                 <div key={label} className="text-center">
-                  <div className="text-4xl font-bold text-blue-400 mb-1">
-                    {value}
-                  </div>
+                  <div className="text-4xl font-bold text-blue-400 mb-1">{value}</div>
                   <div className="text-slate-300 text-sm">{label}</div>
-                  {sub && (
-                    <div className="text-green-400 text-xs mt-1">{sub}</div>
-                  )}
+                  <div className="text-slate-400 text-xs mt-1">{sub}</div>
                 </div>
               ))}
             </div>
+            <p className="mt-8 text-center text-slate-300">
+              Over the 12 months to November 2026, {gp.zipStats.twelveSold} homes sold in the ZIP at an average of{" "}
+              {usd(gp.zipStats.twelveAverage)}, about ${gp.zipStats.twelvePricePerSqft} a square foot.
+            </p>
+            <p className="mt-4 text-center text-xs text-slate-400">
+              Source: Rechat market data, ZIP {gp.zip}, November 2026 and December 2025 to November 2026.
+            </p>
+            <p className="mt-6 text-center text-sm text-slate-300">
+              For comparison, the Las Vegas Valley single-family median was {usd(v.lvr.sfMedian)} in {v.month}, down{" "}
+              {v.lvr.sfMedianYoY.replace("-", "")} from a year earlier, with nearly {v.lvr.monthsSupply} months of
+              supply.
+            </p>
+            <p className="mt-1 text-center text-xs text-slate-400">
+              Las Vegas Valley, {v.month} · Source: Las Vegas REALTORS®
+            </p>
             <div className="text-center mt-8">
               <Link
                 href="/market-report"
@@ -344,7 +397,36 @@ export default async function Home() {
           </div>
         </section>
 
-        <WhyChooseUs />
+        {/* Summerlin context — summerlin.com and Howard Hughes 2025 annual report */}
+        <section className="py-16 md:py-20 bg-white" aria-labelledby="summerlin-heading">
+          <div className="container mx-auto px-4 max-w-6xl">
+            <h2 id="summerlin-heading" className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+              Grand Park&apos;s Place in Summerlin
+            </h2>
+            <p className="text-lg text-slate-600 max-w-3xl mb-10">
+              Grand Park is one of the newest villages in a master plan that has been building since 1990, on the western
+              edge of the valley beside Red Rock Canyon.
+            </p>
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {[
+                { value: "About 22,500 acres", label: "Summerlin's size, building since 1990" },
+                { value: "About 132,000", label: "people living in Summerlin" },
+                { value: "300+ parks", label: "from pocket parks to Grand Park" },
+                { value: "200+ miles", label: "of trails" },
+                { value: "10 golf courses", label: "across the community" },
+                { value: "1,978 acres", label: "of residential land left to sell at the end of 2025; sell-out projected for 2043" },
+              ].map((f) => (
+                <div key={f.value} className="rounded-xl bg-slate-50 p-6">
+                  <p className="text-2xl font-bold text-slate-900">{f.value}</p>
+                  <p className="mt-1 text-slate-600">{f.label}</p>
+                </div>
+              ))}
+            </div>
+            <p className="mt-6 text-xs text-slate-500">
+              Sources: summerlin.com and Howard Hughes Holdings 2025 annual report.
+            </p>
+          </div>
+        </section>
 
         {/* Domain-Aware FAQ with FAQPage schema already injected above */}
         <FAQSection faqs={faqs} title={faqTitle} subtitle={faqCopy.subtitle} />
@@ -385,6 +467,7 @@ export default async function Home() {
             <p className="mt-6 text-white text-sm">
               Dr. Jan Duffy, REALTOR® | Licensed since 2008
             </p>
+            <p className="mt-2 text-white/80 text-xs">Last updated December 26, 2026</p>
           </div>
         </section>
       </main>

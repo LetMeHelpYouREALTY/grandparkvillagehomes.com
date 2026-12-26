@@ -417,7 +417,7 @@ export default function RelocationPage() {
                 },
                 {
                   q: "What if I have a corporate buyout offer?",
-                  a: "Corporate buyouts typically offer 90-95% of appraised value. Sometimes you can do better selling on the open market. Dr. Jan provides a market analysis so you can compare the buyout to likely market sale proceeds (minus costs).",
+                  a: "A buyout offer may come in below what the open market would pay. Sometimes you can do better selling on the open market. Dr. Jan provides a market analysis so you can compare the buyout to likely market sale proceeds (minus costs).",
                 },
                 {
                   q: "How do I handle showings if I've already left?",
@@ -526,6 +526,7 @@ export default function RelocationPage() {
             </div>
           </section>
         </div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

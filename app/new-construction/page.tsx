@@ -74,7 +74,7 @@ const faqSchema = {
       name: "What builder incentives are currently available?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: `As of December 2026, several builders (including Taylor Morrison and Tri Pointe) offer below-market rates through the builder's lender on select move-in-ready homes, and some offer flex cash or closing credit of up to $50,000 on select homes (Tri Pointe's credit requires its lender and a purchase by Dec. 15); Freddie Mac's 30-year fixed average was ${vegasMarket.rate.thirtyYear.toFixed(2)}% for the week of ${rateDate}. Offers change monthly and the rate programs require the builder's lender; ask that lender for the APR and terms. Dr. Jan tracks current offers across builders.`,
+        text: `As of December 26, 2026, some builders advertise below-market rates through their own lender on select move-in-ready homes, such as Tri Pointe's first-year rate as low as 3.99% (5.702% APR) with a 1-0 buydown on select move-in-ready homes at Aberdeen Collection II (tripointehomes.com, read Dec. 26, 2026); Freddie Mac's 30-year fixed average was ${vegasMarket.rate.thirtyYear.toFixed(2)}% for the week of ${rateDate}. Offers change monthly and the rate programs require the builder's lender; ask that lender for the APR and terms. Dr. Jan tracks current offers across builders.`,
       },
     },
     {
@@ -90,7 +90,7 @@ const faqSchema = {
       name: "Should I use the builder's preferred lender?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Builder lenders often offer significant incentives ($10K-$30K) to use their services. Dr. Jan helps you compare: sometimes the incentive outweighs slightly higher rates, sometimes it doesn't. We ensure you make an informed decision.",
+        text: "Builder lenders often offer incentives to use their services. Dr. Jan helps you compare: sometimes the incentive outweighs slightly higher rates, sometimes it doesn't. We ensure you make an informed decision.",
       },
     },
   ],
@@ -100,7 +100,7 @@ const builders = [
   {
     name: "SHAWOOD at Arcadia",
     segment: "Luxury boutique",
-    priceRange: "From $1.44M",
+    priceRange: "Arcadia: from just under $1.5M (summerlin.com, Nov. 30, 2026)",
     communities: ["Grand Park village, Summerlin West (Arcadia)"],
     currentIncentives:
       "Contact Dr. Jan Duffy for current SHAWOOD incentives and inventory",
@@ -115,7 +115,7 @@ const builders = [
   {
     name: "Toll Brothers",
     segment: "Luxury",
-    priceRange: "$600,000 - $2,500,000+",
+    priceRange: "Glenrock: from $1,412,995 (tollbrothers.com, Dec. 26, 2026)",
     communities: [
       "Summerlin (Mesa Ridge, Reverence)",
       "Henderson (Inspirada, Lake Las Vegas)",
@@ -133,7 +133,7 @@ const builders = [
   {
     name: "Lennar",
     segment: "Production",
-    priceRange: "$380,000 - $900,000",
+    priceRange: "Fairview (Grand Park): from just under $1.9M (summerlin.com, Nov. 30, 2026)",
     communities: [
       "Summerlin (various)",
       "Henderson (Cadence, Inspirada)",
@@ -152,7 +152,7 @@ const builders = [
   {
     name: "KB Home",
     segment: "Entry-Level to Mid-Range",
-    priceRange: "$350,000 - $650,000",
+    priceRange: "Groves at Caldwell Park: from the $400,000s (summerlin.com, Nov. 30, 2026)",
     communities: [
       "North Las Vegas (multiple)",
       "Southwest Las Vegas",
@@ -170,7 +170,7 @@ const builders = [
   {
     name: "Taylor Morrison",
     segment: "Mid-Range to Luxury",
-    priceRange: "$450,000 - $1,200,000",
+    priceRange: "Ashland: from $1,039,990 (taylormorrison.com, Dec. 26, 2026)",
     communities: [
       "Summerlin",
       "Henderson (Cadence, Lake Las Vegas)",
@@ -188,7 +188,7 @@ const builders = [
   {
     name: "Pulte Homes",
     segment: "Mid-Range",
-    priceRange: "$400,000 - $800,000",
+    priceRange: "Brantley: from $879,990 (pulte.com, Dec. 26, 2026)",
     communities: [
       "Henderson (Inspirada)",
       "North Las Vegas",
@@ -206,7 +206,7 @@ const builders = [
   {
     name: "Richmond American",
     segment: "Entry-Level to Mid-Range",
-    priceRange: "$380,000 - $700,000",
+    priceRange: "Iris Glen: from $574,950 (richmondamerican.com, Dec. 26, 2026)",
     communities: ["North Las Vegas", "Henderson", "Southwest Las Vegas"],
     currentIncentives:
       "Offers change monthly—call Dr. Jan for this builder's current incentives",
@@ -220,7 +220,7 @@ const builders = [
   {
     name: "Shea Homes",
     segment: "55+ & Luxury",
-    priceRange: "$500,000 - $1,100,000",
+    priceRange: "Ask for current prices",
     communities: ["Trilogy at Summerlin (55+)", "Trilogy at Inspirada (55+)"],
     currentIncentives:
       "Offers change monthly—call Dr. Jan for this builder's current incentives",
@@ -234,7 +234,7 @@ const builders = [
   {
     name: "Century Communities",
     segment: "Entry-Level",
-    priceRange: "$320,000 - $550,000",
+    priceRange: "Ask for current prices",
     communities: ["North Las Vegas", "Southwest Las Vegas", "Pahrump"],
     currentIncentives:
       "Offers change monthly—call Dr. Jan for this builder's current incentives",
@@ -404,18 +404,18 @@ export default function NewConstructionPage() {
                     Builder-Lender Rate Programs
                   </div>
                   <div className="text-slate-500 text-sm mt-1">
-                    Taylor Morrison and Tri Pointe advertise below-market rates through the builder's lender on select move-in-ready homes; ask for APR and terms. Tri Pointe's requires a purchase by Dec. 31, 2026.
+                    Tri Pointe advertises a first-year rate as low as 3.99% (5.702% APR) with a 1-0 buydown on select move-in-ready homes at Aberdeen Collection II in Grand Park (tripointehomes.com, read Dec. 26, 2026). Ask for the full terms.
                   </div>
                 </div>
                 <div className="bg-white rounded-xl p-5 border border-green-100">
                   <div className="text-3xl font-bold text-green-600 mb-1">
-                    Up to $50K
+                    Ask
                   </div>
                   <div className="text-slate-700 font-medium">
                     Flex Cash &amp; Closing Credit
                   </div>
                   <div className="text-slate-500 text-sm mt-1">
-                    Taylor Morrison offers flex cash toward options and lot premiums with any lender or cash; Tri Pointe offers closing credit on select move-in-ready homes at Lakeview Ridge (Henderson) when you buy by Dec. 15 and finance with its lender.
+                    Cash and closing-credit offers change month to month and often require the builder&apos;s lender. Dr. Jan checks what each builder is offering the week you shop.
                   </div>
                 </div>
                 <div className="bg-white rounded-xl p-5 border border-green-100">
@@ -683,7 +683,7 @@ export default function NewConstructionPage() {
                   What builder incentives are currently available?
                 </h3>
                 <p className="text-slate-600">
-                  {`As of December 2026, several builders (including Taylor Morrison and Tri Pointe) offer below-market rates through the builder's lender on select move-in-ready homes, and some offer flex cash or closing credit of up to $50,000 on select homes (Tri Pointe's credit requires its lender and a purchase by Dec. 15); Freddie Mac's 30-year fixed average was ${vegasMarket.rate.thirtyYear.toFixed(2)}% for the week of ${rateDate}. Offers change monthly and the rate programs require the builder's lender; ask that lender for the APR and terms. Dr. Jan tracks current offers across builders.`}
+                  {`As of December 26, 2026, some builders advertise below-market rates through their own lender on select move-in-ready homes, such as Tri Pointe's first-year rate as low as 3.99% (5.702% APR) with a 1-0 buydown on select move-in-ready homes at Aberdeen Collection II (tripointehomes.com, read Dec. 26, 2026); Freddie Mac's 30-year fixed average was ${vegasMarket.rate.thirtyYear.toFixed(2)}% for the week of ${rateDate}. Offers change monthly and the rate programs require the builder's lender; ask that lender for the APR and terms. Dr. Jan tracks current offers across builders.`}
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -705,8 +705,7 @@ export default function NewConstructionPage() {
                   Should I use the builder's preferred lender?
                 </h3>
                 <p className="text-slate-600">
-                  Builder lenders often offer significant incentives ($10K-$30K)
-                  to use their services. Dr. Jan helps you compare: sometimes
+                  Builder lenders often offer incentives to use their services. Dr. Jan helps you compare: sometimes
                   the incentive outweighs slightly higher rates, sometimes it
                   doesn't. We ensure you make an informed decision.
                 </p>
@@ -780,6 +779,7 @@ export default function NewConstructionPage() {
         <div className="text-center text-sm text-slate-500 mt-8">
           Incentives checked December 9, 2026 | Subject to change
         </div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

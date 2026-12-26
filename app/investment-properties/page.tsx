@@ -5,7 +5,7 @@ import { realscoutRange } from "@/lib/realscout-ranges";
 import { Phone, TrendingUp, DollarSign, Building, BarChart, CheckCircle, Calculator } from "lucide-react";
 import { vegasMarket, pctWord } from "@/lib/vegas-market";
 import type { Metadata } from "next";
-import { areaMarket, areaMoney } from "@/lib/area-market";
+import { areaMarket, areaPriceTag } from "@/lib/area-market";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
 import AgentPhoto from "@/components/AgentPhoto";
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 
 const investmentAreas = ["north-las-vegas", "henderson", "mountains-edge", "centennial-hills", "summerlin"].map((key) => {
   const a = areaMarket[key];
-  return { area: a.name, median: areaMoney(a.median), yoy: a.yoy ?? "—", period: a.period };
+  return { area: a.name, median: areaPriceTag(key), yoy: a.yoy ?? "—", period: a.period };
 });
 
 export default function InvestmentPropertiesPage() {
@@ -75,8 +75,8 @@ export default function InvestmentPropertiesPage() {
               </div>
               <div className="text-center">
                 <BarChart className="h-12 w-12 text-yellow-400 mx-auto mb-3" />
-                <h3 className="font-bold mb-1">Strong Cap Rates</h3>
-                <p className="text-slate-400 text-sm">4-6% typical returns</p>
+                <h3 className="font-bold mb-1">Run the Numbers</h3>
+                <p className="text-slate-400 text-sm">Returns checked property by property</p>
               </div>
             </div>
           </section>
@@ -91,8 +91,8 @@ export default function InvestmentPropertiesPage() {
                 <thead className="bg-slate-50">
                   <tr>
                     <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Area</th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Median Sold</th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">vs. Year Earlier</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Price</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">vs. Nov. 2025</th>
                     <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Period</th>
                   </tr>
                 </thead>
@@ -112,7 +112,7 @@ export default function InvestmentPropertiesPage() {
               </table>
             </div>
             <p className="text-center text-slate-500 text-sm mt-4">
-              Median closed prices from MLS data (Nevada Real Estate Group analysis). Rent and cap-rate estimates are run property by property—ask for the ROI analysis.
+              Source: Rechat market data, all home types, read December 26, 2026. Larger areas show the November 2026 median; smaller areas show the 12-month average. Summerlin uses Rechat's Summerlin West area. Rent and return estimates are run property by property—ask for the analysis.
             </p>
           </section>
 
@@ -207,22 +207,22 @@ export default function InvestmentPropertiesPage() {
                 <Calculator className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-lg text-slate-900 mb-2">Cap Rate (Capitalization Rate)</h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Net Operating Income ÷ Property Value. Las Vegas cap rates range from 4-6%,
-                  competitive with major metros. Higher cap rates typically come with higher risk.
+                  Net Operating Income ÷ Property Value. It varies a lot from one property to the next.
+                  Higher cap rates typically come with higher risk.
                 </p>
                 <div className="bg-slate-50 rounded p-3 text-sm">
-                  <strong>Hypothetical example:</strong> $485K Henderson home renting at $2,300/mo = ~4.5% cap rate
+                  <strong>Example with made-up numbers:</strong> $21,800 a year net income ÷ $485,000 price = about 4.5% cap rate
                 </div>
               </div>
               <div className="bg-white border border-slate-200 rounded-xl p-6">
                 <TrendingUp className="h-8 w-8 text-green-600 mb-4" />
                 <h3 className="font-bold text-lg text-slate-900 mb-2">Cash-on-Cash Return</h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Annual cash flow ÷ Cash invested. With 25% down payment and financing, Las Vegas
-                  properties often achieve 8-12% cash-on-cash returns through leverage.
+                  Annual cash flow ÷ Cash invested. Financing raises or lowers it depending on the
+                  interest rate, so run it at today&apos;s rate, not last year&apos;s.
                 </p>
                 <div className="bg-slate-50 rounded p-3 text-sm">
-                  <strong>Hypothetical example:</strong> $121K down on $485K property with $400/mo net = 4% cash-on-cash
+                  <strong>Example with made-up numbers:</strong> $4,800 a year cash flow ÷ $121,000 invested = about 4% cash-on-cash
                 </div>
               </div>
               <div className="bg-white border border-slate-200 rounded-xl p-6">
@@ -239,11 +239,10 @@ export default function InvestmentPropertiesPage() {
                 <DollarSign className="h-8 w-8 text-amber-600 mb-4" />
                 <h3 className="font-bold text-lg text-slate-900 mb-2">Price-to-Rent Ratio</h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Property price ÷ Annual rent. Las Vegas ratios of 15-18 indicate healthy investment
-                  potential. Ratios above 20 suggest overpriced markets.
+                  Property price ÷ Annual rent. A lower ratio means rent covers more of the price.
                 </p>
                 <div className="bg-slate-50 rounded p-3 text-sm">
-                  <strong>Hypothetical example:</strong> $385K ÷ $23,400/year = 16.5 ratio (favorable)
+                  <strong>Example with made-up numbers:</strong> $385,000 ÷ $23,400 a year = a ratio of about 16.5
                 </div>
               </div>
             </div>
@@ -258,39 +257,23 @@ export default function InvestmentPropertiesPage() {
               <div className="bg-white rounded-xl p-6">
                 <h3 className="font-bold text-xl text-slate-900 mb-2">North Las Vegas</h3>
                 <p className="text-slate-600 mb-4">
-                  <strong>Best for: Cash flow investors.</strong> Lower entry prices ({areaMoney(areaMarket["north-las-vegas"].median)} single-family median, {areaMarket["north-las-vegas"].period}) often mean better cap rates. Growing population as Amazon, Fanatics, and other employers
+                  <strong>Lower entry prices:</strong> {areaPriceTag("north-las-vegas")} for all home types (Rechat). Growing population as Amazon, Fanatics, and other employers
                   expand. Newer construction is available at lower price points.
                 </p>
-                <div className="grid grid-cols-3 gap-4 text-sm">
-                  <div><span className="font-medium">Entry:</span> $350K-$450K</div>
-                  <div><span className="font-medium">Rent:</span> $1,800-$2,200</div>
-                  <div><span className="font-medium">Tenant Pool:</span> Warehouse and logistics workers</div>
-                </div>
               </div>
               <div className="bg-white rounded-xl p-6">
                 <h3 className="font-bold text-xl text-slate-900 mb-2">Henderson</h3>
                 <p className="text-slate-600 mb-4">
-                  <strong>Best for: Balanced investors.</strong> Master-planned communities, newer
-                  construction, and steady appreciation. Lower vacancy rates and longer tenant retention offset
-                  slightly lower cap rates.
+                  <strong>Mid-range prices:</strong> {areaPriceTag("henderson")} for all home types (Rechat).
+                  Master-planned communities and newer construction.
                 </p>
-                <div className="grid grid-cols-3 gap-4 text-sm">
-                  <div><span className="font-medium">Entry:</span> $450K-$600K</div>
-                  <div><span className="font-medium">Rent:</span> $2,100-$2,800</div>
-                  <div><span className="font-medium">Tenant Pool:</span> Professionals</div>
-                </div>
               </div>
               <div className="bg-white rounded-xl p-6">
                 <h3 className="font-bold text-xl text-slate-900 mb-2">Summerlin</h3>
                 <p className="text-slate-600 mb-4">
-                  <strong>Best for: Long-term holders.</strong> The highest prices of these areas ({areaMoney(areaMarket.summerlin.median)} single-family median, {areaMarket.summerlin.period}). Lower cap rates but very low vacancy. Parks, trails,
-                  and Downtown Summerlin amenities.
+                  <strong>The highest prices of these areas:</strong> {areaPriceTag("summerlin")} in Rechat&apos;s Summerlin West area. More than 300 parks, 200+ miles of trails
+                  and Downtown Summerlin (summerlin.com).
                 </p>
-                <div className="grid grid-cols-3 gap-4 text-sm">
-                  <div><span className="font-medium">Entry:</span> $550K-$800K</div>
-                  <div><span className="font-medium">Rent:</span> $2,500-$3,500</div>
-                  <div><span className="font-medium">Tenant Pool:</span> Executives, tech workers, medical professionals</div>
-                </div>
               </div>
             </div>
           </section>
@@ -404,7 +387,7 @@ export default function InvestmentPropertiesPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

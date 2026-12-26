@@ -6,7 +6,7 @@ import Link from "next/link";
 import { Phone, TreePine, ShoppingBag } from "lucide-react";
 import type { Metadata } from "next";
 import { AreaStatsBlock } from "@/components/MarketStatsBlock";
-import { areaFaq, areaSummary, areaMarket } from "@/lib/area-market";
+import { areaMarket, areaFaq, areaSummary } from "@/lib/area-market";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
 import AgentPhoto from "@/components/AgentPhoto";
@@ -32,7 +32,7 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "What is the current median home price in Green Valley?",
+      name: "What do homes sell for in Green Valley?",
       acceptedAnswer: {
         "@type": "Answer",
         text: areaFaq("green-valley"),
@@ -43,7 +43,7 @@ const faqSchema = {
       name: "How long do homes stay on the market in Green Valley?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: `Green Valley single-family homes went under contract in a median of ${areaMarket["green-valley"].dom} days in ${areaMarket["green-valley"].period} (MLS sold data, Nevada Real Estate Group). Properties near The District at Green Valley Ranch and those with upgraded features often sell faster, sometimes within the first two weeks.`,
+        text: `In Rechat's Green Valley area, homes took an average of ${areaMarket["green-valley"].dom} days to sell over the ${areaMarket["green-valley"].period} (Rechat market data). Properties near The District at Green Valley Ranch and those with upgraded features often sell faster, sometimes within the first two weeks.`,
       },
     },
     {
@@ -246,6 +246,7 @@ export default function GreenValleyPage() {
               </div>
 
               <p className="mt-8">{areaSummary("green-valley")}</p>
+              <p className="mt-2 text-sm text-slate-500">Last updated December 26, 2026</p>
               <p>
                 Working with Dr. Jan in Green Valley
                 means understanding the subtle differences between Green Valley proper, Green Valley Ranch,
@@ -283,7 +284,7 @@ export default function GreenValleyPage() {
             <div className="space-y-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What is the current median home price in Green Valley?
+                  What do homes sell for in Green Valley?
                 </h3>
                 <p className="text-slate-600">{areaFaq("green-valley")}</p>
               </div>
@@ -292,8 +293,8 @@ export default function GreenValleyPage() {
                   How long do homes stay on the market in Green Valley?
                 </h3>
                 <p className="text-slate-600">
-                  Green Valley single-family homes went under contract in a median of {areaMarket["green-valley"].dom} days in{" "}
-                  {areaMarket["green-valley"].period} (MLS sold data, Nevada Real Estate Group). Properties near The District at Green Valley
+                  In Rechat&apos;s Green Valley area, homes took an average of {areaMarket["green-valley"].dom} days to sell over
+                  the {areaMarket["green-valley"].period} (Rechat market data). Properties near The District at Green Valley
                   Ranch and those with upgraded features often sell faster, sometimes within the first two weeks.
                 </p>
               </div>
@@ -337,7 +338,7 @@ export default function GreenValleyPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

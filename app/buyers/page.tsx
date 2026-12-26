@@ -22,7 +22,7 @@ import MarketStatsBlock, {
   valleyStats,
   valleySource,
 } from "@/components/MarketStatsBlock";
-import { areaMarket, areaMoney } from "@/lib/area-market";
+import { areaPriceTag } from "@/lib/area-market";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
 import AgentPhoto from "@/components/AgentPhoto";
@@ -92,33 +92,33 @@ const buyingSteps = [
 
 const neighborhoods = [
   {
-    name: "Summerlin",
-    price: `Median ${areaMoney(areaMarket["summerlin"].median)}`,
+    name: "Summerlin West",
+    price: areaPriceTag("summerlin"),
     description: "Master-planned community with Red Rock views",
   },
   {
     name: "Henderson",
-    price: `Median ${areaMoney(areaMarket["henderson"].median)}`,
+    price: areaPriceTag("henderson"),
     description: "Master-planned communities and new construction",
   },
   {
     name: "Green Valley",
-    price: `Median ${areaMoney(areaMarket["green-valley"].median)}`,
+    price: areaPriceTag("green-valley"),
     description: "Mature landscaping, golf, and dining",
   },
   {
     name: "The Ridges",
-    price: `Median ${areaMoney(areaMarket["the-ridges"].median)}`,
+    price: areaPriceTag("the-ridges"),
     description: "Ultra-luxury guard-gated estates",
   },
   {
     name: "North Las Vegas",
-    price: `Median ${areaMoney(areaMarket["north-las-vegas"].median)}`,
+    price: areaPriceTag("north-las-vegas"),
     description: "Affordable new construction",
   },
   {
     name: "Southern Highlands",
-    price: `Median ${areaMoney(areaMarket["southern-highlands"].median)}`,
+    price: areaPriceTag("southern-highlands"),
     description: "Golf course community",
   },
 ];
@@ -266,7 +266,7 @@ export default function BuyersPage() {
               Whether you're seeking luxury estates in guard-gated communities,
               single-family homes near parks and trails, or affordable new
               construction, Dr. Jan helps you find the perfect neighborhood.
-              Here's a quick guide to median prices and what each area offers.
+              Here's a quick guide to recent prices (Rechat market data) and what each area offers.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
               {neighborhoods.map((neighborhood) => (
@@ -515,7 +515,7 @@ export default function BuyersPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Market figures updated December 2026
+          Last updated December 26, 2026
         </div>
       </main>
       <Footer />

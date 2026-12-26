@@ -24,7 +24,7 @@ import PageIllustration from "@/components/PageIllustration";
 export const metadata: Metadata = {
   title: "Solera at Anthem Homes for Sale | Intimate Guard-Gated 55+ Henderson | Dr. Jan Duffy",
   description:
-    "Solera at Anthem - intimate guard-gated 55+ community in Henderson. Homes from $380K-$650K. Lower HOA fees, close-knit atmosphere. Dr. Jan Duffy, Grand Park Village Homes. Call (702) 500-1942.",
+    "Solera at Anthem - intimate guard-gated 55+ community in Henderson. Lower HOA fees, close-knit atmosphere. Dr. Jan Duffy, Grand Park Village Homes. Call (702) 500-1942.",
   keywords: [
     "Solera at Anthem homes for sale",
     "Solera Anthem Henderson",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Solera at Anthem - Intimate Guard-Gated 55+ in Henderson",
     description:
-      "Close-knit 55+ community with a 24/7 manned gate. Lower HOA fees. From $380K. Dr. Jan Duffy, Grand Park Village Homes.",
+      "Close-knit 55+ community with a 24/7 manned gate. Lower HOA fees. Dr. Jan Duffy, Grand Park Village Homes.",
     type: "website",
   },
   ...selfCanonicalMetadata,
@@ -111,15 +111,15 @@ export default function SoleraAnthemPage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-teal-400 mb-1">
-                  $380K-$650K
+                  Ask
                 </div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-slate-300 text-sm">Recent sale prices</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-teal-400 mb-1">
-                  $170-$210
+                  Ask
                 </div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-slate-300 text-sm">Current monthly HOA dues</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold mb-1">1,200+</div>
@@ -305,11 +305,11 @@ export default function SoleraAnthemPage() {
                   <DollarSign className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
                   <div>
                     <h3 className="font-bold text-slate-900 mb-2">
-                      Lower HOA Than Larger Communities
+                      HOA Dues
                     </h3>
                     <p className="text-slate-600 text-sm">
-                      $170-$210/month—less than Sun City Anthem's $180-$230
-                      because you're not subsidizing massive amenity complexes.
+                      A smaller amenity package can mean lower dues. Ask Dr. Jan for the current
+                      amount and what it covers.
                     </p>
                   </div>
                 </div>
@@ -422,6 +422,7 @@ export default function SoleraAnthemPage() {
             </p>
           </section>
         </div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

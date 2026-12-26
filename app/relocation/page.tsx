@@ -16,6 +16,7 @@ import {
   Shield,
 } from "lucide-react";
 import type { Metadata } from "next";
+import { areaPriceTag } from "@/lib/area-market";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
 import AgentPhoto from "@/components/AgentPhoto";
@@ -55,45 +56,45 @@ const popularRelocationAreas = [
   {
     name: "Summerlin",
     fit: "Master-planned villages, trails, retail hubs",
-    highlights: "150+ parks, Red Rock Canyon proximity, Downtown Summerlin",
-    from: "$500K",
+    highlights: "300+ parks, Red Rock Canyon proximity, Downtown Summerlin",
+    from: areaPriceTag("summerlin"),
   },
   {
     name: "Arcadia at Grand Park",
     fit: "SHAWOOD luxury new construction",
-    highlights: "40-home gated enclave, Grand Park village, Summerlin West",
-    from: "$1.44M",
+    highlights: "Grand Park village, Summerlin West",
+    from: "From just under $1.5M (summerlin.com)",
     path: "/neighborhoods/grand-park",
   },
   {
     name: "Henderson",
     fit: "Suburban amenities, commute options",
     highlights: "Lake Las Vegas access, Green Valley, Inspirada",
-    from: "$450K",
+    from: areaPriceTag("henderson"),
   },
   {
     name: "Green Valley",
     fit: "Golf, dining, mature streetscapes",
     highlights: "Mature landscaping, championship golf, The District",
-    from: "$480K",
+    from: areaPriceTag("green-valley"),
   },
   {
     name: "Skye Canyon",
     fit: "Resort-style amenities, newer builds",
     highlights: "Skye Center, mountain trail access, northwest location",
-    from: "$500K",
+    from: areaPriceTag("skye-canyon"),
   },
   {
     name: "Southern Highlands",
     fit: "Golf course living, guard-gated sections",
     highlights: "Championship golf, mountain views, resort amenities",
-    from: "$700K",
+    from: areaPriceTag("southern-highlands"),
   },
   {
     name: "Inspirada",
     fit: "Resort pools, newer Henderson builds",
     highlights: "Resort-style pools, extensive trails, new construction",
-    from: "$450K",
+    from: areaPriceTag("inspirada"),
   },
 ];
 
@@ -156,7 +157,7 @@ export default function RelocationPage() {
               <div className="text-center">
                 <DollarSign className="h-12 w-12 text-green-400 mx-auto mb-3" />
                 <h3 className="font-bold mb-1">No State Income Tax</h3>
-                <p className="text-slate-400 text-sm">Keep more of what you earn—California residents can save 10%+ on taxes</p>
+                <p className="text-slate-400 text-sm">Keep more of what you earn—Nevada has no personal income tax</p>
               </div>
               <div className="text-center">
                 <Sun className="h-12 w-12 text-yellow-400 mx-auto mb-3" />
@@ -166,7 +167,7 @@ export default function RelocationPage() {
               <div className="text-center">
                 <Building className="h-12 w-12 text-blue-400 mx-auto mb-3" />
                 <h3 className="font-bold mb-1">Affordable Housing</h3>
-                <p className="text-slate-400 text-sm">40-60% lower home prices than California coastal cities</p>
+                <p className="text-slate-400 text-sm">Las Vegas Valley single-family median: $476,000 (Nov. 2026, Las Vegas REALTORS®)</p>
               </div>
               <div className="text-center">
                 <Users className="h-12 w-12 text-purple-400 mx-auto mb-3" />
@@ -236,7 +237,7 @@ export default function RelocationPage() {
                     <div className="flex justify-between items-start mb-2">
                       <h3 className="font-bold text-lg text-slate-900">{area.name}</h3>
                       <span className="bg-blue-100 text-blue-800 text-xs font-semibold px-2 py-1 rounded">
-                        From {area.from}
+                        {area.from}
                       </span>
                     </div>
                     <p className="text-sm text-blue-600 mb-3">{area.fit}</p>
@@ -335,18 +336,16 @@ export default function RelocationPage() {
               <div>
                 <h3 className="font-bold text-lg mb-3">What You'll Save</h3>
                 <ul className="space-y-2 text-blue-100">
-                  <li>• <strong>State income tax:</strong> 0% vs CA's up to 13.3%</li>
-                  <li>• <strong>Home prices:</strong> 40-60% lower than LA/SF</li>
+                  <li>• <strong>State income tax:</strong> none in Nevada</li>
+                  <li>• <strong>Home prices:</strong> $476,000 valley single-family median, Nov. 2026 (Las Vegas REALTORS®)</li>
                   <li>• <strong>Property taxes:</strong> Typically lower rates</li>
-                  <li>• <strong>Cost of living:</strong> 30-40% less overall</li>
-                  <li>• <strong>Example:</strong> $200K earner saves $20K+ in taxes annually</li>
                 </ul>
               </div>
               <div>
                 <h3 className="font-bold text-lg mb-3">What You'll Gain</h3>
                 <ul className="space-y-2 text-blue-100">
-                  <li>• <strong>More home:</strong> 50%+ more space for your budget</li>
-                  <li>• <strong>Short commutes:</strong> 20-30 min vs 60+ in CA</li>
+                  <li>• <strong>New homes:</strong> Grand Park builder base prices from the $400,000s (summerlin.com)</li>
+                  <li>• <strong>Commutes:</strong> ask Dr. Jan to time the drive from a home to your work</li>
                   <li>• <strong>Outdoor recreation:</strong> Red Rock, Lake Mead, skiing</li>
                   <li>• <strong>Entertainment:</strong> World-class dining, shows, sports</li>
                   <li>• <strong>Easy visits back:</strong> 4-hour drive, 1-hour flight to SoCal</li>
@@ -420,7 +419,7 @@ export default function RelocationPage() {
                 },
                 {
                   q: "How does the cost of living compare to California?",
-                  a: "Las Vegas costs about 30-40% less than LA/Orange County and 50%+ less than San Francisco. The biggest savings come from no state income tax (California charges up to 13.3%) and significantly lower housing costs. A household earning $200K in California could save $20,000+ annually just in state taxes.",
+                  a: "The biggest differences are taxes and housing. Nevada has no state income tax, and the Las Vegas Valley single-family median was $476,000 in November 2026 (Las Vegas REALTORS®). How much you save depends on your income and what you sell in California, so ask a tax advisor for your own numbers.",
                 },
                 {
                   q: "Do you help coordinate the sale of my current home too?",
@@ -473,6 +472,7 @@ export default function RelocationPage() {
         </div>
 
         {/* Last Updated */}
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

@@ -32,7 +32,7 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "What is the current median home price in Southern Highlands?",
+      name: "What do homes sell for in Southern Highlands?",
       acceptedAnswer: {
         "@type": "Answer",
         text: areaFaq("southern-highlands"),
@@ -270,6 +270,7 @@ export default function SouthernHighlandsPage() {
               </div>
 
               <p className="mt-8">{areaSummary("southern-highlands")}</p>
+              <p className="mt-2 text-sm text-slate-500">Last updated December 26, 2026</p>
               <p>
                 Choosing <strong>Dr. Jan Duffy</strong> for Southern Highlands means working with an
                 agent who understands the community's unique value. She can explain the differences
@@ -305,7 +306,7 @@ export default function SouthernHighlandsPage() {
             <div className="space-y-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What is the current median home price in Southern Highlands?
+                  What do homes sell for in Southern Highlands?
                 </h3>
                 <p className="text-slate-600">{areaFaq("southern-highlands")}</p>
               </div>
@@ -363,7 +364,7 @@ export default function SouthernHighlandsPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

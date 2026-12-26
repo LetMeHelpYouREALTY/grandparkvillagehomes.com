@@ -23,7 +23,7 @@ import PageIllustration from "@/components/PageIllustration";
 export const metadata: Metadata = {
   title: "Sun City Aliante Homes for Sale | Most Affordable Sun City | Dr. Jan Duffy",
   description:
-    "Sun City Aliante - the most affordable Sun City in Las Vegas. Homes from $280K-$550K with full amenities. 18-hole golf course, pools, fitness center. Dr. Jan Duffy, Grand Park Village Homes. Call (702) 500-1942.",
+    "Sun City Aliante - the most affordable Sun City in Las Vegas. Full amenities. 18-hole golf course, pools, fitness center. Dr. Jan Duffy, Grand Park Village Homes. Call (702) 500-1942.",
   keywords: [
     "Sun City Aliante homes for sale",
     "Sun City Aliante Las Vegas",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Sun City Aliante - Most Affordable Sun City in Las Vegas",
     description:
-      "Full amenities at the lowest price point. Golf, pools, fitness, 100+ clubs. From $280K. Dr. Jan Duffy, Grand Park Village Homes.",
+      "Full amenities at the lowest price point. Golf, pools, fitness, 100+ clubs. Dr. Jan Duffy, Grand Park Village Homes.",
     type: "website",
   },
   ...selfCanonicalMetadata,
@@ -96,7 +96,7 @@ export default function SunCityAliantePage() {
             </h1>
             <p className="text-xl text-slate-600">
               Full Sun City amenities at the best value. Golf, pools, fitness, and
-              100+ clubs—from $280K.
+              100+ clubs.
             </p>
           </div>
           <RealScoutListings compact {...realscoutRange("/55-plus-communities/sun-city-aliante")} />
@@ -109,15 +109,15 @@ export default function SunCityAliantePage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">
-                  $280K-$550K
+                  $380,500
                 </div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-slate-300 text-sm">Average sale, 12 mo. (Rechat)</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">
-                  $140-$175
+                  Ask
                 </div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-slate-300 text-sm">Current monthly HOA dues</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold mb-1">2,800+</div>
@@ -181,10 +181,10 @@ export default function SunCityAliantePage() {
                         Sun City Aliante
                       </div>
                       <div className="text-xl font-bold text-green-600">
-                        From $280K
+                        $380,500 avg.
                       </div>
                       <div className="text-xs text-slate-500">
-                        HOA: $140-$175/mo
+                        12-month average sale (Rechat)
                       </div>
                     </div>
                     <div className="bg-white rounded-lg p-4">
@@ -192,10 +192,10 @@ export default function SunCityAliantePage() {
                         Sun City Summerlin
                       </div>
                       <div className="text-xl font-bold text-slate-600">
-                        From $320K
+                        $504,400 avg.
                       </div>
                       <div className="text-xs text-slate-500">
-                        HOA: $155-$195/mo
+                        12-month average sale (Rechat)
                       </div>
                     </div>
                     <div className="bg-white rounded-lg p-4">
@@ -203,10 +203,10 @@ export default function SunCityAliantePage() {
                         Sun City Anthem
                       </div>
                       <div className="text-xl font-bold text-slate-600">
-                        From $350K
+                        $635,700 avg.
                       </div>
                       <div className="text-xs text-slate-500">
-                        HOA: $180-$230/mo
+                        12-month average sale (Rechat)
                       </div>
                     </div>
                   </div>
@@ -341,11 +341,11 @@ export default function SunCityAliantePage() {
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
                 <div>
                   <strong className="text-slate-900">
-                    Lowest entry price of any Sun City
+                    Lowest average price of the three Las Vegas Sun Cities
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    Homes starting around $280K—$40K-$70K less than other Sun City
-                    communities
+                    A $380,500 average sale over the 12 months to November 2026, versus $504,400 in Sun City
+                    Summerlin and $635,700 in Sun City Anthem (Rechat market data)
                   </p>
                 </div>
               </div>
@@ -353,10 +353,10 @@ export default function SunCityAliantePage() {
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
                 <div>
                   <strong className="text-slate-900">
-                    Lowest HOA fees in the Sun City family
+                    HOA dues
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    $140-$175/month—up to $75/month less than other communities
+                    Ask Dr. Jan for the current dues and what they cover
                   </p>
                 </div>
               </div>
@@ -438,6 +438,7 @@ export default function SunCityAliantePage() {
             </p>
           </section>
         </div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

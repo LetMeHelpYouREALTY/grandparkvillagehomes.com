@@ -24,7 +24,7 @@ import PageIllustration from "@/components/PageIllustration";
 export const metadata: Metadata = {
   title: "Heritage at Stonebridge Homes for Sale | Guard-Gated 55+ Summerlin | Dr. Jan Duffy",
   description:
-    "Heritage at Stonebridge - boutique guard-gated 55+ community in Summerlin. Homes from $400K-$750K. Near Downtown Summerlin, Red Rock Canyon. Dr. Jan Duffy, Grand Park Village Homes. Call (702) 500-1942.",
+    "Heritage at Stonebridge - boutique guard-gated 55+ community in Summerlin. Near Downtown Summerlin, Red Rock Canyon. Dr. Jan Duffy, Grand Park Village Homes. Call (702) 500-1942.",
   keywords: [
     "Heritage at Stonebridge homes for sale",
     "Heritage Stonebridge Summerlin",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Heritage at Stonebridge - Guard-Gated 55+ Living in Summerlin",
     description:
-      "Boutique community with premium Summerlin location. Guard-gated security, near Downtown Summerlin. From $400K. Dr. Jan Duffy, Grand Park Village Homes.",
+      "Boutique community with premium Summerlin location. Guard-gated security, near Downtown Summerlin. Dr. Jan Duffy, Grand Park Village Homes.",
     type: "website",
   },
   ...selfCanonicalMetadata,
@@ -111,15 +111,15 @@ export default function HeritageAtStonebridgePage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-purple-400 mb-1">
-                  $400K-$750K
+                  Ask
                 </div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-slate-300 text-sm">Recent sale prices</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-purple-400 mb-1">
-                  $175-$220
+                  Ask
                 </div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-slate-300 text-sm">Current monthly HOA dues</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold mb-1">1,100+</div>
@@ -427,6 +427,7 @@ export default function HeritageAtStonebridgePage() {
             </p>
           </section>
         </div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

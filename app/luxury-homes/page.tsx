@@ -14,6 +14,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import type { Metadata } from "next";
+import { areaMarket, areaMoney, areaPriceTag } from "@/lib/area-market";
 import MarketStatsBlock, { valleyStats, valleySource } from "@/components/MarketStatsBlock";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
@@ -54,16 +55,16 @@ const luxuryNeighborhoods = [
   {
     name: "Arcadia at Grand Park",
     location: "Summerlin West",
-    priceRange: "From $1.44M",
+    priceRange: "From just under $1.5M",
     description:
-      "SHAWOOD's gated 40-home community in Grand Park village with Japanese-inspired architecture, wellness-focused design, and three two-story floor plans.",
+      "SHAWOOD's neighborhood in Grand Park village with Japanese-inspired architecture, wellness-focused design, and three two-story floor plans.",
     features: ["SHAWOOD", "Grand Park village", "Gated", "New construction"],
     detailPath: "/neighborhoods/grand-park",
   },
   {
     name: "The Ridges",
     location: "Summerlin",
-    priceRange: "$2M - $15M+",
+    priceRange: areaPriceTag("the-ridges"),
     description:
       "Guard-gated community with custom estates, Strip views, and the private Amara Golf Club (formerly Bear's Best). One of the most prestigious addresses in Las Vegas with stunning Red Rock views.",
     features: ["Guard-gated", "Custom estates", "Strip views", "Golf course"],
@@ -71,7 +72,7 @@ const luxuryNeighborhoods = [
   {
     name: "MacDonald Highlands",
     location: "Henderson",
-    priceRange: "$1.5M - $10M+",
+    priceRange: "Ask for recent sales",
     description:
       "Prestigious hillside community with Dragon Ridge Country Club and panoramic Strip views. Features modern contemporary architecture and private lots.",
     features: ["Hillside location", "Strip views", "Country club", "Private lots"],
@@ -79,7 +80,7 @@ const luxuryNeighborhoods = [
   {
     name: "Southern Highlands",
     location: "Las Vegas",
-    priceRange: "$800K - $5M+",
+    priceRange: areaPriceTag("southern-highlands"),
     description:
       "Guard-gated luxury community featuring championship golf, stunning mountain views, and resort-style living. Multiple neighborhoods within the community.",
     features: ["Guard-gated", "Golf community", "Mountain views", "Multiple villages"],
@@ -87,15 +88,15 @@ const luxuryNeighborhoods = [
   {
     name: "The Summit Club",
     location: "Summerlin",
-    priceRange: "$3M - $20M+",
+    priceRange: "Ask for recent sales",
     description:
-      "Ultra-private Tom Fazio golf community with only 250 homesites. Private club with membership by invitation only.",
-    features: ["Private golf", "250 homesites", "Invitation only", "Tom Fazio design"],
+      "Ultra-private Tom Fazio golf community. Private club with membership by invitation only.",
+    features: ["Private golf", "Invitation only", "Tom Fazio design"],
   },
   {
     name: "Ascaya",
     location: "Henderson",
-    priceRange: "$2M - $12M+",
+    priceRange: "Ask for recent sales",
     description:
       "Modern architectural community with panoramic views and contemporary custom homes. Known for innovative design and dramatic hillside settings.",
     features: ["Modern architecture", "Panoramic views", "Custom homes", "Hillside lots"],
@@ -103,7 +104,7 @@ const luxuryNeighborhoods = [
   {
     name: "Lake Las Vegas",
     location: "Henderson",
-    priceRange: "$800K - $8M+",
+    priceRange: "Ask for recent sales",
     description:
       "Resort-style living on a 320-acre private lake with Mediterranean-inspired architecture. Golf, water sports, and a European village atmosphere.",
     features: ["Lakefront living", "Resort amenities", "Golf courses", "Mediterranean style"],
@@ -157,15 +158,15 @@ export default function LuxuryHomesPage() {
 
           {/* Luxury Stats */}
           <MarketStatsBlock
-            title="Las Vegas Luxury Market Statistics | 12 Months to Aug. 2026"
-            intro="Luxury sales are up, but on buyers' terms: slower, mostly below list, with deeper supply than the rest of the market."
+            title="Luxury Neighborhood Sales | 12 Months to Nov. 2026"
+            intro="Average sale prices over the last 12 months in three higher-priced areas. Averages in small areas move a lot with one or two big sales."
             stats={[
-              { value: "$1,400,000", label: "Median $1M+ sale" },
-              { value: "+13.9%", label: "$1M+ sales vs. prior year" },
-              { value: "8.7 months", label: "$1M+ supply (Oct. 16)" },
-              { value: "38 days", label: "Median days on market" },
+              { value: areaMoney(areaMarket["the-ridges"].price), label: `The Ridges average (${areaMarket["the-ridges"].sold} sales)` },
+              { value: `${areaMarket["the-ridges"].dom} days`, label: "The Ridges average days on market" },
+              { value: areaMoney(areaMarket["southern-highlands"].price), label: `Southern Highlands average (${areaMarket["southern-highlands"].sold} sales)` },
+              { value: areaMoney(areaMarket.summerlin.price), label: `Summerlin West average (${areaMarket.summerlin.sold} sales)` },
             ]}
-            source="Nevada Real Estate Group analysis of MLS closings, Las Vegas, Henderson, North Las Vegas and Boulder City, Sept. 2025–Aug. 2026 (1,928 sales of $1M+). Checked 2026-10-19."
+            source="Rechat market data, December 2025 to November 2026, all home types; areas named as Rechat names them. Read December 26, 2026."
           />
 
           {/* Why Dr. Jan for Luxury */}
@@ -391,7 +392,7 @@ export default function LuxuryHomesPage() {
                 },
                 {
                   q: "How long do luxury homes take to sell in Las Vegas?",
-                  a: "$1 million-plus homes sold in a median of 38 days over the 12 months to August 2026, versus 30 days for the whole market. However, exceptional properties priced correctly can sell quickly, sometimes within weeks. Marketing strategy and pricing are crucial at this level—overpricing can lead to properties sitting for months.",
+                  a: "In The Ridges, homes took an average of 49 days to sell over the 12 months to November 2026 (Rechat market data). However, exceptional properties priced correctly can sell quickly, sometimes within weeks. Marketing strategy and pricing are crucial at this level—overpricing can lead to properties sitting for months.",
                 },
                 {
                   q: "Can I sell my luxury home privately without public listing?",
@@ -450,7 +451,7 @@ export default function LuxuryHomesPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated October 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

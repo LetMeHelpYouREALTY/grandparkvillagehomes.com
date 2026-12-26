@@ -6,7 +6,7 @@ import CalendlyWidget from "@/components/calendly/CalendlyWidget";
 import Link from "next/link";
 import { Phone, CheckCircle, Home, TrendingUp, MapPin, Calculator, Clock, DollarSign } from "lucide-react";
 import type { Metadata } from "next";
-import { areaMarket, areaMoney } from "@/lib/area-market";
+import { areaMarket, areaPriceTag } from "@/lib/area-market";
 import { vegasMarket } from "@/lib/vegas-market";
 import { valleyStats, valleySource } from "@/components/MarketStatsBlock";
 
@@ -40,7 +40,7 @@ const faqSchema = {
       name: "How accurate are online home value estimates like Zillow's Zestimate?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Online estimates like Zillow's Zestimate can be off by 5-15% or more, especially in markets like Las Vegas where home features vary significantly. They cannot account for upgrades, condition, views, or lot characteristics. A professional CMA from a local expert provides far more accurate pricing.",
+        text: "Online estimates like Zillow's Zestimate can miss by a wide margin, especially in markets like Las Vegas where home features vary significantly. They cannot account for upgrades, condition, views, or lot characteristics. A professional CMA from a local expert provides far more accurate pricing.",
       },
     },
     {
@@ -126,8 +126,8 @@ export default function HomeValuationPage() {
               <div className="bg-slate-900 text-white rounded-lg p-8">
                 <h2 className="text-2xl font-bold mb-4">Why Request a Valuation from Dr. Jan?</h2>
                 <p className="text-slate-300 mb-6">
-                  Online estimators like Zillow's "Zestimate" can be off by 10% or more—that's
-                  $45,000+ on a typical Las Vegas home. Dr. Jan Duffy provides a comprehensive
+                  Online estimators like Zillow's "Zestimate" can't see inside your home, so they
+                  can miss by tens of thousands of dollars. Dr. Jan Duffy provides a comprehensive
                   market analysis using current MLS data, recent comparable sales, and her experience licensed since 2008
                   of Las Vegas real estate expertise. The result? Accurate pricing that helps you sell
                   faster and for more money.
@@ -199,7 +199,7 @@ export default function HomeValuationPage() {
             <div className="prose prose-lg max-w-none text-slate-700">
               <p>
                 If you've checked Zillow, Redfin, or other online home value tools, you've likely
-                noticed the estimates can vary wildly—sometimes by $50,000 or more. That's because
+                noticed the estimates can vary widely from one site to the next. That's because
                 these automated valuation models (AVMs) rely on algorithms that can't see inside
                 your home or understand the nuances of the Las Vegas market.
               </p>
@@ -283,8 +283,9 @@ export default function HomeValuationPage() {
                 <MapPin className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Location & Neighborhood</h3>
                 <p className="text-slate-600 text-sm">
-                  Summerlin commands 20-40% premiums over comparable homes in other areas. School
-                  zones, HOA quality, and proximity to amenities significantly impact value.
+                  The same house sells for different prices in different neighborhoods. In ZIP 89138,
+                  homes averaged about $340 a square foot over the 12 months to November 2026 (Rechat).
+                  HOA dues and what they cover, and distance to parks and shopping, also affect value.
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 shadow-sm">
@@ -299,7 +300,7 @@ export default function HomeValuationPage() {
                 <TrendingUp className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Upgrades & Condition</h3>
                 <p className="text-slate-600 text-sm">
-                  Updated kitchens and bathrooms return 60-80% of investment. Flooring, paint,
+                  Updated kitchens and bathrooms help, though rarely dollar for dollar. Flooring, paint,
                   fixtures, and overall maintenance affect buyer perception and offers.
                 </p>
               </div>
@@ -314,7 +315,7 @@ export default function HomeValuationPage() {
                 <Calculator className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Lot Characteristics</h3>
                 <p className="text-slate-600 text-sm">
-                  Lot size, views, privacy, and outdoor features like pools add 5-15% to value.
+                  Lot size, views, privacy, and outdoor features like pools all affect value.
                   Corner lots, cul-de-sacs, and premium positions command higher prices.
                 </p>
               </div>
@@ -339,8 +340,8 @@ export default function HomeValuationPage() {
                 <thead className="bg-slate-50">
                   <tr>
                     <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Neighborhood</th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Median Sold</th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">YoY Change</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Price</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">vs. Nov. 2025</th>
                     <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Period</th>
                   </tr>
                 </thead>
@@ -354,7 +355,7 @@ export default function HomeValuationPage() {
                     "centennial-hills",
                   ].map((key) => {
                     const a = areaMarket[key];
-                    return { area: a.name, price: areaMoney(a.median), change: a.yoy ?? "—", period: a.period };
+                    return { area: a.name, price: areaPriceTag(key), change: a.yoy ?? "—", period: a.period };
                   }).map((row, index) => (
                     <tr key={row.area} className={index % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                       <td className="px-6 py-4 font-medium text-slate-900">{row.area}</td>
@@ -367,7 +368,7 @@ export default function HomeValuationPage() {
               </table>
             </div>
             <p className="text-center text-slate-500 text-sm mt-4">
-              Median closed prices from MLS data (Nevada Real Estate Group analysis); periods and boundaries vary by area. Your home's value depends on its own features and condition.
+              Source: Rechat market data, all home types, read December 26, 2026. Larger areas show the November 2026 median; smaller areas show the 12-month average. Areas are named as Rechat names them. Your home's value depends on its own features and condition.
             </p>
           </section>
 
@@ -433,7 +434,7 @@ export default function HomeValuationPage() {
               {[
                 {
                   q: "How accurate are online home value estimates like Zillow's Zestimate?",
-                  a: "Online estimates like Zillow's Zestimate can be off by 5-15% or more, especially in markets like Las Vegas where home features vary significantly. They cannot account for upgrades, condition, views, or lot characteristics. A professional CMA from a local expert provides far more accurate pricing.",
+                  a: "Online estimates like Zillow's Zestimate can miss by a wide margin, especially in markets like Las Vegas where home features vary significantly. They cannot account for upgrades, condition, views, or lot characteristics. A professional CMA from a local expert provides far more accurate pricing.",
                 },
                 {
                   q: "What factors affect my Las Vegas home's value?",
@@ -490,7 +491,7 @@ export default function HomeValuationPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

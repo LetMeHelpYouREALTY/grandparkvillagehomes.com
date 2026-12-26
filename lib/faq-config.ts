@@ -55,7 +55,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     {
       question: "Are luxury homes in Las Vegas a good investment?",
       answer:
-        "Las Vegas $1M+ sales rose 13.9% in the 12 months to August 2026, at a $1.4 million median, though 81% closed below list price (Nevada Real Estate Group MLS analysis). Las Vegas luxury benefits from no state income tax, which attracts high-net-worth buyers from California, New York, and internationally — supporting long-term demand.",
+        "No one can promise appreciation. In The Ridges in Summerlin, 56 homes sold in the 12 months to November 2026 at an average of about $3.3 million (Rechat market data). Nevada has no state income tax, which many out-of-state buyers weigh. Dr. Jan pulls recent sales for the exact neighborhood before you decide.",
     },
     {
       question: "How discreet is the buying process for high-value properties?",
@@ -70,7 +70,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     {
       question: "How long do luxury homes typically take to sell?",
       answer:
-        "Well-positioned luxury homes in Las Vegas sell in 30–90 days. Correctly priced guard-gated properties often see multiple offers. Dr. Jan's market-specific pricing strategy consistently achieves 97–102% of list price.",
+        "It depends on the neighborhood and the price. In The Ridges, homes took about 49 days on average to sell over the 12 months to November 2026 (Rechat market data). Dr. Jan checks recent sales near your price before setting a list price.",
     },
     {
       question: "Can I tour luxury homes without committing?",
@@ -94,7 +94,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     {
       question: "Are 55+ homes more affordable than standard neighborhoods?",
       answer:
-        "Generally yes — 55+ homes in Las Vegas range from $280K to $900K+ depending on community and size. Sun City tends to be the most affordable, while Heritage at Stonebridge and Trilogy command a premium for newer construction and amenities.",
+        "It depends on the community. Over the 12 months to November 2026, homes in Sun City Aliante averaged about $380,500, Sun City Summerlin about $504,400 and Sun City Anthem about $635,700 (Rechat market data, all home types). Dr. Jan pulls recent sales for the community and floor plan you are considering.",
     },
     {
       question: "Can family members under 55 visit or live with me?",
@@ -151,7 +151,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     {
       question: "Why are people moving from California to Las Vegas?",
       answer:
-        "Three big reasons: no state income tax (saves a California family $15K–$50K+/year), home prices 30–50% lower than comparable California markets, and no capital gains tax on home sales. Las Vegas also has 300+ days of sunshine and a 20-minute commute vs. California's 60–90 minutes.",
+        "Nevada has no state income tax, and home prices are lower than in many California markets: the Las Vegas Valley single-family median was $476,000 in November 2026 (Las Vegas REALTORS). Dr. Jan can compare costs for a specific address with you.",
     },
     {
       question:
@@ -186,12 +186,12 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     {
       question: "What are typical cap rates for Las Vegas rental properties?",
       answer:
-        "Single-family rentals in Las Vegas currently yield 4–6% cap rates. Multi-family and small commercial run 5–7%. Short-term rental properties near the Strip can push 8–12% but require active management. Dr. Jan runs full ROI analysis before every investment purchase — call (702) 500-1942.",
+        "Returns depend on the price, rent and costs of each property, so Dr. Jan runs the numbers property by property before you buy — call (702) 500-1942.",
     },
     {
       question: "Is Las Vegas a landlord-friendly state?",
       answer:
-        "Very. Nevada has no rent control, relatively short eviction timelines (30–45 days for non-payment), and no state income tax on rental income. This makes it significantly more favorable than California, Oregon, or New York for rental property owners.",
+        "Nevada has no state income tax. Rental rules and eviction steps are set by state law and can change, so check current rules with a Nevada attorney or property manager before you buy a rental.",
     },
     {
       question: "What neighborhoods have the best rental demand?",
@@ -201,7 +201,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     {
       question: "Should I buy a short-term or long-term rental property?",
       answer:
-        "Depends on your time commitment. STRs (Airbnb/VRBO) near the Strip yield more but require active management or a 20–30% property management fee. Long-term rentals are passive and stable. Dr. Jan analyzes both scenarios with real numbers from current Las Vegas rental data.",
+        "It depends on your time and on local rules: short-term rentals face city and county limits and need active management. Dr. Jan can compare both options for a specific property.",
     },
     {
       question: "How do I identify undervalued investment properties?",
@@ -235,17 +235,17 @@ export const FAQ_DOMAIN_OVERRIDES: Record<string, FAQ[]> = {
       question:
         "How is Heritage Stonebridge priced compared to other 55+ Summerlin communities?",
       answer:
-        "Heritage Stonebridge commands a 10–20% premium over Sun City Summerlin due to newer construction (built 2018–present), larger floor plans, and superior amenities. Del Webb comparables run within 5% of Heritage pricing.",
+        "Prices depend on the floor plan and lot. Dr. Jan pulls recent Heritage at Stonebridge sales next to Sun City Summerlin sales so you can compare like for like.",
     },
     {
       question: "What upgrades add the most value in Heritage Stonebridge?",
       answer:
-        "Extended covered patios, upgraded cabinetry packages, and owned solar panels consistently return 80–110% of their cost at resale. Pool additions return 50–70%. Dr. Jan advises sellers on which upgrades to highlight and which to price-adjust around.",
+        "It depends on what buyers in the community are paying for right now. Dr. Jan advises sellers on which upgrades to highlight and which to price around.",
     },
     {
       question: "How long does it take to sell a Heritage Stonebridge home?",
       answer:
-        "Well-priced Heritage Stonebridge homes sell in 14–30 days. The 55+ buyer pool is active and pre-qualified. Overpriced listings can sit for 60+ days. Dr. Jan's pricing strategy achieves list price or above in 94% of her Heritage listings.",
+        "It depends on price and condition. Well-priced homes sell faster; overpriced ones sit. Dr. Jan checks recent sale times in the community before you list.",
     },
     {
       question:
@@ -292,32 +292,37 @@ export const FAQ_DOMAIN_OVERRIDES: Record<string, FAQ[]> = {
     {
       question: "What is Grand Park Village in Summerlin?",
       answer:
-        "Grand Park Village is a new-home village in West Summerlin, Las Vegas ZIP 89138, west of the 215 Beltway and north of Far Hills Avenue. Summerlin lists 11 neighborhoods and more than 70 floor plans across the village (summerlin.com, Oct 13, 2026).",
+        "Grand Park is one of Summerlin's newest villages, west of the 215 Beltway and north of Far Hills Avenue in Las Vegas ZIP 89138. Summerlin lists 11 neighborhoods and more than 70 floor plans across the village, from 1,430 to 4,731 square feet (summerlin.com, Oct. 13, 2026).",
     },
     {
       question: "What do new homes cost in Grand Park Village?",
       answer:
-        "As of December 2026, builder base prices in Grand Park range from the $400,000s to nearly $2 million, with floor plans from about 1,430 to 4,731 square feet (summerlin.com, Nov 30 and Oct 13, 2026; village market data checked 2026-12-09). Lot premiums and design options add to published base prices.",
+        "Builder base prices run from the $400,000s for KB Home's townhomes at The Groves at Caldwell Park to just under $1.9 million at Lennar's Fairview (summerlin.com, Nov. 30, 2026). Builder pages read on December 26, 2026 list, for example, Ashland by Taylor Morrison from $1,039,990 and Glenrock by Toll Brothers from $1,412,995. Lot premiums and design options add to these base prices.",
     },
     {
       question: "Which builders sell new homes in Grand Park Village?",
       answer:
-        "Builders active in Grand Park include KB Home, Taylor Morrison, Toll Brothers, Tri Pointe Homes, Richmond American Homes, Pulte Homes, and Lennar, each in named collections across the village (summerlin.com, Oct 13, 2026).",
+        "KB Home (Caldwell Park, Alton), Richmond American Homes (Iris Glen, Primrose Park), Tri Pointe Homes (Aberdeen, Edgewood, Carlisle), Pulte Homes (Brantley), Taylor Morrison (Ashland), Toll Brothers (Glenrock), SHAWOOD (Arcadia) and Lennar (Fairview), per Summerlin's Oct. 13 and Nov. 30, 2026 articles.",
     },
     {
-      question: "What is Grand Park in Grand Park Village?",
+      question: "How much of Grand Park is open?",
       answer:
-        "Grand Park is Summerlin's largest park, spanning more than 90 acres and being developed in phases. Its first phase is complete, with baseball fields, pickleball and basketball courts, a splash pad, a playground, and fitness stations (summerlin.com, Oct 13, 2026).",
+        "Summerlin plans Grand Park at more than 90 acres, built in phases. The 21-acre first phase, Council Park at Grand Park, opened in December 2025 with baseball fields, pickleball and basketball courts, a splash pad, a playground and adult exercise stations. Terrace Park, 2.6 acres with a play area and pickleball courts, opened the same month. The remaining phases are still being planned, with no date published (summerlin.com).",
     },
     {
-      question: "How should I start comparing Grand Park floor plans?",
+      question: "What are homes selling for in ZIP 89138?",
       answer:
-        "Review the Grand Park market report and neighborhood pages on this site, then call Dr. Jan Duffy at (702) 500-1942. She helps you match budget and home type to the right builder collections before you tour model homes.",
+        "In November 2026, 43 homes sold in ZIP 89138 at a $730,000 median, up 11.5% from November 2025, with a median of 42 days on market. Over the 12 months to November 2026, 659 homes sold at an average of $928,100 (Rechat market data, all home types). The ZIP includes more than Grand Park, so Dr. Jan pulls Grand Park sales for the floor plan you like.",
+    },
+    {
+      question: "How much land is left to build in Summerlin?",
+      answer:
+        "Howard Hughes reported 1,978 acres of residential land still to sell in Summerlin at the end of 2025, with residential sell-out projected for 2043. Summerlin covers about 22,500 acres and has been building since 1990.",
     },
     {
       question: "What helps on a first Grand Park builder tour?",
       answer:
-        "Bring a pre-approval or proof of funds, your must-have layout list, and target move-in timing. Dr. Jan Duffy can attend tours with you and document incentives, lot premiums, and option packages at each sales office — call (702) 500-1942 to schedule.",
+        "Bring a pre-approval or proof of funds, your must-have layout list, and target move-in timing. Call Dr. Jan Duffy at (702) 500-1942 before your first visit so she can be registered as your agent and track lot premiums and option prices at each sales office.",
     },
   ],
 
@@ -330,7 +335,7 @@ export const FAQ_DOMAIN_OVERRIDES: Record<string, FAQ[]> = {
     {
       question: "Is a cash offer always lower than the market price?",
       answer:
-        "Cash offers average 85–92% of market value in exchange for speed and certainty. Dr. Jan also presents a traditional listing option so you can compare the net difference and make the decision that's right for your situation.",
+        "Usually, yes: a cash buyer is paying for speed and certainty. Dr. Jan also presents a traditional listing option so you can compare the net difference and make the decision that's right for your situation.",
     },
     {
       question: "What types of homes qualify for a cash offer?",

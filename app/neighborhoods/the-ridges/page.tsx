@@ -32,7 +32,7 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "What is the current median home price in The Ridges?",
+      name: "What do homes sell for in The Ridges?",
       acceptedAnswer: {
         "@type": "Answer",
         text: areaFaq("the-ridges"),
@@ -194,12 +194,12 @@ export default function TheRidgesPage() {
                 </div>
                 <div className="bg-white border border-slate-200 rounded-xl p-5">
                   <h5 className="font-bold text-slate-900 mb-2">Fairway Hills</h5>
-                  <p className="text-slate-600 text-sm">Attached homes and the most accessible entry point; 12-month median sale $1,070,000 (4 closings, to Sept. 21, 2026).</p>
+                  <p className="text-slate-600 text-sm">Attached homes and the lowest-priced homes in The Ridges.</p>
                 </div>
               </div>
               <p className="not-prose mt-4 text-xs text-slate-500">
-                Sources: Summerlin (Howard Hughes) announcements, Jan. 2019 and June 2026; Nevada Real Estate Group MLS
-                analysis, Sept. 2026; local brokerage community guides. Homes and lot counts are approximate.
+                Sources: Summerlin (Howard Hughes) announcements, Jan. 2019 and June 2026. Homes and lot counts are
+                approximate.
               </p>
 
               {/* Commute & Location */}
@@ -228,7 +228,7 @@ export default function TheRidgesPage() {
                 <div className="bg-slate-50 rounded-xl p-6">
                   <h5 className="font-bold text-slate-900 mb-3">Golf & Recreation</h5>
                   <ul className="text-slate-600 text-sm space-y-2">
-                    <li><strong>Amara Golf Club (formerly Bear's Best):</strong> The Ridges' course closed in 2025 for a $300 million rebuild as a private, members-only club; reopening is targeted for late 2026. Membership is separate from home ownership.</li>
+                    <li><strong>Amara Golf Club (formerly Bear's Best):</strong> The Ridges' course closed in 2025 to be rebuilt as a private, members-only club; ask for its current opening status. Membership is separate from home ownership.</li>
                     <li><strong>Red Rock Country Club:</strong> Two Arnold Palmer courses, just outside The Ridges gates.</li>
                     <li><strong>TPC Summerlin:</strong> Home of the PGA Tour's Shriners Children's Open, a short drive away.</li>
                     <li><strong>Red Rock Canyon:</strong> World-class hiking, biking, and rock climbing minutes away.</li>
@@ -274,6 +274,7 @@ export default function TheRidgesPage() {
               </div>
 
               <p className="mt-8">{areaSummary("the-ridges")}</p>
+              <p className="mt-2 text-sm text-slate-500">Last updated December 26, 2026</p>
               <p>
                 Working with <strong>Dr. Jan Duffy</strong> in The Ridges means working
                 with an agent who understands that luxury isn't just about price—it's about lifestyle,
@@ -310,7 +311,7 @@ export default function TheRidgesPage() {
             <div className="space-y-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What is the current median home price in The Ridges?
+                  What do homes sell for in The Ridges?
                 </h3>
                 <p className="text-slate-600">{areaFaq("the-ridges")}</p>
               </div>
@@ -363,7 +364,7 @@ export default function TheRidgesPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

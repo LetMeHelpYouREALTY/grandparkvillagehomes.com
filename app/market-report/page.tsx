@@ -10,7 +10,8 @@ import { selfCanonicalMetadata } from "@/lib/page-metadata";
 import { agentInfo, siteConfig } from "@/lib/site-config";
 import AgentPhoto from "@/components/AgentPhoto";
 import PageIllustration from "@/components/PageIllustration";
-import { vegasMarket as v, monthlyPayment, pctWord } from "@/lib/vegas-market";
+import { vegasMarket as v, monthlyPayment, pctWord, longDate } from "@/lib/vegas-market";
+import { areaMarket, areaMoney } from "@/lib/area-market";
 import { usd } from "@/lib/format";
 
 const title = `Las Vegas Real Estate Market Report ${v.month}`;
@@ -49,7 +50,7 @@ const snapshot = [
   { value: usd(v.lvr.sfMedian), label: "Single-family median", note: `${v.lvr.sfMedianYoY} vs. ${v.yearAgoMonth}` },
   { value: `${v.lvr.monthsSupply} months`, label: "Housing supply", note: `Nearly ${v.lvr.monthsSupply}, per LVR; about ${v.lvr.monthsSupplyLastYear} a year ago` },
   { value: v.lvr.sfNoOffer.toLocaleString(), label: "Homes listed with no offer", note: `${v.lvr.sfNoOfferYoY} vs. last year` },
-  { value: `${v.rate.thirtyYear.toFixed(2)}%`, label: "30-year fixed rate", note: `${v.rate.yearAgo}% a year ago` },
+  { value: `${v.rate.thirtyYear.toFixed(2)}%`, label: "30-year fixed rate", note: `Freddie Mac, week of ${longDate(v.rate.asOf)}; ${v.rate.yearAgo}% a year ago` },
 ];
 
 const faqs = [
@@ -59,7 +60,7 @@ const faqs = [
   },
   {
     q: "Is this a buyer's or seller's market?",
-    a: `Las Vegas is at nearly ${v.lvr.monthsSupply} months of supply, up from about ${v.lvr.monthsSupplyLastYear} a year ago. That leans toward buyers in most price ranges, but ${v.lvr.soldWithin30} of homes still sold within 30 days in ${v.monthShort}.`,
+    a: `Las Vegas is at nearly ${v.lvr.monthsSupply} months of supply, up from about ${v.lvr.monthsSupplyLastYear} a year ago. That leans toward buyers in most price ranges, but ${v.lvr.soldWithin30} of homes still sold within 30 days and ${v.lvr.soldWithin60} within 60 days in ${v.monthShort}.`,
   },
   {
     q: "How much do higher rates change my payment?",
@@ -81,7 +82,7 @@ export default function MarketReportPage() {
           <PageIllustration scene="market" palette="golden" label="Illustration of rising bar chart beside a city skyline" />
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-block bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
-              Updated {v.updated}
+              Last updated {longDate(v.updated)}
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Las Vegas Real Estate Market Report — {v.month}
@@ -106,33 +107,41 @@ export default function MarketReportPage() {
             </div>
             <p className="mt-8 text-center text-sm text-slate-400">
               Condos and townhomes: {usd(v.lvr.condoMedian)} median ({v.lvr.condoMedianYoY} vs. last year).{" "}
-              {v.lvr.totalSales.toLocaleString()} total sales in {v.monthShort}.
+              {v.lvr.totalSales.toLocaleString()} single-family homes sold in {v.monthShort}.
             </p>
           </section>
 
           <section className="mb-16 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-2 text-center">Median Price by Area</h2>
-            <p className="text-slate-600 mb-8 text-center">Single-family MLS sales, {v.areasMonth}, grouped by the month the home went under contract (Nevada Real Estate Group).</p>
+            <h2 className="text-3xl font-bold text-slate-900 mb-2 text-center">Home Prices by Area</h2>
+            <p className="text-slate-600 mb-8 text-center">
+              All home types, areas named as Rechat names them. Source: Rechat market data, {v.areasMonth}. Summerlin
+              West is a smaller area, so it shows the 12-month average (December 2025 to November 2026) instead of one
+              month&apos;s median.
+            </p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              {v.areas.map((a) => (
-                <div key={a.area} className="bg-white border border-slate-200 rounded-lg p-6">
-                  <h3 className="font-bold text-lg text-slate-900 mb-4">{a.area}</h3>
-                  <div className="space-y-3 text-sm">
-                    <div className="flex justify-between">
-                      <span className="text-slate-600">Median sold</span>
-                      <span className="font-semibold text-slate-900">{usd(a.median)}</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span className="text-slate-600">vs. last year</span>
-                      <span className="font-semibold text-slate-900">{a.yoy ?? "—"}</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span className="text-slate-600">Median days on market</span>
-                      <span className="font-semibold text-slate-900">{a.dom ?? "—"}</span>
+              {v.areas.map(({ area, key }) => {
+                const a = areaMarket[key];
+                const median = a.basis === "median";
+                return (
+                  <div key={area} className="bg-white border border-slate-200 rounded-lg p-6">
+                    <h3 className="font-bold text-lg text-slate-900 mb-4">{area}</h3>
+                    <div className="space-y-3 text-sm">
+                      <div className="flex justify-between gap-2">
+                        <span className="text-slate-600">{median ? "Median sale, Nov." : "Average sale, 12 mo."}</span>
+                        <span className="font-semibold text-slate-900">{areaMoney(a.price)}</span>
+                      </div>
+                      <div className="flex justify-between gap-2">
+                        <span className="text-slate-600">{median ? "vs. Nov. 2025" : "Homes sold, 12 mo."}</span>
+                        <span className="font-semibold text-slate-900">{median ? a.yoy : a.sold.toLocaleString()}</span>
+                      </div>
+                      <div className="flex justify-between gap-2">
+                        <span className="text-slate-600">{median ? "Median days on market" : "Average days on market"}</span>
+                        <span className="font-semibold text-slate-900">{a.dom ?? "—"}</span>
+                      </div>
                     </div>
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           </section>
 
@@ -188,10 +197,14 @@ export default function MarketReportPage() {
             <h2 className="text-2xl font-bold text-slate-900 mb-4">Sources</h2>
             <ul className="space-y-2 text-slate-600">
               {v.sources.map((s) => (
-                <li key={s.url}>
-                  <a href={s.url} className="text-blue-600 hover:underline" rel="noopener" target="_blank">
-                    {s.label}
-                  </a>{" "}
+                <li key={s.label}>
+                  {s.url ? (
+                    <a href={s.url} className="text-blue-600 hover:underline" rel="noopener" target="_blank">
+                      {s.label}
+                    </a>
+                  ) : (
+                    s.label
+                  )}{" "}
                   — checked {s.checked}
                 </li>
               ))}

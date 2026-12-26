@@ -32,7 +32,7 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "What is the current median home price in Centennial Hills?",
+      name: "What do homes sell for in Centennial Hills?",
       acceptedAnswer: {
         "@type": "Answer",
         text: areaFaq("centennial-hills"),
@@ -269,6 +269,7 @@ export default function CentennialHillsPage() {
               </div>
 
               <p className="mt-8">{areaSummary("centennial-hills")}</p>
+              <p className="mt-2 text-sm text-slate-500">Last updated December 26, 2026</p>
               <p>
                 Working with <strong>Dr. Jan Duffy</strong> in Centennial Hills means partnering with
                 an agent who understands the community's evolution and can identify properties that
@@ -306,7 +307,7 @@ export default function CentennialHillsPage() {
             <div className="space-y-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What is the current median home price in Centennial Hills?
+                  What do homes sell for in Centennial Hills?
                 </h3>
                 <p className="text-slate-600">{areaFaq("centennial-hills")}</p>
               </div>
@@ -364,7 +365,7 @@ export default function CentennialHillsPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

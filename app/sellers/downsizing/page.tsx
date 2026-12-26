@@ -88,7 +88,7 @@ export default function DownsizingPage() {
                   Larger home you've owned for 15+ years. 4-5 bedrooms, big yard,
                   endless maintenance. The household size has changed, and it's more space than you need.
                 </p>
-                <div className="text-2xl font-bold text-blue-400">Value: $650K-$900K</div>
+                <div className="text-2xl font-bold text-blue-400">Value: ask for a free estimate</div>
               </div>
               <div className="bg-white/10 rounded-xl p-6">
                 <h3 className="font-bold text-xl mb-4 flex items-center">
@@ -99,13 +99,13 @@ export default function DownsizingPage() {
                   Low-maintenance 55+ community or modern condo. 2-3 bedrooms, no yard work,
                   resort amenities. Travel when you want.
                 </p>
-                <div className="text-2xl font-bold text-green-400">Cost: $400K-$550K</div>
-                <div className="text-sm text-green-300 mt-1">+ $150K-$350K in your pocket</div>
+                <div className="text-2xl font-bold text-green-400">Sun City Summerlin: $504,400 average</div>
+                <div className="text-sm text-green-300 mt-1">12-month average sale to Nov. 2026 (Rechat)</div>
               </div>
             </div>
             <p className="text-center text-slate-300 text-lg">
-              Many downsizers walk away with <strong>$150,000-$350,000+ in equity</strong> while
-              upgrading their lifestyle.
+              The gap between what your home sells for and what the next one costs is the equity you
+              keep. Dr. Jan works out both numbers for your address before you list.
             </p>
           </section>
 
@@ -124,7 +124,7 @@ export default function DownsizingPage() {
                   Sun City Summerlin, Del Webb, Heritage at Stonebridge. Active lifestyle,
                   built-in social network, exterior maintenance included.
                 </p>
-                <div className="text-blue-600 font-semibold">$375K - $650K</div>
+                <div className="text-blue-600 font-semibold">Sun City Summerlin avg. $504,400 (Rechat, 12 mo.)</div>
                 <Link
                   href="/55-plus-communities"
                   className="block mt-3 text-sm text-blue-600 hover:text-blue-700"
@@ -142,7 +142,7 @@ export default function DownsizingPage() {
                   Right-sized single-story homes in older neighborhoods. No stairs,
                   smaller yard, lower utility costs.
                 </p>
-                <div className="text-blue-600 font-semibold">$400K - $600K</div>
+                <div className="text-blue-600 font-semibold">Ask for recent sales</div>
                 <Link
                   href="/contact"
                   className="block mt-3 text-sm text-blue-600 hover:text-blue-700"
@@ -160,7 +160,7 @@ export default function DownsizingPage() {
                   Zero-maintenance living. Travel for months without worry.
                   Guard-gated options available in Summerlin and Henderson.
                 </p>
-                <div className="text-blue-600 font-semibold">$275K - $500K</div>
+                <div className="text-blue-600 font-semibold">Valley condo median $263,500 (Nov. 2026, LVR)</div>
                 <Link
                   href="/contact"
                   className="block mt-3 text-sm text-blue-600 hover:text-blue-700"
@@ -258,18 +258,18 @@ export default function DownsizingPage() {
                 <thead className="bg-slate-50">
                   <tr>
                     <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Community</th>
-                    <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Price Range</th>
+                    <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Recent Price (Rechat)</th>
                     <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">HOA/Mo</th>
                     <th className="px-4 py-3 text-left text-sm font-semibold text-slate-900">Top Amenity</th>
                   </tr>
                 </thead>
                 <tbody>
                   {[
-                    { name: "Sun City Summerlin", price: "$375K-$650K", hoa: "$165-$220", amenity: "4 golf courses" },
-                    { name: "Sun City Anthem", price: "$400K-$700K", hoa: "$150-$200", amenity: "Mountain views" },
-                    { name: "Heritage at Stonebridge", price: "$450K-$600K", hoa: "$175-$225", amenity: "Resort pool" },
-                    { name: "Del Webb Lake Las Vegas", price: "$400K-$650K", hoa: "$180-$250", amenity: "Lake access" },
-                    { name: "Solera at Anthem", price: "$375K-$550K", hoa: "$140-$180", amenity: "Smaller, intimate" },
+                    { name: "Sun City Summerlin", price: "$504,400 avg. (12 mo.)", hoa: "Ask", amenity: "Golf courses" },
+                    { name: "Sun City Anthem", price: "$635,700 avg. (12 mo.)", hoa: "Ask", amenity: "Mountain views" },
+                    { name: "Heritage at Stonebridge", price: "Ask", hoa: "Ask", amenity: "Resort pool" },
+                    { name: "Del Webb Lake Las Vegas", price: "Ask", hoa: "Ask", amenity: "Lake access" },
+                    { name: "Solera at Anthem", price: "Ask", hoa: "Ask", amenity: "Smaller, intimate" },
                   ].map((community, index) => (
                     <tr key={community.name} className={index % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                       <td className="px-4 py-3 font-medium text-slate-900">{community.name}</td>
@@ -300,7 +300,7 @@ export default function DownsizingPage() {
                   <li className="flex items-start">
                     <DollarSign className="h-5 w-5 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
                     <div>
-                      <strong>HOA Fees:</strong> 55+ communities range from $140-$250/month. Ensure you understand what's included (landscaping, exterior maintenance, amenities).
+                      <strong>HOA Fees:</strong> dues differ by community. Ensure you understand what's included (landscaping, exterior maintenance, amenities).
                     </div>
                   </li>
                   <li className="flex items-start">
@@ -405,7 +405,7 @@ export default function DownsizingPage() {
               {[
                 {
                   q: "How much can I expect to pocket when downsizing?",
-                  a: "Most downsizers moving from larger homes ($650K-$900K) to 55+ communities or condos ($400K-$550K) walk away with $150,000-$350,000+ in net equity after all costs. Dr. Jan provides a detailed projection based on your specific situation.",
+                  a: "It depends on what your home sells for and what you buy next. Dr. Jan provides a detailed projection based on your specific situation.",
                 },
                 {
                   q: "What if my home needs repairs before selling?",
@@ -477,6 +477,7 @@ export default function DownsizingPage() {
             </div>
           </section>
         </div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

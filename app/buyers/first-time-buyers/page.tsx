@@ -12,7 +12,7 @@ import {
   Building,
   HelpCircle,
 } from "lucide-react";
-import { areaMarket, areaMoney } from "@/lib/area-market";
+import { areaPriceTag } from "@/lib/area-market";
 import type { Metadata } from "next";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
@@ -103,7 +103,7 @@ export default function FirstTimeBuyersPage() {
                   Only 3.5% down with credit scores as low as 580
                 </p>
                 <div className="text-xs text-slate-500">
-                  2026 Limit: $498,257
+                  2026 Clark County limit: $541,287
                 </div>
               </div>
               <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
@@ -122,7 +122,7 @@ export default function FirstTimeBuyersPage() {
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">Conventional</h3>
                 <p className="text-sm text-slate-600 mb-3">
-                  As low as 3% down with good credit (680+)
+                  As low as 3% down for qualifying buyers
                 </p>
                 <div className="text-xs text-slate-500">
                   PMI removable at 20%
@@ -136,7 +136,7 @@ export default function FirstTimeBuyersPage() {
                   Down Payment Help
                 </h3>
                 <p className="text-sm text-slate-600 mb-3">
-                  Nevada programs offer up to $15,000 in assistance
+                  Nevada has down payment assistance programs
                 </p>
                 <div className="text-xs text-slate-500">
                   Income limits apply
@@ -161,17 +161,16 @@ export default function FirstTimeBuyersPage() {
                   </span>
                 </div>
                 <div className="text-2xl font-bold text-blue-600 mb-2">
-                  $350K - $450K
+                  {areaPriceTag("north-las-vegas")}
                 </div>
                 <p className="text-slate-600 text-sm mb-4">
-                  Most affordable new construction in the valley. Growing
-                  rapidly with new schools, shopping, and infrastructure
-                  investments.
+                  Some of the lowest prices in the valley, with new
+                  construction, shopping, and road projects underway.
                 </p>
                 <ul className="text-sm space-y-1 text-slate-700">
                   <li className="flex items-center">
                     <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                    New construction from $350K
+                    New construction available
                   </li>
                   <li className="flex items-center">
                     <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
@@ -179,7 +178,7 @@ export default function FirstTimeBuyersPage() {
                   </li>
                   <li className="flex items-center">
                     <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                    Strong appreciation
+                    Some of the valley&apos;s lowest prices
                   </li>
                 </ul>
                 <Link
@@ -200,11 +199,11 @@ export default function FirstTimeBuyersPage() {
                   </span>
                 </div>
                 <div className="text-2xl font-bold text-blue-600 mb-2">
-                  $380K - $480K
+                  {areaPriceTag("mountains-edge")}
                 </div>
                 <p className="text-slate-600 text-sm mb-4">
-                  Southwest Las Vegas with the valley's largest park. Large
-                  community park, mountain views, and easy freeway access.
+                  Southwest Las Vegas with a large community park, mountain
+                  views, and easy freeway access.
                 </p>
                 <ul className="text-sm space-y-1 text-slate-700">
                   <li className="flex items-center">
@@ -238,7 +237,7 @@ export default function FirstTimeBuyersPage() {
                   </span>
                 </div>
                 <div className="text-2xl font-bold text-blue-600 mb-2">
-                  {areaMoney(areaMarket["centennial-hills"].median)} Median Sold
+                  {areaPriceTag("centennial-hills")}
                 </div>
                 <p className="text-slate-600 text-sm mb-4">
                   Northwest Las Vegas near Centennial Hills Hospital. Parks,
@@ -277,30 +276,30 @@ export default function FirstTimeBuyersPage() {
               </h2>
             </div>
             <p className="text-center text-green-100 mb-8 max-w-2xl mx-auto">
-              Las Vegas builders are offering incredible incentives that can
-              make new homes more affordable than resale properties. These
-              incentives are available NOW:
+              Builders often offer incentives that can narrow the gap between a
+              new home and a resale. Offers change month to month; these are the
+              common types:
             </p>
             <div className="grid md:grid-cols-3 gap-6 mb-8">
               <div className="bg-white/10 rounded-xl p-6 text-center">
-                <div className="text-4xl font-bold mb-2">6%</div>
+                <div className="text-4xl font-bold mb-2">Credits</div>
                 <div className="text-green-100">Closing Cost Credits</div>
                 <p className="text-sm text-green-200 mt-2">
-                  Thousands toward your closing costs
+                  Often tied to using the builder&apos;s lender
                 </p>
               </div>
               <div className="bg-white/10 rounded-xl p-6 text-center">
-                <div className="text-4xl font-bold mb-2">4.99%</div>
+                <div className="text-4xl font-bold mb-2">Buydowns</div>
                 <div className="text-green-100">Rate Buydowns</div>
                 <p className="text-sm text-green-200 mt-2">
-                  Below-market interest rates
+                  Tri Pointe advertises a first-year rate as low as 3.99% (5.702% APR) on select move-in-ready homes (tripointehomes.com, Dec. 26, 2026)
                 </p>
               </div>
               <div className="bg-white/10 rounded-xl p-6 text-center">
-                <div className="text-4xl font-bold mb-2">$50K</div>
-                <div className="text-green-100">Free Upgrades</div>
+                <div className="text-4xl font-bold mb-2">Options</div>
+                <div className="text-green-100">Design Center Credits</div>
                 <p className="text-sm text-green-200 mt-2">
-                  Design center credits included
+                  Ask what each builder is offering this month
                 </p>
               </div>
             </div>
@@ -323,30 +322,29 @@ export default function FirstTimeBuyersPage() {
               <div className="bg-red-50 border border-red-200 rounded-xl p-6">
                 <h3 className="font-bold text-lg text-red-900 mb-4 flex items-center">
                   <HomeIcon className="h-5 w-5 mr-2" />
-                  Renting: $1,800/month
+                  Renting
                 </h3>
                 <ul className="space-y-2 text-red-800">
                   <li>• No equity building</li>
                   <li>• Rent increases each year</li>
                   <li>• No tax benefits</li>
                   <li>• Landlord controls your living situation</li>
-                  <li>• After 5 years: $108,000 spent, $0 equity</li>
+                  <li>• Rent builds no equity for you</li>
                 </ul>
               </div>
               <div className="bg-green-50 border border-green-200 rounded-xl p-6">
                 <h3 className="font-bold text-lg text-green-900 mb-4 flex items-center">
                   <Key className="h-5 w-5 mr-2" />
-                  Buying: $1,900/month*
+                  Buying: about $2,623/month*
                 </h3>
                 <ul className="space-y-2 text-green-800">
-                  <li>• Building $600+/month in equity</li>
+                  <li>• Part of each payment pays down your loan</li>
                   <li>• Payment stays mostly fixed</li>
                   <li>• Mortgage interest tax deduction</li>
                   <li>• Freedom to customize your home</li>
-                  <li>• After 5 years: $36,000+ equity built</li>
                 </ul>
                 <p className="text-xs text-green-600 mt-3">
-                  *Based on $400K home with 3.5% down, 6.5% rate
+                  *Principal and interest only on a $400,000 home with 3.5% down at 7.21%, the Freddie Mac 30-year average for the week of Dec. 24, 2026. Example rate, not a current quote. Taxes, insurance, HOA and mortgage insurance are extra.
                 </p>
               </div>
             </div>
@@ -448,8 +446,8 @@ export default function FirstTimeBuyersPage() {
                 <p className="text-slate-600">
                   Down payment requirements vary: FHA loans require 3.5%,
                   conventional can be as low as 3%, VA loans require 0% for
-                  eligible veterans. Nevada assistance programs can provide up
-                  to $15,000 for qualified buyers.
+                  eligible veterans. Nevada also has down payment assistance
+                  programs with income limits.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -540,7 +538,7 @@ export default function FirstTimeBuyersPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Market figures updated December 2026
+          Last updated December 26, 2026
         </div>
       </main>
       <Footer />

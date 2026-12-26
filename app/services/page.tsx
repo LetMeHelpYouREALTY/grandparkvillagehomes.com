@@ -171,7 +171,7 @@ const buyerTypes = [
     title: "California Relocators",
     href: "/buyers/california-relocator",
     description:
-      "Moving from CA? Save on state income tax and enjoy 40-60% lower home prices.",
+      "Moving from CA? Nevada has no state income tax, and the valley single-family median was $476,000 in Nov. 2026.",
   },
   {
     title: "First-Time Home Buyers",
@@ -608,6 +608,7 @@ export default function ServicesPage() {
         </div>
 
         {/* Last Updated */}
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

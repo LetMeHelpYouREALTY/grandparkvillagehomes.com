@@ -29,7 +29,7 @@ const neighborhoodSchema = {
   "@context": "https://schema.org",
   "@type": "Place",
   name: "Henderson, Nevada",
-  description: "Nevada's second-largest city with 60+ parks, master-planned communities, and quick access to the 215 Beltway",
+  description: "Nevada's second-largest city with master-planned communities and quick access to the 215 Beltway",
   geo: {
     "@type": "GeoCoordinates",
     latitude: "36.0395",
@@ -232,6 +232,7 @@ export default function HendersonPage() {
               </div>
 
               <p className="mt-8">{areaSummary("henderson")}</p>
+              <p className="mt-2 text-sm text-slate-500">Last updated December 26, 2026</p>
               <p>
                 Working with <strong>Dr. Jan Duffy</strong> on your Henderson home search means working with
                 someone who understands the subtle differences between Henderson's many communities. She can
@@ -268,7 +269,7 @@ export default function HendersonPage() {
             <div className="space-y-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What is the current median home price in Henderson?
+                  What do homes sell for in Henderson?
                 </h3>
                 <p className="text-slate-600">{areaFaq("henderson")}</p>
               </div>
@@ -326,7 +327,7 @@ export default function HendersonPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Market figures updated December 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last updated December 26, 2026</div>
       </main>
       <Footer />
     </>

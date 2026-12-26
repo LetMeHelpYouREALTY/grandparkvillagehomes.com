@@ -4,7 +4,7 @@ import RealScoutListings from "@/components/realscout/RealScoutListings";
 import { realscoutRange } from "@/lib/realscout-ranges";
 import Link from "next/link";
 import { Phone, DollarSign, TrendingUp } from "lucide-react";
-import { areaMarket, areaMoney, areaYoyPhrase, areaFaq, areaSummary } from "@/lib/area-market";
+import { areaMarket, areaFaq, areaSummary, areaMoney, areaYoyPhrase } from "@/lib/area-market";
 import { vegasMarket } from "@/lib/vegas-market";
 import type { Metadata } from "next";
 import { AreaStatsBlock } from "@/components/MarketStatsBlock";
@@ -14,9 +14,9 @@ import AgentPhoto from "@/components/AgentPhoto";
 import PageIllustration from "@/components/PageIllustration";
 
 const nlv = areaMarket["north-las-vegas"];
-const lvCity = vegasMarket.areas.find((a) => a.area === "Las Vegas (city)")!;
-const lvGap = Math.round((lvCity.median - nlv.median) / 1000) * 1000;
-const hendersonGap = Math.round((areaMarket.henderson.median - nlv.median) / 1000) * 1000;
+const lvCity = areaMarket["las-vegas"];
+const lvGap = Math.round((lvCity.price - nlv.price) / 1000) * 1000;
+const hendersonGap = Math.round((areaMarket.henderson.price - nlv.price) / 1000) * 1000;
 
 export const metadata: Metadata = {
   title: "North Las Vegas Homes for Sale | Affordable Homes",
@@ -38,7 +38,7 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "What is the current median home price in North Las Vegas?",
+      name: "What do homes sell for in North Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
         text: areaFaq("north-las-vegas"),
@@ -141,9 +141,9 @@ export default function NorthLasVegasPage() {
                 potential.
               </p>
               <p>
-                With its {nlv.period} single-family median sold price of{" "}
-                <strong>{areaMoney(nlv.median)}</strong>—about {areaMoney(lvGap)} less than the city of
-                Las Vegas and {areaMoney(hendersonGap)} less than Henderson (Nevada Real Estate Group)—North Las Vegas
+                With a {nlv.period} median sale price of{" "}
+                <strong>{areaMoney(nlv.price)}</strong>—about {areaMoney(lvGap)} less than Las Vegas and{" "}
+                {areaMoney(hendersonGap)} less than Henderson (Rechat market data, all home types)—North Las Vegas
                 offers entry to homeownership that's increasingly difficult to
                 find elsewhere in Southern Nevada. First-time buyers priced out
                 of Summerlin or Henderson find that North Las Vegas delivers
@@ -174,8 +174,8 @@ export default function NorthLasVegasPage() {
                     </h4>
                   </div>
                   <p className="text-slate-600">
-                                        North Las Vegas posts one of the lowest median prices in the valley—{areaMoney(nlv.median)} in {nlv.period},{" "}
-                    {areaYoyPhrase("north-las-vegas")}—and homes there went under contract in a median of {nlv.dom} days. That
+                                        North Las Vegas has some of the lowest prices in the valley—a {areaMoney(nlv.price)} median in {nlv.period},{" "}
+                    {areaYoyPhrase("north-las-vegas")}—and the median home took {nlv.dom} days to sell (Rechat). That
                     keeps homeownership in reach for first-time buyers, move-up
                     buyers, and investors.
                   </p>
@@ -190,9 +190,8 @@ export default function NorthLasVegasPage() {
                   <p className="text-slate-600">
                     North Las Vegas is experiencing unprecedented growth with
                     new retail centers, improved roads, and major employers
-                    moving to the area. The city's population has grown over 30%
-                    in the past decade, bringing new amenities, restaurants, and
-                    services. Growth adds amenities, though the single-family median was {areaYoyPhrase("north-las-vegas")}.
+                    moving to the area, bringing new amenities, restaurants, and
+                    services. Prices have not followed: the November 2026 median was {areaYoyPhrase("north-las-vegas")} (Rechat).
                   </p>
                 </div>
               </div>
@@ -364,19 +363,19 @@ export default function NorthLasVegasPage() {
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>
                       <strong>Aliante:</strong> Master-planned with golf,
-                      casino, town center. Homes $400K-$550K.
+                      casino, town center.
                     </li>
                     <li>
                       <strong>Tule Springs:</strong> Newer community near I-215.
-                      KB Home, Lennar. $380K-$500K.
+                      KB Home, Lennar.
                     </li>
                     <li>
                       <strong>Valley Vista:</strong> Parks and community pools.
-                      Century Communities. $350K-$450K.
+                      Century Communities.
                     </li>
                     <li>
                       <strong>Camino Al Norte:</strong> Growing area near 215.
-                      Multiple builders. $380K-$480K.
+                      Multiple builders.
                     </li>
                   </ul>
                 </div>
@@ -406,6 +405,7 @@ export default function NorthLasVegasPage() {
               </div>
 
               <p className="mt-8">{areaSummary("north-las-vegas")}</p>
+              <p className="mt-2 text-sm text-slate-500">Last updated December 26, 2026</p>
               <p>
                 Working with <strong>Dr. Jan Duffy</strong> in North Las Vegas
                 means getting honest guidance about which neighborhoods offer
@@ -446,7 +446,7 @@ export default function NorthLasVegasPage() {
             <div className="space-y-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What is the current median home price in North Las Vegas?
+                  What do homes sell for in North Las Vegas?
                 </h3>
                 <p className="text-slate-600">{areaFaq("north-las-vegas")}</p>
               </div>
@@ -509,7 +509,7 @@ export default function NorthLasVegasPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Market figures updated December 2026
+          Last updated December 26, 2026
         </div>
       </main>
       <Footer />
