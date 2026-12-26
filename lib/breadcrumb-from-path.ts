@@ -16,7 +16,7 @@ const SEGMENT_LABELS: Record<string, string> = {
   "market-update": "Market Update",
   "market-insights": "Market Insights",
   "market-report": "Market Report",
-  "google-business": "Google Business",
+  "google-business": "About Dr. Jan Duffy",
   "security-policy": "Security Policy",
   "investment-properties": "Investment Properties",
   "new-construction": "New Construction",

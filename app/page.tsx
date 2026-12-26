@@ -1,7 +1,6 @@
 import Navbar from "@/components/layouts/Navbar";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import WhyChooseUs from "@/components/sections/WhyChooseUs";
-import ReviewsSection from "@/components/sections/ReviewsSection";
 import FAQSection from "@/components/sections/FAQSection";
 import Footer from "@/components/layouts/Footer";
 import Link from "next/link";
@@ -346,7 +345,6 @@ export default async function Home() {
         </section>
 
         <WhyChooseUs />
-        <ReviewsSection />
 
         {/* Domain-Aware FAQ with FAQPage schema already injected above */}
         <FAQSection faqs={faqs} title={faqTitle} subtitle={faqCopy.subtitle} />

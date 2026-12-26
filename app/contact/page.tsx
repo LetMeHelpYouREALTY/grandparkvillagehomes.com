@@ -207,7 +207,7 @@ export default function ContactPage() {
                   <h2 className="text-2xl font-bold mb-2">Schedule an Appointment</h2>
                   <p className="text-blue-100">
                     Book a time that works for you—phone consultation, property showing, 
-                    or in-person meeting at our office.
+                    or an in-person meeting.
                   </p>
                 </div>
                 <CalendlyWidget height="600px" />
