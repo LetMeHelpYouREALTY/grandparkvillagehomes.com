@@ -19,7 +19,6 @@ import { vegasMarket } from "@/lib/vegas-market";
 import { usd } from "@/lib/format";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
-import AgentPhoto from "@/components/AgentPhoto";
 import PageIllustration from "@/components/PageIllustration";
 
 export const metadata: Metadata = {
@@ -375,25 +374,6 @@ export default function CaliforniaRelocatorPage() {
                   also available.
                 </p>
               </div>
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "I've helped hundreds of California buyers make the move to Las Vegas. The most
-                common reaction? 'Why didn't we do this sooner?' Between the tax savings, the space,
-                and the lifestyle, most clients can't believe what their California equity buys here.
-                Licensed since 2008, I guide you through every step of the
-                move—you don't have to figure this out alone."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Grand Park Village Homes</span>
-                </span>
-              </cite>
             </div>
           </section>
 

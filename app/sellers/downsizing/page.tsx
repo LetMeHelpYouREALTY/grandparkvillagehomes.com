@@ -17,7 +17,6 @@ import {
 import type { Metadata } from "next";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
-import AgentPhoto from "@/components/AgentPhoto";
 import PageIllustration from "@/components/PageIllustration";
 
 export const metadata: Metadata = {
@@ -429,25 +428,6 @@ export default function DownsizingPage() {
                   <p className="text-slate-600">{faq.a}</p>
                 </div>
               ))}
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-900 text-white rounded-xl p-8">
-              <blockquote className="text-lg italic mb-4">
-                "Downsizing clients are some of my favorite to work with. They've worked hard
-                and now deserve to enjoy life without maintaining a 4,000 square
-                foot house. I help them extract the equity they've earned, find a home that fits
-                their current lifestyle, and often pocket significant cash for travel or just
-                peace of mind. Licensed since 2008, I have the experience and compassion this transition requires."
-              </blockquote>
-              <cite className="text-slate-300 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Grand Park Village Homes</span>
-                </span>
-              </cite>
             </div>
           </section>
 

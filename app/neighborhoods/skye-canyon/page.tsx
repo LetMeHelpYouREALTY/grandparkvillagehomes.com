@@ -9,7 +9,6 @@ import { AreaStatsBlock } from "@/components/MarketStatsBlock";
 import { areaFaq, areaSummary } from "@/lib/area-market";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
-import AgentPhoto from "@/components/AgentPhoto";
 import PageIllustration from "@/components/PageIllustration";
 
 export const metadata: Metadata = {
@@ -373,26 +372,6 @@ export default function SkyeCanyonPage() {
                 experience translates into better outcomes for buyers navigating
                 this competitive market.
               </p>
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Skye Canyon is one of the most in-demand communities in the
-                northwest right now. The amenities are incredible, the homes are
-                modern and energy-efficient, and the trails and parks are right
-                outside the door. Licensed since 2008, I make sure my clients
-                get the best value—whether that's negotiating builder upgrades
-                or finding a resale with features already included."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Grand Park Village Homes</span>
-                </span>
-              </cite>
             </div>
           </section>
 

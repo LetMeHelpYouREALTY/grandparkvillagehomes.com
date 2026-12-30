@@ -17,7 +17,6 @@ import {
 import type { Metadata } from "next";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
-import AgentPhoto from "@/components/AgentPhoto";
 import PageIllustration from "@/components/PageIllustration";
 
 export const metadata: Metadata = {
@@ -384,25 +383,6 @@ export default function SunCityAliantePage() {
                   </p>
                 </div>
               </div>
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Sun City Aliante is my top recommendation for buyers who want the
-                full Sun City lifestyle at the best possible price. The amenities
-                are excellent, the community is active and welcoming, and you
-                simply can't beat the value. Licensed since 2008, I help buyers compare all the Sun City options and understand why Aliante
-                often makes the most financial sense."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Grand Park Village Homes</span>
-                </span>
-              </cite>
             </div>
           </section>
 

@@ -217,26 +217,6 @@ export default function LuxuryHomesPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Expert Luxury Real Estate Guidance
-            </h2>
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Luxury buyers expect discretion, market expertise, and flawless execution. In this
-                price range, one wrong move can cost hundreds of thousands of dollars. I've helped clients purchase and sell homes from 
-                $1 million to over $10 million, and every transaction receives my full attention."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Grand Park Village Homes | Licensed Since 2008</span>
-                </span>
-              </cite>
-            </div>
-          </section>
-
           {/* Luxury Neighborhoods */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">

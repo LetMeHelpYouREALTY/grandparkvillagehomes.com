@@ -8,7 +8,6 @@ import type { Metadata } from "next";
 import { areaMarket, areaPriceTag } from "@/lib/area-market";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
-import AgentPhoto from "@/components/AgentPhoto";
 import PageIllustration from "@/components/PageIllustration";
 
 export const metadata: Metadata = {
@@ -114,24 +113,6 @@ export default function InvestmentPropertiesPage() {
             <p className="text-center text-slate-500 text-sm mt-4">
               Source: Rechat market data, all home types, read December 26, 2026. Larger areas show the November 2026 median; smaller areas show the 12-month average. Summerlin uses Rechat's Summerlin West area. Rent and return estimates are run property by property—ask for the analysis.
             </p>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Las Vegas rental yields are among the best in the country right now. But you need
-                to know which neighborhoods are appreciating and which have peaked. Not all zip
-                codes perform equally—I help investors identify the properties with the best
-                combination of cash flow and appreciation potential."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Grand Park Village Homes</span>
-                </span>
-              </cite>
-            </div>
           </section>
 
           {/* Investment Services */}

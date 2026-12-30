@@ -9,7 +9,6 @@ import { AreaStatsBlock } from "@/components/MarketStatsBlock";
 import { areaFaq, areaSummary } from "@/lib/area-market";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
-import AgentPhoto from "@/components/AgentPhoto";
 import PageIllustration from "@/components/PageIllustration";
 
 export const metadata: Metadata = {
@@ -278,23 +277,6 @@ export default function SouthernHighlandsPage() {
                 across the community. Thirty-five years in Las Vegas real estate means Southern
                 Highlands buyers and sellers get sharp, local service.
               </p>
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Southern Highlands delivers luxury living at prices that often surprise buyers—especially
-                those relocating from California. You get championship golf, guard-gated sections, mountain
-                views, and community parks, all just 15 minutes from the Strip. Licensed since 2008, I help clients see beyond the golf course to the community's full potential."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Grand Park Village Homes</span>
-                </span>
-              </cite>
             </div>
           </section>
 

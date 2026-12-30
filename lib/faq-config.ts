@@ -110,7 +110,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
       question:
         "What's the difference between Sun City, Del Webb, and Trilogy?",
       answer:
-        "Sun City Summerlin (built 1988–2003) is the most established — larger lots, mature landscaping, proven community culture. Del Webb communities are newer with modern floor plans. Trilogy at Sunstone is the newest, with luxury-level amenities. Dr. Jan offers a free community comparison consultation — call (702) 500-1942.",
+        "Sun City Summerlin (built 1988–2003) is the oldest — larger lots, mature landscaping, proven community culture. Del Webb communities are newer with modern floor plans. Trilogy at Sunstone is the newest, with luxury-level amenities. Dr. Jan offers a free community comparison consultation — call (702) 500-1942.",
     },
   ],
 

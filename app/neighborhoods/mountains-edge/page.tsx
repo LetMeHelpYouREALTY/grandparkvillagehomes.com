@@ -9,7 +9,6 @@ import type { Metadata } from "next";
 import { AreaStatsBlock } from "@/components/MarketStatsBlock";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
-import AgentPhoto from "@/components/AgentPhoto";
 import PageIllustration from "@/components/PageIllustration";
 
 const me = areaMarket["mountains-edge"];
@@ -280,24 +279,6 @@ export default function MountainsEdgePage() {
                 with the best views, and properties that represent real value rather than
                 superficial appeal. That expertise—backed by a career licensed since 2008—helps Mountains Edge buyers make informed decisions.
               </p>
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Mountains Edge is where I send buyers who want master-planned living without the
-                Summerlin price tag. The park is incredible, the homes are modern, and the value
-                is undeniable. I help clients see
-                that finding the right home isn't about spending the most—it's about spending wisely."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Grand Park Village Homes</span>
-                </span>
-              </cite>
             </div>
           </section>
 

@@ -9,7 +9,6 @@ import { AreaStatsBlock } from "@/components/MarketStatsBlock";
 import { areaFaq, areaSummary } from "@/lib/area-market";
 
 import { selfCanonicalMetadata } from "@/lib/page-metadata";
-import AgentPhoto from "@/components/AgentPhoto";
 import PageIllustration from "@/components/PageIllustration";
 
 export const metadata: Metadata = {
@@ -278,24 +277,6 @@ export default function CentennialHillsPage() {
                 lot positioning, HOA health, and school zone assignments. That expertise translates into
                 better purchase decisions and stronger long-term investments.
               </p>
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Centennial Hills offers something newer communities are still building: a finished
-                neighborhood. The parks are built, the shopping is in place, and the landscaping is
-                mature. Licensed since 2008, I help buyers see beyond the shiny new construction to communities that have proven their value
-                over time."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Grand Park Village Homes</span>
-                </span>
-              </cite>
             </div>
           </section>
 
